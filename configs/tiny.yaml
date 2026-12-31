@@ -1,0 +1,50 @@
+# Tiny config for CPU smoke tests only (<1M parameters).
+# Same I/O contract as full.yaml (89 -> 66) so the whole pipeline
+# can be exercised on a laptop / this VM in under 2 minutes.
+model:
+  name: cerebellar-control-tiny
+  d_model: 64
+  num_layers: 2
+  mlp_hidden: 128
+  state_dim: 64           # smaller recurrent state for CPU speed (full uses 256)
+  input_dim: 89
+  forward_dim: 39
+  inverse_dim: 27
+  num_joints: 12
+  num_synergies: 8
+  dropout: 0.0
+
+training:
+  batch_size: 8
+  seq_len: 16
+  lr: 0.002
+  lr_min_ratio: 0.1
+  warmup_frac: 0.05
+  decay_frac: 0.20
+  epochs: 1
+  weight_decay: 0.01
+  grad_clip: 1.0
+  forward_loss_weight: 1.0
+  inverse_loss_weight: 1.0
+  optimizer: adamw        # Muon is overkill / unstable at this size; AdamW only
+  mixed_precision: none
+
+data:
+  source: mock
+  num_sequences: 64
+  seq_len: 16
+  train_split: 0.9
+  normalise: true
+
+latency:
+  budget_ms: 2.0
+  target_device: "CPU (smoke test only — timing is reported, not enforced)"
+  note: "Tiny-model CPU step latency is reported by the smoke test for
+    reference only. The 2ms budget applies to the deployed full model
+    on an onboard accelerator, not to this VM."
+
+checkpoints:
+  dir: checkpoints
+  save_every_epochs: 1
+
+# Parameter count: ~0.12M total (verified by smoke test: 122,658).

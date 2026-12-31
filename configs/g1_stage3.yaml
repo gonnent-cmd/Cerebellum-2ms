@@ -1,0 +1,47 @@
+# Stage 3 forward-head training on G1 babbling (CPU-feasible size).
+# Forward head only: inverse_loss_weight 0 (babbling inverse training
+# mostly rewards copying the efference copy). Full 100M config is
+# configs/full.yaml and needs a GPU.
+model:
+  name: cerebellar-control-g1-stage3
+  d_model: 128
+  num_layers: 3
+  mlp_hidden: 256
+  state_dim: 128
+  input_dim: 89
+  forward_dim: 39
+  inverse_dim: 27
+  num_joints: 12
+  num_synergies: 8
+  dropout: 0.0
+
+training:
+  batch_size: 32
+  seq_len: 64
+  stride: 16
+  lr: 0.001
+  lr_min_ratio: 0.1
+  warmup_frac: 0.05
+  decay_frac: 0.20
+  epochs: 3
+  weight_decay: 0.01
+  grad_clip: 1.0
+  forward_loss_weight: 1.0
+  inverse_loss_weight: 0.0
+  optimizer: adamw
+  mixed_precision: none
+
+data:
+  source: g1_babbling_v1
+  num_sequences: 400
+  seq_len: 64
+  train_split: 0.8
+  normalise: true
+
+latency:
+  budget_ms: 2.0
+  target_device: "CPU training only; 2ms budget is for the deployed full model"
+
+checkpoints:
+  dir: checkpoints
+  save_every_epochs: 1

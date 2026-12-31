@@ -1,0 +1,170 @@
+scripts/collect_com_v1_all.sh: line 7: cd: /root/workspace/robot-control-training: No such file or directory
+=== collect data/g1_babbling_v1_com_v1.npz : .venv-mujoco/bin/python -u -m scripts.collect_mujoco_data --body g1 --episodes 400 --max-steps 1000 --target-vx-min 0.0 --seed 0 --com-v1 --out data/g1_babbling_v1_com_v1.npz ===
+=== collect data/g1_babbling_v1_com_v1.npz : .venv-mujoco/bin/python -u -m scripts.collect_mujoco_data --body g1 --episodes 400 --max-steps 1000 --target-vx-min 0.0 --seed 0 --com-v1 --out data/g1_babbling_v1_com_v1.npz ===
+saved data/g1_babbling_v1_com_v1.npz: obs=(307340, 96) action=(307340, 27) next_state=(307340, 44)
+episodes=400 falls=329 ep_len mean=768 min=422 max=1000
+obs |q| max=0.85 |qdot| max=14.43 |tau| max=124.2 Fz max=1701.7 accel z mean=9.33
+=== collect data/g1_stage3_curriculum_v1_com_v1.npz : .venv-mujoco/bin/python -u scripts/collect_stage3_curriculum.py --episodes-per-cell 25 --seed 0 --com-v1 --out data/g1_stage3_curriculum_v1_com_v1.npz ===
+n=1 frac=0.25: fall 1/25 tilt_mean 0.082 tilt_max 0.557
+n=1 frac=0.5: fall 1/25 tilt_mean 0.087 tilt_max 0.542
+n=1 frac=0.75: fall 4/25 tilt_mean 0.215 tilt_max 0.602
+n=1 frac=1.0: fall 7/25 tilt_mean 0.266 tilt_max 0.606
+n=2 frac=0.25: fall 3/25 tilt_mean 0.147 tilt_max 0.603
+n=2 frac=0.5: fall 4/25 tilt_mean 0.183 tilt_max 0.604
+n=2 frac=0.75: fall 8/25 tilt_mean 0.290 tilt_max 0.604
+n=2 frac=1.0: fall 16/25 tilt_mean 0.452 tilt_max 0.606
+n=4 frac=0.25: fall 2/25 tilt_mean 0.121 tilt_max 0.606
+n=4 frac=0.5: fall 7/25 tilt_mean 0.280 tilt_max 0.604
+n=4 frac=0.75: fall 17/25 tilt_mean 0.480 tilt_max 0.606
+n=4 frac=1.0: fall 20/25 tilt_mean 0.548 tilt_max 0.607
+n=8 frac=0.25: fall 2/25 tilt_mean 0.174 tilt_max 0.605
+n=8 frac=0.5: fall 14/25 tilt_mean 0.440 tilt_max 0.604
+n=8 frac=0.75: fall 20/25 tilt_mean 0.531 tilt_max 0.605
+n=8 frac=1.0: fall 24/25 tilt_mean 0.599 tilt_max 0.608
+saved data/g1_stage3_curriculum_v1_com_v1.npz: 400 episodes, 365498 ticks
+=== collect data/g1_babbling_v2_com_v1.npz : .venv-mujoco/bin/python -u -m scripts.collect_mujoco_data --body g1 --episodes 400 --max-steps 1000 --target-vx-min 0.0 --seed 101 --com-v1 --out data/g1_babbling_v2_com_v1.npz ===
+saved data/g1_babbling_v2_com_v1.npz: obs=(303102, 99) action=(303102, 27) next_state=(303102, 44)
+episodes=400 falls=321 ep_len mean=758 min=348 max=1000
+obs |q| max=0.86 |qdot| max=14.22 |tau| max=139.0 Fz max=1666.6 accel z mean=9.33
+=== collect data/g1_stage3_curriculum_v2_com_v1.npz : .venv-mujoco/bin/python -u scripts/collect_stage3_curriculum.py --episodes-per-cell 25 --seed 101 --com-v1 --out data/g1_stage3_curriculum_v2_com_v1.npz ===
+n=1 frac=0.25: fall 4/25 tilt_mean 0.140 tilt_max 0.605
+n=1 frac=0.5: fall 2/25 tilt_mean 0.126 tilt_max 0.602
+n=1 frac=0.75: fall 6/25 tilt_mean 0.244 tilt_max 0.605
+n=1 frac=1.0: fall 6/25 tilt_mean 0.272 tilt_max 0.605
+n=2 frac=0.25: fall 3/25 tilt_mean 0.135 tilt_max 0.601
+n=2 frac=0.5: fall 1/25 tilt_mean 0.158 tilt_max 0.603
+n=2 frac=0.75: fall 6/25 tilt_mean 0.290 tilt_max 0.605
+n=2 frac=1.0: fall 16/25 tilt_mean 0.474 tilt_max 0.606
+n=4 frac=0.25: fall 2/25 tilt_mean 0.147 tilt_max 0.601
+n=4 frac=0.5: fall 2/25 tilt_mean 0.209 tilt_max 0.601
+n=4 frac=0.75: fall 17/25 tilt_mean 0.497 tilt_max 0.606
+n=4 frac=1.0: fall 19/25 tilt_mean 0.509 tilt_max 0.608
+n=8 frac=0.25: fall 1/25 tilt_mean 0.126 tilt_max 0.510
+n=8 frac=0.5: fall 13/25 tilt_mean 0.433 tilt_max 0.606
+n=8 frac=0.75: fall 21/25 tilt_mean 0.561 tilt_max 0.607
+n=8 frac=1.0: fall 22/25 tilt_mean 0.541 tilt_max 0.606
+saved data/g1_stage3_curriculum_v2_com_v1.npz: 400 episodes, 368334 ticks
+=== collect data/g1_phase3_push_v1_com_v1.npz : .venv-mujoco/bin/python -u scripts/collect_phase3_push.py --episodes-per-cell 25 --seed 20261219 --com-v1 --out data/g1_phase3_push_v1_com_v1.npz ===
+dir=0 force~20N: fall 0/25 tilt_max 0.397
+dir=0 force~45N: fall 4/25 tilt_max 0.602
+dir=0 force~80N: fall 7/25 tilt_max 0.605
+dir=1 force~20N: fall 2/25 tilt_max 0.603
+dir=1 force~45N: fall 4/25 tilt_max 0.601
+dir=1 force~80N: fall 8/25 tilt_max 0.606
+dir=2 force~20N: fall 3/25 tilt_max 0.568
+dir=2 force~45N: fall 1/25 tilt_max 0.601
+dir=2 force~80N: fall 13/25 tilt_max 0.605
+dir=3 force~20N: fall 2/25 tilt_max 0.583
+dir=3 force~45N: fall 4/25 tilt_max 0.600
+dir=3 force~80N: fall 8/25 tilt_max 0.602
+dir=4 force~20N: fall 0/25 tilt_max 0.394
+dir=4 force~45N: fall 3/25 tilt_max 0.567
+dir=4 force~80N: fall 14/25 tilt_max 0.603
+dir=5 force~20N: fall 0/25 tilt_max 0.399
+dir=5 force~45N: fall 4/25 tilt_max 0.604
+dir=5 force~80N: fall 3/25 tilt_max 0.601
+dir=6 force~20N: fall 5/25 tilt_max 0.603
+dir=6 force~45N: fall 3/25 tilt_max 0.601
+dir=6 force~80N: fall 0/25 tilt_max 0.586
+dir=7 force~20N: fall 1/25 tilt_max 0.585
+dir=7 force~45N: fall 3/25 tilt_max 0.604
+dir=7 force~80N: fall 6/25 tilt_max 0.605
+saved data/g1_phase3_push_v1_com_v1.npz: 600 episodes, 578165 ticks
+=== collect data/g1_phase3_initstate_v1_com_v1.npz : .venv-mujoco/bin/python -u scripts/collect_phase3_initstate.py --episodes-per-cell 40 --seed 20261221 --com-v1 --out data/g1_phase3_initstate_v1_com_v1.npz ===
+pose=0.02 vel=0.0: fall 5/40 tilt_max 0.606
+pose=0.02 vel=0.15: fall 11/40 tilt_max 0.604
+pose=0.02 vel=0.3: fall 17/40 tilt_max 0.605
+pose=0.04 vel=0.0: fall 13/40 tilt_max 0.604
+pose=0.04 vel=0.15: fall 10/40 tilt_max 0.605
+pose=0.04 vel=0.3: fall 18/40 tilt_max 0.605
+pose=0.06 vel=0.0: fall 19/40 tilt_max 0.602
+pose=0.06 vel=0.15: fall 14/40 tilt_max 0.602
+pose=0.06 vel=0.3: fall 23/40 tilt_max 0.606
+saved data/g1_phase3_initstate_v1_com_v1.npz: 360 episodes, 318827 ticks
+=== collect data/g1_phase3_domain_v1_com_v1.npz : .venv-mujoco/bin/python -u scripts/collect_phase3_domain.py --episodes-per-cell 40 --seed 20261223 --com-v1 --out data/g1_phase3_domain_v1_com_v1.npz ===
+friction=0.5 mass=0.85: fall 22/40 tilt_max 0.605
+friction=0.5 mass=1.0: fall 6/40 tilt_max 0.603
+friction=0.5 mass=1.15: fall 2/40 tilt_max 0.602
+friction=1.0 mass=0.85: fall 11/40 tilt_max 0.606
+friction=1.0 mass=1.0: fall 6/40 tilt_max 0.606
+friction=1.0 mass=1.15: fall 1/40 tilt_max 0.602
+friction=1.5 mass=0.85: fall 7/40 tilt_max 0.602
+friction=1.5 mass=1.0: fall 1/40 tilt_max 0.603
+friction=1.5 mass=1.15: fall 1/40 tilt_max 0.601
+saved data/g1_phase3_domain_v1_com_v1.npz: 360 episodes, 341410 ticks
+=== collect data/g1_phase3_curriculum_v1_com_v1.npz : .venv-mujoco/bin/python -u scripts/collect_phase3_curriculum.py --episodes-per-cell 40 --seed 20261225 --com-v1 --out data/g1_phase3_curriculum_v1_com_v1.npz ===
+n=2 frac=0.35: fall 5/40 tilt_max 0.606
+n=2 frac=0.6: fall 8/40 tilt_max 0.605
+n=3 frac=0.25: fall 6/40 tilt_max 0.605
+n=3 frac=0.45: fall 4/40 tilt_max 0.605
+n=4 frac=0.2: fall 2/40 tilt_max 0.603
+n=4 frac=0.4: fall 2/40 tilt_max 0.602
+n=6 frac=0.15: fall 0/40 tilt_max 0.379
+n=6 frac=0.35: fall 3/40 tilt_max 0.607
+n=8 frac=0.15: fall 2/40 tilt_max 0.593
+n=8 frac=0.35: fall 8/40 tilt_max 0.606
+saved data/g1_phase3_curriculum_v1_com_v1.npz: 400 episodes, 393044 ticks
+=== collect data/g1_phase3_target_v1_com_v1.npz : .venv-mujoco/bin/python -u scripts/collect_phase3_target.py --episodes-per-cell 60 --seed 20261227 --com-v1 --out data/g1_phase3_target_v1_com_v1.npz ===
+target_vx=-0.30: fall 38/60 tilt_max 0.607 achieved_vx -0.111
+target_vx=-0.15: fall 8/60 tilt_max 0.606 achieved_vx -0.028
+target_vx=+0.00: fall 6/60 tilt_max 0.605 achieved_vx -0.002
+target_vx=+0.15: fall 10/60 tilt_max 0.605 achieved_vx +0.008
+target_vx=+0.30: fall 25/60 tilt_max 0.605 achieved_vx +0.014
+target_vx=+0.50: fall 20/60 tilt_max 0.607 achieved_vx +0.056
+saved data/g1_phase3_target_v1_com_v1.npz: 360 episodes, 344807 ticks
+=== collect data/g1_com_perturb_mass_v1.npz : .venv-mujoco/bin/python -u scripts/collect_com_perturb.py --mode mass --episodes-per-cell 30 --seed 20261229 --out data/g1_com_perturb_mass_v1.npz ===
+payload0.0_x-0.12: fall 8/30 com_x[-0.539,0.554] com_y[-0.225,0.282]
+payload0.0_x0.0: fall 5/30 com_x[-0.534,0.548] com_y[-0.246,0.211]
+payload0.0_x0.12: fall 5/30 com_x[-0.533,0.266] com_y[-0.328,0.120]
+payload3.0_x-0.12: fall 9/30 com_x[-0.580,0.053] com_y[-0.274,0.207]
+payload3.0_x0.0: fall 3/30 com_x[-0.557,0.276] com_y[-0.205,0.110]
+payload3.0_x0.12: fall 4/30 com_x[-0.468,0.568] com_y[-0.391,0.366]
+payload6.0_x-0.12: fall 11/30 com_x[-0.598,0.038] com_y[-0.346,0.355]
+payload6.0_x0.0: fall 3/30 com_x[-0.410,0.190] com_y[-0.362,0.413]
+payload6.0_x0.12: fall 5/30 com_x[-0.268,0.589] com_y[-0.381,0.381]
+payload10.0_x-0.12: fall 14/30 com_x[-0.623,0.051] com_y[-0.244,0.384]
+payload10.0_x0.0: fall 0/30 com_x[-0.122,0.104] com_y[-0.250,0.297]
+payload10.0_x0.12: fall 1/30 com_x[-0.004,0.193] com_y[-0.239,0.395]
+saved data/g1_com_perturb_mass_v1.npz: 360 episodes, 342143 ticks
+=== collect data/g1_com_perturb_passive_v1.npz : .venv-mujoco/bin/python -u scripts/collect_com_perturb.py --mode passive --episodes-per-cell 30 --seed 20261230 --out data/g1_com_perturb_passive_v1.npz ===
+dir0_f25.0: fall 5/30 com_x[-0.435,0.552] com_y[-0.117,0.322]
+dir0_f50.0: fall 23/30 com_x[-0.133,0.551] com_y[-0.153,0.338]
+dir0_f75.0: fall 30/30 com_x[-0.059,0.558] com_y[-0.294,0.340]
+dir1_f25.0: fall 9/30 com_x[-0.530,0.194] com_y[-0.089,0.392]
+dir1_f50.0: fall 28/30 com_x[-0.521,0.137] com_y[-0.055,0.397]
+dir1_f75.0: fall 30/30 com_x[-0.520,0.310] com_y[-0.115,0.397]
+dir2_f25.0: fall 6/30 com_x[-0.539,0.254] com_y[-0.301,0.286]
+dir2_f50.0: fall 29/30 com_x[-0.538,0.314] com_y[-0.300,0.341]
+dir2_f75.0: fall 30/30 com_x[-0.541,0.100] com_y[-0.263,0.193]
+dir3_f25.0: fall 7/30 com_x[-0.521,0.307] com_y[-0.368,0.054]
+dir3_f50.0: fall 23/30 com_x[-0.474,0.153] com_y[-0.384,0.038]
+dir3_f75.0: fall 29/30 com_x[-0.364,0.120] com_y[-0.391,0.026]
+saved data/g1_com_perturb_passive_v1.npz: 360 episodes, 293649 ticks
+=== collect data/g1_com_perturb_missing_v1.npz : .venv-mujoco/bin/python -u scripts/collect_com_perturb.py --mode missing --episodes-per-cell 30 --seed 20261231 --out data/g1_com_perturb_missing_v1.npz ===
+foot_loss_left: fall 30/30 com_x[-0.146,0.099] com_y[-0.028,0.438]
+foot_loss_right: fall 27/30 com_x[-0.422,0.309] com_y[-0.651,0.043]
+shank_loss_left: fall 24/30 com_x[-0.567,0.575] com_y[-0.405,0.306]
+shank_loss_right: fall 18/30 com_x[-0.515,0.479] com_y[-0.235,0.322]
+arm_loss_left: fall 0/30 com_x[-0.415,0.354] com_y[-0.198,0.041]
+arm_loss_right: fall 1/30 com_x[-0.494,0.168] com_y[-0.163,0.221]
+knee_torque_loss_left: fall 3/30 com_x[-0.305,0.100] com_y[-0.153,0.361]
+knee_torque_loss_right: fall 3/30 com_x[-0.303,0.136] com_y[-0.213,0.351]
+hip_torque_loss_left: fall 3/30 com_x[-0.079,0.299] com_y[-0.260,0.063]
+hip_torque_loss_right: fall 4/30 com_x[-0.140,0.200] com_y[-0.305,0.279]
+ankle_lock_left: fall 2/30 com_x[-0.536,0.093] com_y[-0.143,0.306]
+ankle_lock_right: fall 3/30 com_x[-0.533,0.114] com_y[-0.376,0.351]
+saved data/g1_com_perturb_missing_v1.npz: 360 episodes, 335044 ticks
+=== ALL COLLECTION DONE ===
+stand_h70: fall 1/30 com_mean [0.013 0.001 0.689]
+stand_h60: fall 7/30 com_mean [-0.005  0.001  0.675]
+squat: fall 8/30 com_mean [-0.003 -0.013  0.66 ]
+sit_approx: fall 29/30 com_mean [-0.069 -0.014  0.627]
+lean_fwd: fall 4/30 com_mean [ 0.066 -0.     0.688]
+lean_back: fall 2/30 com_mean [0.034 0.    0.69 ]
+lean_side: fall 5/30 com_mean [-0.008 -0.021  0.689]
+single_left: fall 30/30 com_mean [-0.005 -0.098  0.683]
+single_right: fall 30/30 com_mean [0.007 0.062 0.682]
+injured_left: fall 16/30 com_mean [-0.006  0.044  0.683]
+injured_right: fall 4/30 com_mean [-0.007 -0.03   0.686]
+transition: fall 30/30 com_mean [-0.086 -0.061  0.66 ]
+saved data/g1_com_posture_v1.npz: 360 episodes, 307444 ticks

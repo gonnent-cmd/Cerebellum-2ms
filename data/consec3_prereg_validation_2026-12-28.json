@@ -1,0 +1,659 @@
+{
+  "test": "consec3 pre-registered validation, fresh seeds 600-611",
+  "date": "2026-12-28",
+  "prereg": "~/workspace/proactivity/consec3-prereg-2026-12-28.md",
+  "note": "offline alpha on shadow err series, no feedback; no training; runtime unchanged; final 400-419 / v6 reserve 500-511 untouched; seeds 600-611 now consumed",
+  "criteria": {
+    "1_worst_seed_frac_lt_0p15_le_1pct": {
+      "value": 0.091,
+      "pass": false
+    },
+    "2_worst_seed_deficit_le_0p05s": {
+      "value": 0.0619,
+      "pass": false
+    },
+    "3_fall_lead_ge_20ms": {
+      "falls": 9,
+      "leads_ms": [
+        1218.0,
+        90.0,
+        148.0,
+        266.0,
+        326.0,
+        62.0,
+        304.0,
+        1948.0,
+        242.0
+      ],
+      "pass": true
+    },
+    "4_sensitivity_pooled_le_5pct": {
+      "consec2": 0.0419,
+      "consec4": 0.0081,
+      "pass": true
+    }
+  },
+  "verdict_pass": false,
+  "pooled_frac_lt_0p15": {
+    "current": 0.0919,
+    "consec2": 0.0419,
+    "consec3": 0.0158,
+    "consec4": 0.0081,
+    "consec3+bypass": 0.0159
+  },
+  "trials": [
+    {
+      "seed": 600,
+      "fallen": true,
+      "ticks": 3121,
+      "healthy_motion_ticks": 1000,
+      "healthy_bad_frac": 0.003,
+      "healthy_max_bad_run": 1,
+      "healthy_runs_ge3_per_min": 0.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.2456,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0033,
+          "first_tick_alpha_lt_0p15": 2135,
+          "fall_lead_ms": 1970.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 2492,
+          "fall_lead_ms": 1256.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 2511,
+          "fall_lead_ms": 1218.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 3036,
+          "fall_lead_ms": 168.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 2511,
+          "fall_lead_ms": 1218.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    },
+    {
+      "seed": 601,
+      "fallen": true,
+      "ticks": 4709,
+      "healthy_motion_ticks": 2000,
+      "healthy_bad_frac": 0.021,
+      "healthy_max_bad_run": 8,
+      "healthy_runs_ge3_per_min": 45.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.0606,
+          "healthy_frac_alpha_lt_0p15": 0.026,
+          "healthy_alpha_deficit_s": 0.0526,
+          "first_tick_alpha_lt_0p15": 1846,
+          "fall_lead_ms": 5724.0,
+          "recovery_s_after_8s": 1.228
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.1261,
+          "healthy_frac_alpha_lt_0p15": 0.0175,
+          "healthy_alpha_deficit_s": 0.0201,
+          "first_tick_alpha_lt_0p15": 1858,
+          "fall_lead_ms": 5700.0,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.176,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.013,
+          "first_tick_alpha_lt_0p15": 4663,
+          "fall_lead_ms": 90.0,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.215,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0047,
+          "first_tick_alpha_lt_0p15": 4671,
+          "fall_lead_ms": 74.0,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.1646,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0142,
+          "first_tick_alpha_lt_0p15": 4662,
+          "fall_lead_ms": 92.0,
+          "recovery_s_after_8s": 0.0
+        }
+      }
+    },
+    {
+      "seed": 602,
+      "fallen": true,
+      "ticks": 2385,
+      "healthy_motion_ticks": 885,
+      "healthy_bad_frac": 0.1209,
+      "healthy_max_bad_run": 5,
+      "healthy_runs_ge3_per_min": 169.492,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.0014,
+          "healthy_frac_alpha_lt_0p15": 0.2565,
+          "healthy_alpha_deficit_s": 0.1535,
+          "first_tick_alpha_lt_0p15": 89,
+          "fall_lead_ms": 4590.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.0606,
+          "healthy_frac_alpha_lt_0p15": 0.0814,
+          "healthy_alpha_deficit_s": 0.0523,
+          "first_tick_alpha_lt_0p15": 1813,
+          "fall_lead_ms": 1142.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.176,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0152,
+          "first_tick_alpha_lt_0p15": 2310,
+          "fall_lead_ms": 148.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.2298,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0059,
+          "first_tick_alpha_lt_0p15": 2328,
+          "fall_lead_ms": 112.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.176,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0152,
+          "first_tick_alpha_lt_0p15": 2305,
+          "fall_lead_ms": 158.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    },
+    {
+      "seed": 603,
+      "fallen": true,
+      "ticks": 1097,
+      "healthy_motion_ticks": 0,
+      "healthy_bad_frac": null,
+      "healthy_max_bad_run": 0,
+      "healthy_runs_ge3_per_min": null,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 58,
+          "fall_lead_ms": 2076.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 116,
+          "fall_lead_ms": 1960.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 963,
+          "fall_lead_ms": 266.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 967,
+          "fall_lead_ms": 258.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 963,
+          "fall_lead_ms": 266.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    },
+    {
+      "seed": 604,
+      "fallen": true,
+      "ticks": 1770,
+      "healthy_motion_ticks": 270,
+      "healthy_bad_frac": 0.0333,
+      "healthy_max_bad_run": 1,
+      "healthy_runs_ge3_per_min": 0.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.2298,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0116,
+          "first_tick_alpha_lt_0p15": 1563,
+          "fall_lead_ms": 412.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 1586,
+          "fall_lead_ms": 366.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 1606,
+          "fall_lead_ms": 326.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 1623,
+          "fall_lead_ms": 292.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 1606,
+          "fall_lead_ms": 326.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    },
+    {
+      "seed": 605,
+      "fallen": true,
+      "ticks": 2551,
+      "healthy_motion_ticks": 1000,
+      "healthy_bad_frac": 0.049,
+      "healthy_max_bad_run": 3,
+      "healthy_runs_ge3_per_min": 90.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.0238,
+          "healthy_frac_alpha_lt_0p15": 0.146,
+          "healthy_alpha_deficit_s": 0.0918,
+          "first_tick_alpha_lt_0p15": 1840,
+          "fall_lead_ms": 1420.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.118,
+          "healthy_frac_alpha_lt_0p15": 0.07,
+          "healthy_alpha_deficit_s": 0.0361,
+          "first_tick_alpha_lt_0p15": 1891,
+          "fall_lead_ms": 1318.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.2807,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0029,
+          "first_tick_alpha_lt_0p15": 2519,
+          "fall_lead_ms": 62.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 2532,
+          "fall_lead_ms": 36.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.2456,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0063,
+          "first_tick_alpha_lt_0p15": 2479,
+          "fall_lead_ms": 142.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    },
+    {
+      "seed": 606,
+      "fallen": true,
+      "ticks": 1801,
+      "healthy_motion_ticks": 301,
+      "healthy_bad_frac": 0.0432,
+      "healthy_max_bad_run": 1,
+      "healthy_runs_ge3_per_min": 0.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.215,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0123,
+          "first_tick_alpha_lt_0p15": 133,
+          "fall_lead_ms": 3334.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.2807,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0001,
+          "first_tick_alpha_lt_0p15": 1467,
+          "fall_lead_ms": 666.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 1648,
+          "fall_lead_ms": 304.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 1672,
+          "fall_lead_ms": 256.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 1648,
+          "fall_lead_ms": 304.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    },
+    {
+      "seed": 607,
+      "fallen": false,
+      "ticks": 5000,
+      "healthy_motion_ticks": 2000,
+      "healthy_bad_frac": 0.0675,
+      "healthy_max_bad_run": 12,
+      "healthy_runs_ge3_per_min": 195.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.0,
+          "healthy_frac_alpha_lt_0p15": 0.1535,
+          "healthy_alpha_deficit_s": 0.1833,
+          "first_tick_alpha_lt_0p15": 1693,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.0059,
+          "healthy_frac_alpha_lt_0p15": 0.0925,
+          "healthy_alpha_deficit_s": 0.0987,
+          "first_tick_alpha_lt_0p15": 1741,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.0434,
+          "healthy_frac_alpha_lt_0p15": 0.053,
+          "healthy_alpha_deficit_s": 0.0619,
+          "first_tick_alpha_lt_0p15": 1819,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.0845,
+          "healthy_frac_alpha_lt_0p15": 0.0505,
+          "healthy_alpha_deficit_s": 0.0473,
+          "first_tick_alpha_lt_0p15": 1823,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.0434,
+          "healthy_frac_alpha_lt_0p15": 0.053,
+          "healthy_alpha_deficit_s": 0.0649,
+          "first_tick_alpha_lt_0p15": 1819,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        }
+      }
+    },
+    {
+      "seed": 608,
+      "fallen": false,
+      "ticks": 5000,
+      "healthy_motion_ticks": 2000,
+      "healthy_bad_frac": 0.002,
+      "healthy_max_bad_run": 1,
+      "healthy_runs_ge3_per_min": 0.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.2626,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0039,
+          "first_tick_alpha_lt_0p15": 4138,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": 4182,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": null,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": null,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.3,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0,
+          "first_tick_alpha_lt_0p15": null,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        }
+      }
+    },
+    {
+      "seed": 609,
+      "fallen": true,
+      "ticks": 2884,
+      "healthy_motion_ticks": 1000,
+      "healthy_bad_frac": 0.1,
+      "healthy_max_bad_run": 8,
+      "healthy_runs_ge3_per_min": 330.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.0005,
+          "healthy_frac_alpha_lt_0p15": 0.168,
+          "healthy_alpha_deficit_s": 0.1098,
+          "first_tick_alpha_lt_0p15": 1832,
+          "fall_lead_ms": 2102.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.0149,
+          "healthy_frac_alpha_lt_0p15": 0.135,
+          "healthy_alpha_deficit_s": 0.072,
+          "first_tick_alpha_lt_0p15": 1865,
+          "fall_lead_ms": 2036.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.0647,
+          "healthy_frac_alpha_lt_0p15": 0.091,
+          "healthy_alpha_deficit_s": 0.0473,
+          "first_tick_alpha_lt_0p15": 1909,
+          "fall_lead_ms": 1948.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.2011,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0166,
+          "first_tick_alpha_lt_0p15": 2858,
+          "fall_lead_ms": 50.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.0496,
+          "healthy_frac_alpha_lt_0p15": 0.092,
+          "healthy_alpha_deficit_s": 0.0504,
+          "first_tick_alpha_lt_0p15": 1908,
+          "fall_lead_ms": 1950.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    },
+    {
+      "seed": 610,
+      "fallen": false,
+      "ticks": 5000,
+      "healthy_motion_ticks": 2000,
+      "healthy_bad_frac": 0.0385,
+      "healthy_max_bad_run": 6,
+      "healthy_runs_ge3_per_min": 60.0,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": 0.0291,
+          "healthy_frac_alpha_lt_0p15": 0.1225,
+          "healthy_alpha_deficit_s": 0.1496,
+          "first_tick_alpha_lt_0p15": 1824,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.082
+        },
+        "consec2": {
+          "healthy_alpha_min": 0.1441,
+          "healthy_frac_alpha_lt_0p15": 0.0125,
+          "healthy_alpha_deficit_s": 0.0227,
+          "first_tick_alpha_lt_0p15": 1841,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3": {
+          "healthy_alpha_min": 0.2011,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0088,
+          "first_tick_alpha_lt_0p15": null,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec4": {
+          "healthy_alpha_min": 0.2298,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0051,
+          "first_tick_alpha_lt_0p15": null,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": 0.2011,
+          "healthy_frac_alpha_lt_0p15": 0.0,
+          "healthy_alpha_deficit_s": 0.0098,
+          "first_tick_alpha_lt_0p15": 2299,
+          "fall_lead_ms": null,
+          "recovery_s_after_8s": 0.0
+        }
+      }
+    },
+    {
+      "seed": 611,
+      "fallen": true,
+      "ticks": 1023,
+      "healthy_motion_ticks": 0,
+      "healthy_bad_frac": null,
+      "healthy_max_bad_run": 0,
+      "healthy_runs_ge3_per_min": null,
+      "rules": {
+        "current": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 39,
+          "fall_lead_ms": 1966.0,
+          "recovery_s_after_8s": null
+        },
+        "consec2": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 112,
+          "fall_lead_ms": 1820.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 901,
+          "fall_lead_ms": 242.0,
+          "recovery_s_after_8s": null
+        },
+        "consec4": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 906,
+          "fall_lead_ms": 232.0,
+          "recovery_s_after_8s": null
+        },
+        "consec3+bypass": {
+          "healthy_alpha_min": null,
+          "healthy_frac_alpha_lt_0p15": null,
+          "healthy_alpha_deficit_s": null,
+          "first_tick_alpha_lt_0p15": 901,
+          "fall_lead_ms": 242.0,
+          "recovery_s_after_8s": null
+        }
+      }
+    }
+  ],
+  "wall_s": 133.3
+}

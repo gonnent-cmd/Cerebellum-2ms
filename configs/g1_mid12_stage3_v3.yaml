@@ -1,0 +1,68 @@
+# ~12.8M mid model, Stage 3 forward-head training on G1 merged v3.
+# Capacity test decided 2026-12-18 after v3 (5.7M) completion:
+# grouped eval on merged v2 held-out, naive 0.4229 in v3 normaliser
+# scale, 0.3559 converted per-dimension to v2 scale vs v2 best
+# 0.3876 (-8.2%). Contact (Fz+CoP) still dominates converted MSE
+# share (21.3%+23.9%=45.2%, was 40.5%) and improved least in
+# absolute RMSE (Fz 0.7260 vs 0.7452, CoP 0.5428 vs 0.5615) after
+# the Phase 3 contact-heavy data expansion, so test capacity next
+# before collecting more of the same. From scratch (dims differ,
+# no warm restart possible): d_model 384 / mlp 1536 / state 192 /
+# 6 layers = 12,802,242 params. 6 epochs x 2,469 steps, peak lr
+# 0.001 (from-scratch value, as phase 1), decay_frac 0.25.
+# Forward head only. Compare decay-end checkpoint on merged v2
+# held-out with --reference-stats v2 stats vs 0.3559 (v3 5.7M).
+# Launch/resume: systemd unit g1-mid12-train, Restart=on-failure,
+# RestartSec=5; first launch no --resume, later relaunches
+# --resume checkpoints/g1_mid12_stage3_v3.pt.
+model:
+  name: cerebellar-control-mid12-g1-stage3-v3
+  d_model: 384
+  num_layers: 6
+  mlp_hidden: 1536
+  state_dim: 192
+  input_dim: 89
+  forward_dim: 39
+  inverse_dim: 27
+  num_joints: 12
+  num_synergies: 8
+  dropout: 0.0
+
+training:
+  batch_size: 32
+  seq_len: 64
+  stride: 32
+  num_workers: 0
+  lr: 0.001
+  lr_min_ratio: 0.1
+  warmup_frac: 0.03
+  decay_frac: 0.25
+  epochs: 6
+  weight_decay: 0.01
+  grad_clip: 1.0
+  forward_loss_weight: 1.0
+  inverse_loss_weight: 0.0
+  # Epoch-end validation on a fixed evenly-spaced subset: full val is
+  # 19,926 windows / 623 batches, long enough that a VM restart during
+  # evaluate() lost epoch 0's metric and best-checkpoint chance
+  # (2026-12-18). Same subset every epoch, so within-run comparison
+  # stays valid; the capacity conclusion still uses the full grouped
+  # eval on merged v2 held-out after training, not this number.
+  val_max_windows: 2048
+  optimizer: muon_adamw
+  mixed_precision: none
+
+data:
+  source: g1_stage3_merged_v3
+  num_sequences: 400
+  seq_len: 64
+  train_split: 0.8
+  normalise: true
+
+latency:
+  budget_ms: 2.0
+  target_device: "onboard accelerator (deployed, quantised); training on Muse VM CPU"
+
+checkpoints:
+  dir: checkpoints
+  save_every_epochs: 1

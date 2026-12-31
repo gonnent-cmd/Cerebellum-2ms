@@ -1,0 +1,66 @@
+# 12.8M LR-vs-capacity separation run, decided by the 2026-12-20
+# contingency tree after the 6-epoch capacity test finished
+# 2026-12-21: decay-end subset val 0.3896, but full grouped eval on
+# merged v2 held-out converted per-dimension to v2 scale = 0.3979
+# vs 5.7M v3 0.3559 (11.8% worse; data/mid12_grouped_eval.md).
+# Tree branch "clearly worse": warm-restart at half peak LR
+# (0.0005) for 2 epochs with a full decay tail, to separate
+# LR misfit from capacity uselessness before abandoning scaling.
+# The tree named the epoch-1 best checkpoint, but it was
+# overwritten (best.pt.bak holds epoch 4, subset val 0.4616, the
+# best stable-phase point, before decay from epoch 4.5). Warm
+# restart therefore starts from a preserved copy,
+# checkpoints/g1_mid12_stage3_v3_epoch4.pt; 4 + 2 epochs keeps
+# total exposure equal to the original 6-epoch run.
+# Launch: systemd unit g1-mid12-lr5-train, Restart=on-failure,
+# RestartSec=5, first launch --warm-restart
+# checkpoints/g1_mid12_stage3_v3_epoch4.pt --out
+# checkpoints/g1_mid12_stage3_v3_lr5.pt; later relaunches MUST
+# --resume checkpoints/g1_mid12_stage3_v3_lr5.pt, never repeat
+# the warm restart. Judge only by decay-end grouped eval on
+# merged v2 converted vs 0.3559; subset val is within-run only.
+model:
+  name: cerebellar-control-mid12-g1-stage3-v3-lr5
+  d_model: 384
+  num_layers: 6
+  mlp_hidden: 1536
+  state_dim: 192
+  input_dim: 89
+  forward_dim: 39
+  inverse_dim: 27
+  num_joints: 12
+  num_synergies: 8
+  dropout: 0.0
+
+training:
+  batch_size: 32
+  seq_len: 64
+  stride: 32
+  num_workers: 0
+  lr: 0.0005
+  lr_min_ratio: 0.1
+  warmup_frac: 0.03
+  decay_frac: 0.25
+  epochs: 2
+  weight_decay: 0.01
+  grad_clip: 1.0
+  forward_loss_weight: 1.0
+  inverse_loss_weight: 0.0
+  val_max_windows: 2048
+  optimizer: muon_adamw
+  mixed_precision: none
+
+data:
+  source: g1_stage3_merged_v3
+  num_sequences: 400
+  seq_len: 64
+  train_split: 0.8
+  normalise: true
+
+latency:
+  budget_ms: 2.0
+  target_device: "onboard accelerator (deployed, quantised); training on Muse VM CPU"
+
+checkpoints:
+  dir: checkpoints
+  save_every_epochs: 1

@@ -1,0 +1,57 @@
+# Full ~100M control model, Stage 3 forward-head training on G1
+# babbling, sized for one RTX 4090 (24 GB). Forward head only
+# (inverse_loss_weight 0 on babbling data; inverse training starts
+# with teacher/DAgger data in later stages).
+model:
+  name: cerebellar-control-mid-g1-stage3-v3
+  d_model: 256
+  num_layers: 6
+  mlp_hidden: 1024
+  state_dim: 128
+  input_dim: 89
+  forward_dim: 39
+  inverse_dim: 27
+  num_joints: 12
+  num_synergies: 8
+  dropout: 0.0
+
+training:
+  batch_size: 32
+  seq_len: 64
+  stride: 32
+  num_workers: 0
+  lr: 0.0005
+  lr_min_ratio: 0.1
+  warmup_frac: 0.03
+  decay_frac: 0.25
+  epochs: 4
+  weight_decay: 0.01
+  grad_clip: 1.0
+  forward_loss_weight: 1.0
+  inverse_loss_weight: 0.0
+  optimizer: muon_adamw
+  mixed_precision: none
+
+data:
+  source: g1_stage3_merged_v3
+  num_sequences: 400
+  seq_len: 64
+  train_split: 0.8
+  normalise: true
+
+latency:
+  budget_ms: 2.0
+  target_device: "onboard accelerator (deployed, quantised); training on RTX 4090"
+
+checkpoints:
+  dir: checkpoints
+  save_every_epochs: 1
+# v3 (2026-12-17): warm restart from checkpoints/g1_mid_stage3_v2_best.pt
+# (epoch 11, val 0.3876 on v2 held-out) on merged v3 = v2 + Phase 3
+# batches 1-5 (3,322,665 ticks). Peak LR halved vs phase 2 to protect
+# converged weights while adapting to the new coverage (60% of mix);
+# decay_frac 0.25 = full final-epoch decay tail. Normalisers refit on
+# v3 train split. Compare decay-end checkpoints only; v3 val set is
+# NOT the v2 held-out, so grouped eval on merged v2 is the like-for-
+# like check vs 0.3876. First launch: --warm-restart v2_best; later
+# restarts: --resume checkpoints/g1_mid_stage3_v3.pt.

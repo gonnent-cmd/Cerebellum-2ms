@@ -1,0 +1,57 @@
+{
+  "episodes": 9,
+  "ticks": 7931,
+  "cells": {
+    "p0.02_v0.0": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.6034,
+      "max_tilt_max": 0.6034
+    },
+    "p0.02_v0.15": {
+      "fall_rate": 0.0,
+      "max_tilt_mean": 0.3809,
+      "max_tilt_max": 0.3809
+    },
+    "p0.02_v0.3": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.579,
+      "max_tilt_max": 0.579
+    },
+    "p0.04_v0.0": {
+      "fall_rate": 0.0,
+      "max_tilt_mean": 0.1264,
+      "max_tilt_max": 0.1264
+    },
+    "p0.04_v0.15": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.6047,
+      "max_tilt_max": 0.6047
+    },
+    "p0.04_v0.3": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.604,
+      "max_tilt_max": 0.604
+    },
+    "p0.06_v0.0": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.537,
+      "max_tilt_max": 0.537
+    },
+    "p0.06_v0.15": {
+      "fall_rate": 0.0,
+      "max_tilt_mean": 0.2773,
+      "max_tilt_max": 0.2773
+    },
+    "p0.06_v0.3": {
+      "fall_rate": 0.0,
+      "max_tilt_mean": 0.3622,
+      "max_tilt_max": 0.3622
+    }
+  },
+  "meta": {
+    "seed": 20261221,
+    "episodes_per_cell": 1,
+    "max_steps": 1000,
+    "com_v1": true
+  }
+}

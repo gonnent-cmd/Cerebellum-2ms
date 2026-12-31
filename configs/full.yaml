@@ -1,0 +1,52 @@
+# Full control-model config (~100M parameters, verified by count_params()).
+# This is a CONTROL model, not a language model: continuous I/O only,
+# no vocabulary, no tokens, no text. Do NOT copy the 14-layer d768
+# language configs from 100m-training-starter.md here.
+model:
+  name: cerebellar-control-full
+  d_model: 768
+  num_layers: 12
+  mlp_hidden: 3072
+  state_dim: 256          # internal recurrent (cerebellar) state, per spec
+  input_dim: 89           # 36 proprio + 12 vestibular/body + 8 contact + 6 target + 27 efference copy
+  forward_dim: 39         # predicted next-tick state
+  inverse_dim: 27         # 8 synergy + 8 stiffness + 8 damping + 1 CPG phase + 2 foot placement
+  num_joints: 12
+  num_synergies: 8
+  dropout: 0.0
+
+training:
+  batch_size: 64
+  seq_len: 64             # 64 ticks x 2ms = 128ms of context per window
+  lr: 0.001
+  lr_min_ratio: 0.1
+  warmup_frac: 0.05
+  decay_frac: 0.20        # WSD: warmup -> stable -> decay
+  epochs: 10
+  weight_decay: 0.01
+  grad_clip: 1.0
+  forward_loss_weight: 1.0
+  inverse_loss_weight: 1.0
+  optimizer: muon_adamw   # Muon for 2-D matrices, AdamW for 1-D / norms / biases
+  mixed_precision: bf16    # GPU only; CPU smoke test uses fp32
+
+data:
+  source: mock            # mock | mujoco | isaac | real
+  num_sequences: 4096
+  seq_len: 64
+  train_split: 0.9
+  normalise: true
+
+latency:
+  budget_ms: 2.0
+  target_device: "onboard GPU (e.g. Orin-class or better, TensorRT / INT8)"
+  note: "Single-step 2ms budget is for the deployed, quantised model on
+    onboard accelerators. It is NOT expected on this 1.5-CPU / 6GB VM."
+
+checkpoints:
+  dir: checkpoints
+  save_every_epochs: 1
+
+# Parameter count (count_params.py / smoke test): ~99.9M total.
+# Breakdown (approx): 12 trunk blocks x ~8.27M = ~99.2M, state projection
+# + state GRU ~0.59M, input proj + heads + synergy map ~0.1M.
