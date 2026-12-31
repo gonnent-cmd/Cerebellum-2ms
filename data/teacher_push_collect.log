@@ -1,0 +1,25 @@
+dir=0 force~20N: fall 1/25 tilt_max 0.602
+dir=0 force~45N: fall 3/25 tilt_max 0.603
+dir=0 force~80N: fall 15/25 tilt_max 0.606
+dir=1 force~20N: fall 1/25 tilt_max 0.603
+dir=1 force~45N: fall 3/25 tilt_max 0.604
+dir=1 force~80N: fall 8/25 tilt_max 0.602
+dir=2 force~20N: fall 2/25 tilt_max 0.595
+dir=2 force~45N: fall 3/25 tilt_max 0.606
+dir=2 force~80N: fall 13/25 tilt_max 0.604
+dir=3 force~20N: fall 2/25 tilt_max 0.603
+dir=3 force~45N: fall 3/25 tilt_max 0.570
+dir=3 force~80N: fall 8/25 tilt_max 0.604
+dir=4 force~20N: fall 2/25 tilt_max 0.558
+dir=4 force~45N: fall 1/25 tilt_max 0.570
+dir=4 force~80N: fall 14/25 tilt_max 0.575
+dir=5 force~20N: fall 2/25 tilt_max 0.603
+dir=5 force~45N: fall 4/25 tilt_max 0.604
+dir=5 force~80N: fall 9/25 tilt_max 0.600
+dir=6 force~20N: fall 1/25 tilt_max 0.563
+dir=6 force~45N: fall 4/25 tilt_max 0.603
+dir=6 force~80N: fall 11/25 tilt_max 0.603
+dir=7 force~20N: fall 0/25 tilt_max 0.226
+dir=7 force~45N: fall 3/25 tilt_max 0.600
+dir=7 force~80N: fall 2/25 tilt_max 0.604
+saved data/g1_teacher_push_v1.npz: 600 episodes, 574911 ticks, fall_rate 0.192, synergy range [-0.363,1.384], outside[0,1] 0.0177, resid median 0.0222 p99 0.4320

@@ -1,0 +1,202 @@
+{
+  "baseline_envelope_n": {
+    "+x": 50,
+    "-x": 0,
+    "+y": 75,
+    "-y": 75
+  },
+  "sweep": [
+    {
+      "ankle_gain": 0.0,
+      "hip_gain": 1.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 50,
+        "-x": 0,
+        "+y": 75,
+        "-y": 75
+      },
+      "score": 200
+    },
+    {
+      "ankle_gain": 0.0,
+      "hip_gain": 2.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 50,
+        "-x": 0,
+        "+y": 75,
+        "-y": 75
+      },
+      "score": 200
+    },
+    {
+      "ankle_gain": 0.0,
+      "hip_gain": 3.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 50,
+        "-x": 0,
+        "+y": 75,
+        "-y": 75
+      },
+      "score": 200
+    },
+    {
+      "ankle_gain": 1.0,
+      "hip_gain": 0.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 1.0,
+      "hip_gain": 1.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 1.0,
+      "hip_gain": 2.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 1.0,
+      "hip_gain": 3.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 2.0,
+      "hip_gain": 0.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 2.0,
+      "hip_gain": 1.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 2.0,
+      "hip_gain": 2.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 2.0,
+      "hip_gain": 3.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 3.0,
+      "hip_gain": 0.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 3.0,
+      "hip_gain": 1.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 3.0,
+      "hip_gain": 2.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    },
+    {
+      "ankle_gain": 3.0,
+      "hip_gain": 3.0,
+      "crouch_gain": 0.0,
+      "envelope": {
+        "+x": 0,
+        "-x": 0,
+        "+y": 0,
+        "-y": 0
+      },
+      "score": 0
+    }
+  ],
+  "best": {
+    "ankle_gain": 0.0,
+    "hip_gain": 1.0,
+    "crouch_gain": 0.0,
+    "envelope": {
+      "+x": 50,
+      "-x": 0,
+      "+y": 75,
+      "-y": 75
+    },
+    "score": 200
+  }
+}

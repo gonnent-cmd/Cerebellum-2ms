@@ -1,0 +1,5007 @@
+{
+  "stage": 1,
+  "body_mjcf": "third_party/mujoco_menagerie/unitree_g1/scene.xml",
+  "inventory": {
+    "bodies": [
+      {
+        "name": "pelvis",
+        "mass_kg": 3.813,
+        "pos_in_parent": [
+          0.0,
+          0.0,
+          0.793
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0488,
+              0.0645,
+              0.0789
+            ],
+            "pos": [
+              -0.0,
+              -0.0,
+              -0.0764
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0678,
+              0.0734,
+              0.0608
+            ],
+            "pos": [
+              0.0007,
+              0.0,
+              -0.0786
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0678,
+              0.0734,
+              0.0608
+            ],
+            "pos": [
+              0.0007,
+              0.0,
+              -0.0786
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_hip_pitch_link",
+        "mass_kg": 1.35,
+        "pos_in_parent": [
+          0.0,
+          0.0645,
+          -0.1027
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0393,
+              0.052,
+              0.0759
+            ],
+            "pos": [
+              -0.0009,
+              0.0471,
+              -0.0263
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0393,
+              0.052,
+              0.0759
+            ],
+            "pos": [
+              -0.0009,
+              0.0471,
+              -0.0263
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_hip_roll_link",
+        "mass_kg": 1.52,
+        "pos_in_parent": [
+          0.0,
+          0.052,
+          -0.0305
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0586,
+              0.0491,
+              0.1069
+            ],
+            "pos": [
+              0.0357,
+              -0.0004,
+              -0.0677
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0586,
+              0.0491,
+              0.1069
+            ],
+            "pos": [
+              0.0357,
+              -0.0004,
+              -0.0677
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_hip_yaw_link",
+        "mass_kg": 1.702,
+        "pos_in_parent": [
+          0.025,
+          0.0,
+          -0.1241
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0447,
+              0.0599,
+              0.1464
+            ],
+            "pos": [
+              -0.0307,
+              -0.0032,
+              -0.0926
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0447,
+              0.0599,
+              0.1464
+            ],
+            "pos": [
+              -0.0307,
+              -0.0032,
+              -0.0926
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_knee_link",
+        "mass_kg": 1.932,
+        "pos_in_parent": [
+          -0.0783,
+          0.0021,
+          -0.1773
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0477,
+              0.0572,
+              0.1928
+            ],
+            "pos": [
+              0.0123,
+              0.0027,
+              -0.1228
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0477,
+              0.0572,
+              0.1928
+            ],
+            "pos": [
+              0.0123,
+              0.0027,
+              -0.1228
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_ankle_pitch_link",
+        "mass_kg": 0.074,
+        "pos_in_parent": [
+          0.0,
+          -0.0001,
+          -0.3
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0065,
+              0.018,
+              0.0238
+            ],
+            "pos": [
+              -0.0041,
+              0.0001,
+              -0.0086
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0065,
+              0.018,
+              0.0238
+            ],
+            "pos": [
+              -0.0041,
+              0.0001,
+              -0.0086
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_ankle_roll_link",
+        "mass_kg": 0.608,
+        "pos_in_parent": [
+          0.0,
+          0.0,
+          -0.0176
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0386,
+              0.0378,
+              0.1172
+            ],
+            "pos": [
+              0.0265,
+              0.0001,
+              -0.0141
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              -0.05,
+              0.025,
+              -0.03
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              -0.05,
+              -0.025,
+              -0.03
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              0.12,
+              0.03,
+              -0.03
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              0.12,
+              -0.03,
+              -0.03
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_hip_pitch_link",
+        "mass_kg": 1.35,
+        "pos_in_parent": [
+          0.0,
+          -0.0645,
+          -0.1027
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0393,
+              0.052,
+              0.0759
+            ],
+            "pos": [
+              -0.0009,
+              -0.0471,
+              -0.0263
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0393,
+              0.052,
+              0.0759
+            ],
+            "pos": [
+              -0.0009,
+              -0.0471,
+              -0.0263
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_hip_roll_link",
+        "mass_kg": 1.52,
+        "pos_in_parent": [
+          0.0,
+          -0.052,
+          -0.0305
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0586,
+              0.0491,
+              0.1069
+            ],
+            "pos": [
+              0.0357,
+              0.0004,
+              -0.0677
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0586,
+              0.0491,
+              0.1069
+            ],
+            "pos": [
+              0.0357,
+              0.0004,
+              -0.0677
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_hip_yaw_link",
+        "mass_kg": 1.702,
+        "pos_in_parent": [
+          0.025,
+          0.0,
+          -0.1241
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0447,
+              0.0599,
+              0.1464
+            ],
+            "pos": [
+              -0.0307,
+              0.0032,
+              -0.0926
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0447,
+              0.0599,
+              0.1464
+            ],
+            "pos": [
+              -0.0307,
+              0.0032,
+              -0.0926
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_knee_link",
+        "mass_kg": 1.932,
+        "pos_in_parent": [
+          -0.0783,
+          -0.0021,
+          -0.1773
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0477,
+              0.0572,
+              0.1928
+            ],
+            "pos": [
+              0.0123,
+              -0.0027,
+              -0.1228
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0477,
+              0.0572,
+              0.1928
+            ],
+            "pos": [
+              0.0123,
+              -0.0027,
+              -0.1228
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_ankle_pitch_link",
+        "mass_kg": 0.074,
+        "pos_in_parent": [
+          0.0,
+          0.0001,
+          -0.3
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0065,
+              0.018,
+              0.0238
+            ],
+            "pos": [
+              -0.0041,
+              -0.0001,
+              -0.0086
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0065,
+              0.018,
+              0.0238
+            ],
+            "pos": [
+              -0.0041,
+              -0.0001,
+              -0.0086
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_ankle_roll_link",
+        "mass_kg": 0.608,
+        "pos_in_parent": [
+          0.0,
+          0.0,
+          -0.0176
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0386,
+              0.0378,
+              0.1172
+            ],
+            "pos": [
+              0.0265,
+              -0.0001,
+              -0.0141
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              -0.05,
+              0.025,
+              -0.03
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              -0.05,
+              -0.025,
+              -0.03
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              0.12,
+              0.03,
+              -0.03
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_SPHERE",
+            "size": [
+              0.005,
+              0.0,
+              0.0
+            ],
+            "pos": [
+              0.12,
+              -0.03,
+              -0.03
+            ]
+          }
+        ]
+      },
+      {
+        "name": "waist_yaw_link",
+        "mass_kg": 0.214,
+        "pos_in_parent": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0409,
+              0.0425,
+              0.0475
+            ],
+            "pos": [
+              0.0038,
+              -0.0,
+              0.0156
+            ]
+          }
+        ]
+      },
+      {
+        "name": "waist_roll_link",
+        "mass_kg": 0.086,
+        "pos_in_parent": [
+          -0.004,
+          0.0,
+          0.044
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.01,
+              0.012,
+              0.017
+            ],
+            "pos": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "torso_link",
+        "mass_kg": 7.818,
+        "pos_in_parent": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0785,
+              0.1096,
+              0.1644
+            ],
+            "pos": [
+              0.0049,
+              0.0021,
+              0.1475
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0785,
+              0.1096,
+              0.1644
+            ],
+            "pos": [
+              0.0049,
+              0.0021,
+              0.1475
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0147,
+              0.0801,
+              0.0785
+            ],
+            "pos": [
+              0.003,
+              0.0011,
+              0.2275
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0147,
+              0.0801,
+              0.0785
+            ],
+            "pos": [
+              0.003,
+              0.0011,
+              0.2275
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.072,
+              0.0778,
+              0.1066
+            ],
+            "pos": [
+              0.0077,
+              0.0,
+              0.3851
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.072,
+              0.0778,
+              0.1066
+            ],
+            "pos": [
+              0.0077,
+              0.0,
+              0.3851
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_shoulder_pitch_link",
+        "mass_kg": 0.718,
+        "pos_in_parent": [
+          0.004,
+          0.1002,
+          0.2478
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0396,
+              0.0328,
+              0.057
+            ],
+            "pos": [
+              -0.0,
+              0.0345,
+              -0.0089
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_CYLINDER",
+            "size": [
+              0.03,
+              0.025,
+              0.0
+            ],
+            "pos": [
+              0.0,
+              0.04,
+              -0.01
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_shoulder_roll_link",
+        "mass_kg": 0.643,
+        "pos_in_parent": [
+          0.0,
+          0.038,
+          -0.0138
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0377,
+              0.0409,
+              0.0715
+            ],
+            "pos": [
+              0.0,
+              0.0077,
+              -0.0375
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_CYLINDER",
+            "size": [
+              0.03,
+              0.015,
+              0.0
+            ],
+            "pos": [
+              -0.004,
+              0.006,
+              -0.053
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_shoulder_yaw_link",
+        "mass_kg": 0.734,
+        "pos_in_parent": [
+          0.0,
+          0.0062,
+          -0.1032
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0375,
+              0.0432,
+              0.0879
+            ],
+            "pos": [
+              0.008,
+              -0.0042,
+              -0.0482
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0375,
+              0.0432,
+              0.0879
+            ],
+            "pos": [
+              0.008,
+              -0.0042,
+              -0.0482
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_elbow_link",
+        "mass_kg": 0.6,
+        "pos_in_parent": [
+          0.0158,
+          0.0,
+          -0.0805
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0392,
+              0.0367,
+              0.0851
+            ],
+            "pos": [
+              0.0536,
+              0.0086,
+              -0.0085
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0392,
+              0.0367,
+              0.0851
+            ],
+            "pos": [
+              0.0536,
+              0.0086,
+              -0.0085
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_wrist_roll_link",
+        "mass_kg": 0.085,
+        "pos_in_parent": [
+          0.1,
+          0.0019,
+          -0.01
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.03,
+              0.0381,
+              0.031
+            ],
+            "pos": [
+              0.0187,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.03,
+              0.0381,
+              0.031
+            ],
+            "pos": [
+              0.0187,
+              0.0,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_wrist_pitch_link",
+        "mass_kg": 0.484,
+        "pos_in_parent": [
+          0.038,
+          0.0,
+          0.0
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0329,
+              0.0329,
+              0.0519
+            ],
+            "pos": [
+              0.023,
+              -0.0005,
+              -0.0005
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0329,
+              0.0329,
+              0.0519
+            ],
+            "pos": [
+              0.023,
+              -0.0005,
+              -0.0005
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left_wrist_yaw_link",
+        "mass_kg": 0.255,
+        "pos_in_parent": [
+          0.046,
+          0.0,
+          0.0
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0281,
+              0.0395,
+              0.0311
+            ],
+            "pos": [
+              0.0206,
+              0.0009,
+              0.0
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0281,
+              0.0395,
+              0.0311
+            ],
+            "pos": [
+              0.0206,
+              0.0009,
+              0.0
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0258,
+              0.0616,
+              0.0742
+            ],
+            "pos": [
+              0.1061,
+              -0.0037,
+              0.0031
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_shoulder_pitch_link",
+        "mass_kg": 0.718,
+        "pos_in_parent": [
+          0.004,
+          -0.1002,
+          0.2478
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0396,
+              0.0328,
+              0.057
+            ],
+            "pos": [
+              -0.0,
+              -0.0345,
+              -0.0089
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_CYLINDER",
+            "size": [
+              0.03,
+              0.025,
+              0.0
+            ],
+            "pos": [
+              0.0,
+              -0.04,
+              -0.01
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_shoulder_roll_link",
+        "mass_kg": 0.643,
+        "pos_in_parent": [
+          0.0,
+          -0.038,
+          -0.0138
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0377,
+              0.0409,
+              0.0715
+            ],
+            "pos": [
+              0.0,
+              -0.0077,
+              -0.0375
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_CYLINDER",
+            "size": [
+              0.03,
+              0.015,
+              0.0
+            ],
+            "pos": [
+              -0.004,
+              -0.006,
+              -0.053
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_shoulder_yaw_link",
+        "mass_kg": 0.734,
+        "pos_in_parent": [
+          0.0,
+          -0.0062,
+          -0.1032
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0375,
+              0.0432,
+              0.0879
+            ],
+            "pos": [
+              0.008,
+              0.0042,
+              -0.0482
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0375,
+              0.0432,
+              0.0879
+            ],
+            "pos": [
+              0.008,
+              0.0042,
+              -0.0482
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_elbow_link",
+        "mass_kg": 0.6,
+        "pos_in_parent": [
+          0.0158,
+          0.0,
+          -0.0805
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0392,
+              0.0367,
+              0.0851
+            ],
+            "pos": [
+              0.0536,
+              -0.0086,
+              -0.0085
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0392,
+              0.0367,
+              0.0851
+            ],
+            "pos": [
+              0.0536,
+              -0.0086,
+              -0.0085
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_wrist_roll_link",
+        "mass_kg": 0.085,
+        "pos_in_parent": [
+          0.1,
+          -0.0019,
+          -0.01
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.03,
+              0.0381,
+              0.031
+            ],
+            "pos": [
+              0.0187,
+              -0.0,
+              -0.0
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.03,
+              0.0381,
+              0.031
+            ],
+            "pos": [
+              0.0187,
+              -0.0,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_wrist_pitch_link",
+        "mass_kg": 0.484,
+        "pos_in_parent": [
+          0.038,
+          0.0,
+          0.0
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0327,
+              0.0327,
+              0.0519
+            ],
+            "pos": [
+              0.023,
+              0.0005,
+              -0.0005
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0327,
+              0.0327,
+              0.0519
+            ],
+            "pos": [
+              0.023,
+              0.0005,
+              -0.0005
+            ]
+          }
+        ]
+      },
+      {
+        "name": "right_wrist_yaw_link",
+        "mass_kg": 0.255,
+        "pos_in_parent": [
+          0.046,
+          0.0,
+          0.0
+        ],
+        "geoms": [
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0281,
+              0.0395,
+              0.0311
+            ],
+            "pos": [
+              0.0206,
+              -0.0009,
+              0.0
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0281,
+              0.0395,
+              0.0311
+            ],
+            "pos": [
+              0.0206,
+              -0.0009,
+              0.0
+            ]
+          },
+          {
+            "name": "",
+            "type": "mjGEOM_MESH",
+            "size": [
+              0.0258,
+              0.0616,
+              0.0742
+            ],
+            "pos": [
+              0.1061,
+              0.0037,
+              0.0031
+            ]
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "left_hip_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -2.5307,
+          2.8798
+        ],
+        "range_deg": [
+          -145.0,
+          165.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 7,
+        "dof_adr": 6
+      },
+      {
+        "name": "left_hip_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.5236,
+          2.9671
+        ],
+        "range_deg": [
+          -30.0,
+          170.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 8,
+        "dof_adr": 7
+      },
+      {
+        "name": "left_hip_yaw_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "range_rad": [
+          -2.7576,
+          2.7576
+        ],
+        "range_deg": [
+          -158.0,
+          158.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 9,
+        "dof_adr": 8
+      },
+      {
+        "name": "left_knee_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.0873,
+          2.8798
+        ],
+        "range_deg": [
+          -5.0,
+          165.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 10,
+        "dof_adr": 9
+      },
+      {
+        "name": "left_ankle_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.8727,
+          0.5236
+        ],
+        "range_deg": [
+          -50.0,
+          30.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 11,
+        "dof_adr": 10
+      },
+      {
+        "name": "left_ankle_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.2618,
+          0.2618
+        ],
+        "range_deg": [
+          -15.0,
+          15.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 12,
+        "dof_adr": 11
+      },
+      {
+        "name": "right_hip_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -2.5307,
+          2.8798
+        ],
+        "range_deg": [
+          -145.0,
+          165.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 13,
+        "dof_adr": 12
+      },
+      {
+        "name": "right_hip_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -2.9671,
+          0.5236
+        ],
+        "range_deg": [
+          -170.0,
+          30.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 14,
+        "dof_adr": 13
+      },
+      {
+        "name": "right_hip_yaw_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "range_rad": [
+          -2.7576,
+          2.7576
+        ],
+        "range_deg": [
+          -158.0,
+          158.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 15,
+        "dof_adr": 14
+      },
+      {
+        "name": "right_knee_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.0873,
+          2.8798
+        ],
+        "range_deg": [
+          -5.0,
+          165.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 16,
+        "dof_adr": 15
+      },
+      {
+        "name": "right_ankle_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.8727,
+          0.5236
+        ],
+        "range_deg": [
+          -50.0,
+          30.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 17,
+        "dof_adr": 16
+      },
+      {
+        "name": "right_ankle_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.2618,
+          0.2618
+        ],
+        "range_deg": [
+          -15.0,
+          15.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 18,
+        "dof_adr": 17
+      },
+      {
+        "name": "waist_yaw_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "range_rad": [
+          -2.618,
+          2.618
+        ],
+        "range_deg": [
+          -150.0,
+          150.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 19,
+        "dof_adr": 18
+      },
+      {
+        "name": "waist_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.52,
+          0.52
+        ],
+        "range_deg": [
+          -29.8,
+          29.8
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 20,
+        "dof_adr": 19
+      },
+      {
+        "name": "waist_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -0.52,
+          0.52
+        ],
+        "range_deg": [
+          -29.8,
+          29.8
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 21,
+        "dof_adr": 20
+      },
+      {
+        "name": "left_shoulder_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -3.0892,
+          2.6704
+        ],
+        "range_deg": [
+          -177.0,
+          153.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 22,
+        "dof_adr": 21
+      },
+      {
+        "name": "left_shoulder_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -1.5882,
+          2.2515
+        ],
+        "range_deg": [
+          -91.0,
+          129.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 23,
+        "dof_adr": 22
+      },
+      {
+        "name": "left_shoulder_yaw_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "range_rad": [
+          -2.618,
+          2.618
+        ],
+        "range_deg": [
+          -150.0,
+          150.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 24,
+        "dof_adr": 23
+      },
+      {
+        "name": "left_elbow_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -1.0472,
+          2.0944
+        ],
+        "range_deg": [
+          -60.0,
+          120.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 25,
+        "dof_adr": 24
+      },
+      {
+        "name": "left_wrist_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -1.9722,
+          1.9722
+        ],
+        "range_deg": [
+          -113.0,
+          113.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 26,
+        "dof_adr": 25
+      },
+      {
+        "name": "left_wrist_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -1.6144,
+          1.6144
+        ],
+        "range_deg": [
+          -92.5,
+          92.5
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 27,
+        "dof_adr": 26
+      },
+      {
+        "name": "left_wrist_yaw_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "range_rad": [
+          -1.6144,
+          1.6144
+        ],
+        "range_deg": [
+          -92.5,
+          92.5
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 28,
+        "dof_adr": 27
+      },
+      {
+        "name": "right_shoulder_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -3.0892,
+          2.6704
+        ],
+        "range_deg": [
+          -177.0,
+          153.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 29,
+        "dof_adr": 28
+      },
+      {
+        "name": "right_shoulder_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -2.2515,
+          1.5882
+        ],
+        "range_deg": [
+          -129.0,
+          91.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 30,
+        "dof_adr": 29
+      },
+      {
+        "name": "right_shoulder_yaw_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "range_rad": [
+          -2.618,
+          2.618
+        ],
+        "range_deg": [
+          -150.0,
+          150.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 31,
+        "dof_adr": 30
+      },
+      {
+        "name": "right_elbow_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -1.0472,
+          2.0944
+        ],
+        "range_deg": [
+          -60.0,
+          120.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 32,
+        "dof_adr": 31
+      },
+      {
+        "name": "right_wrist_roll_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "range_rad": [
+          -1.9722,
+          1.9722
+        ],
+        "range_deg": [
+          -113.0,
+          113.0
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 33,
+        "dof_adr": 32
+      },
+      {
+        "name": "right_wrist_pitch_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "range_rad": [
+          -1.6144,
+          1.6144
+        ],
+        "range_deg": [
+          -92.5,
+          92.5
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 34,
+        "dof_adr": 33
+      },
+      {
+        "name": "right_wrist_yaw_joint",
+        "type": "mjJNT_HINGE",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "range_rad": [
+          -1.6144,
+          1.6144
+        ],
+        "range_deg": [
+          -92.5,
+          92.5
+        ],
+        "limited": true,
+        "damping": 0.0,
+        "armature": 0.01,
+        "qpos_adr": 35,
+        "dof_adr": 34
+      }
+    ],
+    "actuators": [
+      {
+        "name": "left_hip_pitch_joint",
+        "joint": "left_hip_pitch_joint",
+        "ctrl_range": [
+          -2.5307,
+          2.8798
+        ],
+        "force_range": [
+          -88.0,
+          88.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_hip_roll_joint",
+        "joint": "left_hip_roll_joint",
+        "ctrl_range": [
+          -0.5236000000000001,
+          2.9671
+        ],
+        "force_range": [
+          -139.0,
+          139.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_hip_yaw_joint",
+        "joint": "left_hip_yaw_joint",
+        "ctrl_range": [
+          -2.7576,
+          2.7576
+        ],
+        "force_range": [
+          -88.0,
+          88.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_knee_joint",
+        "joint": "left_knee_joint",
+        "ctrl_range": [
+          -0.0872670000000002,
+          2.8798
+        ],
+        "force_range": [
+          -139.0,
+          139.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_ankle_pitch_joint",
+        "joint": "left_ankle_pitch_joint",
+        "ctrl_range": [
+          -0.87267,
+          0.5236
+        ],
+        "force_range": [
+          -50.0,
+          50.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_ankle_roll_joint",
+        "joint": "left_ankle_roll_joint",
+        "ctrl_range": [
+          -0.2618,
+          0.2618
+        ],
+        "force_range": [
+          -50.0,
+          50.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_hip_pitch_joint",
+        "joint": "right_hip_pitch_joint",
+        "ctrl_range": [
+          -2.5307,
+          2.8798
+        ],
+        "force_range": [
+          -88.0,
+          88.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_hip_roll_joint",
+        "joint": "right_hip_roll_joint",
+        "ctrl_range": [
+          -2.9671,
+          0.5236000000000001
+        ],
+        "force_range": [
+          -139.0,
+          139.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_hip_yaw_joint",
+        "joint": "right_hip_yaw_joint",
+        "ctrl_range": [
+          -2.7576,
+          2.7576
+        ],
+        "force_range": [
+          -88.0,
+          88.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_knee_joint",
+        "joint": "right_knee_joint",
+        "ctrl_range": [
+          -0.0872670000000002,
+          2.8798
+        ],
+        "force_range": [
+          -139.0,
+          139.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_ankle_pitch_joint",
+        "joint": "right_ankle_pitch_joint",
+        "ctrl_range": [
+          -0.87267,
+          0.5236
+        ],
+        "force_range": [
+          -50.0,
+          50.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_ankle_roll_joint",
+        "joint": "right_ankle_roll_joint",
+        "ctrl_range": [
+          -0.2618,
+          0.2618
+        ],
+        "force_range": [
+          -50.0,
+          50.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "waist_yaw_joint",
+        "joint": "waist_yaw_joint",
+        "ctrl_range": [
+          -2.618,
+          2.618
+        ],
+        "force_range": [
+          -88.0,
+          88.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "waist_roll_joint",
+        "joint": "waist_roll_joint",
+        "ctrl_range": [
+          -0.52,
+          0.52
+        ],
+        "force_range": [
+          -50.0,
+          50.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "waist_pitch_joint",
+        "joint": "waist_pitch_joint",
+        "ctrl_range": [
+          -0.52,
+          0.52
+        ],
+        "force_range": [
+          -50.0,
+          50.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_shoulder_pitch_joint",
+        "joint": "left_shoulder_pitch_joint",
+        "ctrl_range": [
+          -3.0892,
+          2.6704
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_shoulder_roll_joint",
+        "joint": "left_shoulder_roll_joint",
+        "ctrl_range": [
+          -1.5882,
+          2.2515
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_shoulder_yaw_joint",
+        "joint": "left_shoulder_yaw_joint",
+        "ctrl_range": [
+          -2.618,
+          2.618
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_elbow_joint",
+        "joint": "left_elbow_joint",
+        "ctrl_range": [
+          -1.0471999999999997,
+          2.0944
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_wrist_roll_joint",
+        "joint": "left_wrist_roll_joint",
+        "ctrl_range": [
+          -1.97222,
+          1.97222
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_wrist_pitch_joint",
+        "joint": "left_wrist_pitch_joint",
+        "ctrl_range": [
+          -1.61443,
+          1.61443
+        ],
+        "force_range": [
+          -5.0,
+          5.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "left_wrist_yaw_joint",
+        "joint": "left_wrist_yaw_joint",
+        "ctrl_range": [
+          -1.61443,
+          1.61443
+        ],
+        "force_range": [
+          -5.0,
+          5.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_shoulder_pitch_joint",
+        "joint": "right_shoulder_pitch_joint",
+        "ctrl_range": [
+          -3.0892,
+          2.6704
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_shoulder_roll_joint",
+        "joint": "right_shoulder_roll_joint",
+        "ctrl_range": [
+          -2.2515,
+          1.5882
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_shoulder_yaw_joint",
+        "joint": "right_shoulder_yaw_joint",
+        "ctrl_range": [
+          -2.618,
+          2.618
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_elbow_joint",
+        "joint": "right_elbow_joint",
+        "ctrl_range": [
+          -1.0471999999999997,
+          2.0944
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_wrist_roll_joint",
+        "joint": "right_wrist_roll_joint",
+        "ctrl_range": [
+          -1.97222,
+          1.97222
+        ],
+        "force_range": [
+          -25.0,
+          25.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_wrist_pitch_joint",
+        "joint": "right_wrist_pitch_joint",
+        "ctrl_range": [
+          -1.61443,
+          1.61443
+        ],
+        "force_range": [
+          -5.0,
+          5.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      },
+      {
+        "name": "right_wrist_yaw_joint",
+        "joint": "right_wrist_yaw_joint",
+        "ctrl_range": [
+          -1.61443,
+          1.61443
+        ],
+        "force_range": [
+          -5.0,
+          5.0
+        ],
+        "ctrl_limited": true,
+        "force_limited": true
+      }
+    ],
+    "sensors": [
+      "imu-torso-angular-velocity",
+      "imu-torso-linear-acceleration",
+      "imu-pelvis-angular-velocity",
+      "imu-pelvis-linear-acceleration"
+    ],
+    "total_mass_kg": 33.341,
+    "n_dof": 35,
+    "timestep_s": 0.001,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ]
+  },
+  "nominal_standing": {
+    "com_xyz_m": [
+      0.0033,
+      0.0001,
+      0.6919
+    ],
+    "support_polygon_m": {
+      "x_min": -0.055,
+      "x_max": 0.125,
+      "y_min": -0.1535,
+      "y_max": 0.1535
+    },
+    "com_margin_m": 0.0583
+  },
+  "joint_probes": {
+    "left_hip_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.5307,
+          -2.3053,
+          -2.0798,
+          -1.8544,
+          -1.629,
+          -1.4035,
+          -1.1781,
+          -0.9526,
+          -0.7272,
+          -0.5018,
+          -0.2763,
+          -0.0509,
+          0.1745,
+          0.4,
+          0.6254,
+          0.8509,
+          1.0763,
+          1.3017,
+          1.5272,
+          1.7526,
+          1.9781,
+          2.2035,
+          2.4289,
+          2.6544,
+          2.8798
+        ],
+        "gravity_torque_nm": [
+          -10.62,
+          -14.22,
+          -17.1,
+          -19.11,
+          -20.15,
+          -20.18,
+          -19.18,
+          -17.22,
+          -14.38,
+          -10.81,
+          -6.7,
+          -2.25,
+          2.32,
+          6.77,
+          10.87,
+          14.43,
+          17.25,
+          19.21,
+          20.19,
+          20.14,
+          19.08,
+          17.06,
+          14.17,
+          10.56,
+          6.42
+        ],
+        "peak_abs_nm": 20.19,
+        "peak_at_rad": 1.5272
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.8798,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 3.2298,
+        "angle_reached_rad": 2.8693,
+        "blocking_onset_rad": 0.2591,
+        "torque_at_blocking_nm": 35.35,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 4.638,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.5307,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -2.8807,
+        "angle_reached_rad": -2.532,
+        "blocking_onset_rad": 0.0076,
+        "torque_at_blocking_nm": 1.07,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 4.802,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_hip_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.5236,
+          -0.3782,
+          -0.2327,
+          -0.0873,
+          0.0582,
+          0.2036,
+          0.3491,
+          0.4945,
+          0.64,
+          0.7854,
+          0.9309,
+          1.0763,
+          1.2218,
+          1.3672,
+          1.5126,
+          1.6581,
+          1.8035,
+          1.949,
+          2.0944,
+          2.2399,
+          2.3853,
+          2.5308,
+          2.6762,
+          2.8217,
+          2.9671
+        ],
+        "gravity_torque_nm": [
+          -8.97,
+          -6.64,
+          -4.18,
+          -1.62,
+          0.97,
+          3.54,
+          6.03,
+          8.4,
+          10.59,
+          12.55,
+          14.25,
+          15.65,
+          16.72,
+          17.44,
+          17.79,
+          17.76,
+          17.36,
+          16.59,
+          15.47,
+          14.02,
+          12.28,
+          10.28,
+          8.06,
+          5.67,
+          3.16
+        ],
+        "peak_abs_nm": 17.79,
+        "peak_at_rad": 1.5126
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.9671,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 3.3171,
+        "angle_reached_rad": 2.873,
+        "blocking_onset_rad": 0.0134,
+        "torque_at_blocking_nm": 23.68,
+        "peak_torque_nm": 139.0,
+        "peak_speed_rad_s": 4.007,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.5236,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -0.8736,
+        "angle_reached_rad": -0.4643,
+        "blocking_onset_rad": -0.1238,
+        "torque_at_blocking_nm": 20.51,
+        "peak_torque_nm": 139.0,
+        "peak_speed_rad_s": 2.907,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_hip_yaw_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.7576,
+          -2.5278,
+          -2.298,
+          -2.0682,
+          -1.8384,
+          -1.6086,
+          -1.3788,
+          -1.149,
+          -0.9192,
+          -0.6894,
+          -0.4596,
+          -0.2298,
+          0.0,
+          0.2298,
+          0.4596,
+          0.6894,
+          0.9192,
+          1.149,
+          1.3788,
+          1.6086,
+          1.8384,
+          2.0682,
+          2.298,
+          2.5278,
+          2.7576
+        ],
+        "gravity_torque_nm": [
+          -0.24,
+          -0.36,
+          -0.46,
+          -0.54,
+          -0.59,
+          -0.61,
+          -0.6,
+          -0.55,
+          -0.48,
+          -0.38,
+          -0.26,
+          -0.13,
+          0.01,
+          0.15,
+          0.28,
+          0.39,
+          0.49,
+          0.56,
+          0.6,
+          0.61,
+          0.58,
+          0.53,
+          0.45,
+          0.34,
+          0.22
+        ],
+        "peak_abs_nm": 0.61,
+        "peak_at_rad": -1.6086
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.7576,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 3.1076,
+        "angle_reached_rad": 2.7593,
+        "blocking_onset_rad": -0.0296,
+        "torque_at_blocking_nm": 57.41,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 7.878,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.7576,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -3.1076,
+        "angle_reached_rad": -2.7603,
+        "blocking_onset_rad": 0.0252,
+        "torque_at_blocking_nm": 54.72,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 8.81,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_knee_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.0873,
+          0.0363,
+          0.16,
+          0.2836,
+          0.4072,
+          0.5308,
+          0.6545,
+          0.7781,
+          0.9017,
+          1.0254,
+          1.149,
+          1.2726,
+          1.3962,
+          1.5199,
+          1.6435,
+          1.7671,
+          1.8908,
+          2.0144,
+          2.138,
+          2.2617,
+          2.3853,
+          2.5089,
+          2.6325,
+          2.7562,
+          2.8798
+        ],
+        "gravity_torque_nm": [
+          -0.65,
+          -0.09,
+          0.46,
+          1.01,
+          1.54,
+          2.05,
+          2.53,
+          2.97,
+          3.36,
+          3.71,
+          3.99,
+          4.22,
+          4.38,
+          4.47,
+          4.5,
+          4.45,
+          4.34,
+          4.17,
+          3.92,
+          3.62,
+          3.27,
+          2.86,
+          2.41,
+          1.93,
+          1.41
+        ],
+        "peak_abs_nm": 4.5,
+        "peak_at_rad": 1.6435
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.8798,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 3.2298,
+        "angle_reached_rad": 2.8808,
+        "blocking_onset_rad": 0.1443,
+        "torque_at_blocking_nm": 8.97,
+        "peak_torque_nm": 131.93,
+        "peak_speed_rad_s": 4.949,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.0873,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -0.4373,
+        "angle_reached_rad": -0.0894,
+        "blocking_onset_rad": 0.0215,
+        "torque_at_blocking_nm": 66.33,
+        "peak_torque_nm": 139.0,
+        "peak_speed_rad_s": 4.657,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_ankle_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.8727,
+          -0.8145,
+          -0.7563,
+          -0.6982,
+          -0.64,
+          -0.5818,
+          -0.5236,
+          -0.4654,
+          -0.4073,
+          -0.3491,
+          -0.2909,
+          -0.2327,
+          -0.1745,
+          -0.1164,
+          -0.0582,
+          -0.0,
+          0.0582,
+          0.1163,
+          0.1745,
+          0.2327,
+          0.2909,
+          0.3491,
+          0.4072,
+          0.4654,
+          0.5236
+        ],
+        "gravity_torque_nm": [
+          -0.25,
+          -0.25,
+          -0.24,
+          -0.24,
+          -0.24,
+          -0.23,
+          -0.23,
+          -0.22,
+          -0.22,
+          -0.21,
+          -0.2,
+          -0.19,
+          -0.18,
+          -0.17,
+          -0.16,
+          -0.15,
+          -0.14,
+          -0.13,
+          -0.12,
+          -0.1,
+          -0.09,
+          -0.08,
+          -0.06,
+          -0.05,
+          -0.04
+        ],
+        "peak_abs_nm": 0.25,
+        "peak_at_rad": -0.8727
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 0.5236,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 0.8736,
+        "angle_reached_rad": 0.5243,
+        "blocking_onset_rad": 0.2401,
+        "torque_at_blocking_nm": 2.36,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 5.743,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.8727,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -1.2227,
+        "angle_reached_rad": -0.873,
+        "blocking_onset_rad": -0.2026,
+        "torque_at_blocking_nm": 10.18,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 6.558,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_ankle_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.2618,
+          -0.24,
+          -0.2182,
+          -0.1963,
+          -0.1745,
+          -0.1527,
+          -0.1309,
+          -0.1091,
+          -0.0873,
+          -0.0655,
+          -0.0436,
+          -0.0218,
+          0.0,
+          0.0218,
+          0.0436,
+          0.0655,
+          0.0873,
+          0.1091,
+          0.1309,
+          0.1527,
+          0.1745,
+          0.1963,
+          0.2182,
+          0.24,
+          0.2618
+        ],
+        "gravity_torque_nm": [
+          -0.03,
+          -0.02,
+          -0.02,
+          -0.02,
+          -0.02,
+          -0.01,
+          -0.01,
+          -0.01,
+          -0.01,
+          -0.01,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.03
+        ],
+        "peak_abs_nm": 0.03,
+        "peak_at_rad": 0.2618
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 0.2618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 0.6118,
+        "angle_reached_rad": 0.262,
+        "blocking_onset_rad": 0.1209,
+        "torque_at_blocking_nm": 15.27,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 7.401,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.2618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -0.6118,
+        "angle_reached_rad": -0.2621,
+        "blocking_onset_rad": -0.0123,
+        "torque_at_blocking_nm": 11.92,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 6.745,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_hip_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.5307,
+          -2.3053,
+          -2.0798,
+          -1.8544,
+          -1.629,
+          -1.4035,
+          -1.1781,
+          -0.9526,
+          -0.7272,
+          -0.5018,
+          -0.2763,
+          -0.0509,
+          0.1745,
+          0.4,
+          0.6254,
+          0.8509,
+          1.0763,
+          1.3017,
+          1.5272,
+          1.7526,
+          1.9781,
+          2.2035,
+          2.4289,
+          2.6544,
+          2.8798
+        ],
+        "gravity_torque_nm": [
+          -10.62,
+          -14.22,
+          -17.1,
+          -19.11,
+          -20.15,
+          -20.18,
+          -19.18,
+          -17.22,
+          -14.38,
+          -10.81,
+          -6.7,
+          -2.25,
+          2.32,
+          6.77,
+          10.87,
+          14.43,
+          17.25,
+          19.21,
+          20.19,
+          20.14,
+          19.08,
+          17.06,
+          14.17,
+          10.56,
+          6.42
+        ],
+        "peak_abs_nm": 20.19,
+        "peak_at_rad": 1.5272
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.8798,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 3.2298,
+        "angle_reached_rad": 2.8752,
+        "blocking_onset_rad": 0.1263,
+        "torque_at_blocking_nm": 7.49,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 4.656,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.5307,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -2.8807,
+        "angle_reached_rad": -2.5319,
+        "blocking_onset_rad": 0.0049,
+        "torque_at_blocking_nm": 52.39,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 4.426,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_hip_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.9671,
+          -2.8217,
+          -2.6762,
+          -2.5308,
+          -2.3853,
+          -2.2399,
+          -2.0944,
+          -1.949,
+          -1.8035,
+          -1.6581,
+          -1.5126,
+          -1.3672,
+          -1.2217,
+          -1.0763,
+          -0.9309,
+          -0.7854,
+          -0.64,
+          -0.4945,
+          -0.3491,
+          -0.2036,
+          -0.0582,
+          0.0873,
+          0.2327,
+          0.3782,
+          0.5236
+        ],
+        "gravity_torque_nm": [
+          -3.16,
+          -5.67,
+          -8.06,
+          -10.28,
+          -12.28,
+          -14.02,
+          -15.47,
+          -16.59,
+          -17.36,
+          -17.76,
+          -17.79,
+          -17.44,
+          -16.72,
+          -15.65,
+          -14.25,
+          -12.55,
+          -10.59,
+          -8.4,
+          -6.03,
+          -3.54,
+          -0.97,
+          1.62,
+          4.18,
+          6.64,
+          8.97
+        ],
+        "peak_abs_nm": 17.79,
+        "peak_at_rad": -1.5126
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 0.5236,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 0.8736,
+        "angle_reached_rad": 0.4658,
+        "blocking_onset_rad": 0.0135,
+        "torque_at_blocking_nm": 16.6,
+        "peak_torque_nm": 139.0,
+        "peak_speed_rad_s": 3.352,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.9671,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -3.3171,
+        "angle_reached_rad": -2.8703,
+        "blocking_onset_rad": 0.0013,
+        "torque_at_blocking_nm": 31.95,
+        "peak_torque_nm": 139.0,
+        "peak_speed_rad_s": 4.229,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_hip_yaw_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.7576,
+          -2.5278,
+          -2.298,
+          -2.0682,
+          -1.8384,
+          -1.6086,
+          -1.3788,
+          -1.149,
+          -0.9192,
+          -0.6894,
+          -0.4596,
+          -0.2298,
+          0.0,
+          0.2298,
+          0.4596,
+          0.6894,
+          0.9192,
+          1.149,
+          1.3788,
+          1.6086,
+          1.8384,
+          2.0682,
+          2.298,
+          2.5278,
+          2.7576
+        ],
+        "gravity_torque_nm": [
+          -0.22,
+          -0.34,
+          -0.45,
+          -0.53,
+          -0.58,
+          -0.61,
+          -0.6,
+          -0.56,
+          -0.49,
+          -0.39,
+          -0.28,
+          -0.15,
+          -0.01,
+          0.13,
+          0.26,
+          0.38,
+          0.48,
+          0.55,
+          0.6,
+          0.61,
+          0.59,
+          0.54,
+          0.46,
+          0.36,
+          0.24
+        ],
+        "peak_abs_nm": 0.61,
+        "peak_at_rad": 1.6086
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.7576,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 3.1076,
+        "angle_reached_rad": 2.7596,
+        "blocking_onset_rad": -0.0221,
+        "torque_at_blocking_nm": 57.35,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 8.459,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.7576,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -3.1076,
+        "angle_reached_rad": -2.7591,
+        "blocking_onset_rad": 0.0298,
+        "torque_at_blocking_nm": 40.32,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 8.571,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_knee_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.0873,
+          0.0363,
+          0.16,
+          0.2836,
+          0.4072,
+          0.5308,
+          0.6545,
+          0.7781,
+          0.9017,
+          1.0254,
+          1.149,
+          1.2726,
+          1.3962,
+          1.5199,
+          1.6435,
+          1.7671,
+          1.8908,
+          2.0144,
+          2.138,
+          2.2617,
+          2.3853,
+          2.5089,
+          2.6325,
+          2.7562,
+          2.8798
+        ],
+        "gravity_torque_nm": [
+          -0.65,
+          -0.09,
+          0.46,
+          1.01,
+          1.54,
+          2.05,
+          2.53,
+          2.97,
+          3.36,
+          3.71,
+          3.99,
+          4.22,
+          4.38,
+          4.47,
+          4.5,
+          4.45,
+          4.34,
+          4.17,
+          3.92,
+          3.62,
+          3.27,
+          2.86,
+          2.41,
+          1.93,
+          1.41
+        ],
+        "peak_abs_nm": 4.5,
+        "peak_at_rad": 1.6435
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.8798,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 3.2298,
+        "angle_reached_rad": 2.8804,
+        "blocking_onset_rad": 0.1648,
+        "torque_at_blocking_nm": 5.31,
+        "peak_torque_nm": 139.0,
+        "peak_speed_rad_s": 4.901,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.0873,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -0.4373,
+        "angle_reached_rad": -0.0908,
+        "blocking_onset_rad": 0.0284,
+        "torque_at_blocking_nm": 69.1,
+        "peak_torque_nm": 139.0,
+        "peak_speed_rad_s": 4.656,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_ankle_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.8727,
+          -0.8145,
+          -0.7563,
+          -0.6982,
+          -0.64,
+          -0.5818,
+          -0.5236,
+          -0.4654,
+          -0.4073,
+          -0.3491,
+          -0.2909,
+          -0.2327,
+          -0.1745,
+          -0.1164,
+          -0.0582,
+          -0.0,
+          0.0582,
+          0.1163,
+          0.1745,
+          0.2327,
+          0.2909,
+          0.3491,
+          0.4072,
+          0.4654,
+          0.5236
+        ],
+        "gravity_torque_nm": [
+          -0.25,
+          -0.25,
+          -0.24,
+          -0.24,
+          -0.24,
+          -0.23,
+          -0.23,
+          -0.22,
+          -0.22,
+          -0.21,
+          -0.2,
+          -0.19,
+          -0.18,
+          -0.17,
+          -0.16,
+          -0.15,
+          -0.14,
+          -0.13,
+          -0.12,
+          -0.1,
+          -0.09,
+          -0.08,
+          -0.06,
+          -0.05,
+          -0.04
+        ],
+        "peak_abs_nm": 0.25,
+        "peak_at_rad": -0.8727
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 0.5236,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 0.8736,
+        "angle_reached_rad": 0.5244,
+        "blocking_onset_rad": 0.0307,
+        "torque_at_blocking_nm": 20.88,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 6.397,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.8727,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -1.2227,
+        "angle_reached_rad": -0.8731,
+        "blocking_onset_rad": -0.137,
+        "torque_at_blocking_nm": 16.09,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 6.139,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_ankle_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.2618,
+          -0.24,
+          -0.2182,
+          -0.1963,
+          -0.1745,
+          -0.1527,
+          -0.1309,
+          -0.1091,
+          -0.0873,
+          -0.0655,
+          -0.0436,
+          -0.0218,
+          0.0,
+          0.0218,
+          0.0436,
+          0.0655,
+          0.0873,
+          0.1091,
+          0.1309,
+          0.1527,
+          0.1745,
+          0.1963,
+          0.2182,
+          0.24,
+          0.2618
+        ],
+        "gravity_torque_nm": [
+          -0.03,
+          -0.02,
+          -0.02,
+          -0.02,
+          -0.02,
+          -0.01,
+          -0.01,
+          -0.01,
+          -0.01,
+          -0.01,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.03
+        ],
+        "peak_abs_nm": 0.03,
+        "peak_at_rad": -0.2618
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 0.2618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 0.6118,
+        "angle_reached_rad": 0.2621,
+        "blocking_onset_rad": 0.1229,
+        "torque_at_blocking_nm": 21.28,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 6.321,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.2618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -0.6118,
+        "angle_reached_rad": -0.2619,
+        "blocking_onset_rad": -0.1366,
+        "torque_at_blocking_nm": 5.02,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 6.756,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "waist_yaw_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.618,
+          -2.3998,
+          -2.1817,
+          -1.9635,
+          -1.7453,
+          -1.5272,
+          -1.309,
+          -1.0908,
+          -0.8727,
+          -0.6545,
+          -0.4363,
+          -0.2182,
+          0.0,
+          0.2182,
+          0.4363,
+          0.6545,
+          0.8727,
+          1.0908,
+          1.309,
+          1.5272,
+          1.7453,
+          1.9635,
+          2.1817,
+          2.3998,
+          2.618
+        ],
+        "gravity_torque_nm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "peak_abs_nm": 0.0,
+        "peak_at_rad": -2.618
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 2.968,
+        "angle_reached_rad": 2.6199,
+        "blocking_onset_rad": 0.2544,
+        "torque_at_blocking_nm": 7.22,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 4.128,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -2.968,
+        "angle_reached_rad": -2.6192,
+        "blocking_onset_rad": -0.0402,
+        "torque_at_blocking_nm": 1.27,
+        "peak_torque_nm": 88.0,
+        "peak_speed_rad_s": 4.923,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "waist_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.52,
+          -0.4767,
+          -0.4333,
+          -0.39,
+          -0.3467,
+          -0.3033,
+          -0.26,
+          -0.2167,
+          -0.1733,
+          -0.13,
+          -0.0867,
+          -0.0433,
+          0.0,
+          0.0433,
+          0.0867,
+          0.13,
+          0.1733,
+          0.2167,
+          0.26,
+          0.3033,
+          0.3467,
+          0.39,
+          0.4333,
+          0.4767,
+          0.52
+        ],
+        "gravity_torque_nm": [
+          9.59,
+          8.86,
+          8.11,
+          7.34,
+          6.57,
+          5.78,
+          4.97,
+          4.16,
+          3.35,
+          2.52,
+          1.69,
+          0.86,
+          0.03,
+          -0.81,
+          -1.64,
+          -2.47,
+          -3.29,
+          -4.11,
+          -4.92,
+          -5.73,
+          -6.52,
+          -7.29,
+          -8.06,
+          -8.81,
+          -9.54
+        ],
+        "peak_abs_nm": 9.59,
+        "peak_at_rad": -0.52
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 0.52,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 0.87,
+        "angle_reached_rad": 0.5224,
+        "blocking_onset_rad": 0.0245,
+        "torque_at_blocking_nm": 5.52,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 1.729,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.52,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -0.87,
+        "angle_reached_rad": -0.5239,
+        "blocking_onset_rad": -0.2624,
+        "torque_at_blocking_nm": 3.98,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 1.801,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "waist_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -0.52,
+          -0.4767,
+          -0.4333,
+          -0.39,
+          -0.3467,
+          -0.3033,
+          -0.26,
+          -0.2167,
+          -0.1733,
+          -0.13,
+          -0.0867,
+          -0.0433,
+          0.0,
+          0.0433,
+          0.0867,
+          0.13,
+          0.1733,
+          0.2167,
+          0.26,
+          0.3033,
+          0.3467,
+          0.39,
+          0.4333,
+          0.4767,
+          0.52
+        ],
+        "gravity_torque_nm": [
+          10.25,
+          9.54,
+          8.8,
+          8.05,
+          7.29,
+          6.51,
+          5.71,
+          4.91,
+          4.1,
+          3.28,
+          2.45,
+          1.62,
+          0.79,
+          -0.04,
+          -0.88,
+          -1.71,
+          -2.54,
+          -3.37,
+          -4.18,
+          -5.0,
+          -5.8,
+          -6.59,
+          -7.37,
+          -8.13,
+          -8.88
+        ],
+        "peak_abs_nm": 10.25,
+        "peak_at_rad": -0.52
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 0.52,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 0.87,
+        "angle_reached_rad": 0.5231,
+        "blocking_onset_rad": 0.0387,
+        "torque_at_blocking_nm": 25.36,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 4.448,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -0.52,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -0.87,
+        "angle_reached_rad": -0.5221,
+        "blocking_onset_rad": 0.0157,
+        "torque_at_blocking_nm": 50.0,
+        "peak_torque_nm": 50.0,
+        "peak_speed_rad_s": 3.793,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_shoulder_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -3.0892,
+          -2.8492,
+          -2.6092,
+          -2.3693,
+          -2.1293,
+          -1.8893,
+          -1.6493,
+          -1.4093,
+          -1.1693,
+          -0.9293,
+          -0.6894,
+          -0.4494,
+          -0.2094,
+          0.0306,
+          0.2706,
+          0.5105,
+          0.7505,
+          0.9905,
+          1.2305,
+          1.4705,
+          1.7105,
+          1.9505,
+          2.1904,
+          2.4304,
+          2.6704
+        ],
+        "gravity_torque_nm": [
+          0.34,
+          -1.16,
+          -2.61,
+          -3.9,
+          -4.97,
+          -5.75,
+          -6.2,
+          -6.3,
+          -6.04,
+          -5.43,
+          -4.51,
+          -3.33,
+          -1.96,
+          -0.48,
+          1.03,
+          2.48,
+          3.79,
+          4.88,
+          5.69,
+          6.18,
+          6.31,
+          6.08,
+          5.5,
+          4.61,
+          3.45
+        ],
+        "peak_abs_nm": 6.31,
+        "peak_at_rad": 1.7105
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.6704,
+        "home_angle_rad": 0.2,
+        "target_beyond_limit_rad": 2.8204,
+        "angle_reached_rad": 2.6715,
+        "blocking_onset_rad": 0.457,
+        "torque_at_blocking_nm": 14.66,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 2.951,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -3.0892,
+        "home_angle_rad": 0.2,
+        "target_beyond_limit_rad": -3.6392,
+        "angle_reached_rad": -3.0918,
+        "blocking_onset_rad": -0.0861,
+        "torque_at_blocking_nm": 3.13,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 4.149,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_shoulder_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.5882,
+          -1.4282,
+          -1.2682,
+          -1.1082,
+          -0.9483,
+          -0.7883,
+          -0.6283,
+          -0.4683,
+          -0.3083,
+          -0.1483,
+          0.0117,
+          0.1717,
+          0.3317,
+          0.4916,
+          0.6516,
+          0.8116,
+          0.9716,
+          1.1316,
+          1.2916,
+          1.4516,
+          1.6115,
+          1.7715,
+          1.9315,
+          2.0915,
+          2.2515
+        ],
+        "gravity_torque_nm": [
+          -5.96,
+          -5.87,
+          -5.62,
+          -5.23,
+          -4.71,
+          -4.07,
+          -3.32,
+          -2.49,
+          -1.6,
+          -0.66,
+          0.29,
+          1.24,
+          2.15,
+          3.01,
+          3.79,
+          4.47,
+          5.04,
+          5.49,
+          5.79,
+          5.94,
+          5.94,
+          5.79,
+          5.5,
+          5.06,
+          4.49
+        ],
+        "peak_abs_nm": 5.96,
+        "peak_at_rad": -1.5882
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.2515,
+        "home_angle_rad": 0.2,
+        "target_beyond_limit_rad": 2.4015,
+        "angle_reached_rad": 2.2529,
+        "blocking_onset_rad": 2.2242,
+        "torque_at_blocking_nm": 1.52,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 1.652,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.5882,
+        "home_angle_rad": 0.2,
+        "target_beyond_limit_rad": -2.1382,
+        "angle_reached_rad": -0.0618,
+        "blocking_onset_rad": 0.0666,
+        "torque_at_blocking_nm": 18.56,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.282,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_shoulder_yaw_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.618,
+          -2.3998,
+          -2.1817,
+          -1.9635,
+          -1.7453,
+          -1.5272,
+          -1.309,
+          -1.0908,
+          -0.8727,
+          -0.6545,
+          -0.4363,
+          -0.2182,
+          0.0,
+          0.2182,
+          0.4363,
+          0.6545,
+          0.8727,
+          1.0908,
+          1.309,
+          1.5272,
+          1.7453,
+          1.9635,
+          2.1817,
+          2.3998,
+          2.618
+        ],
+        "gravity_torque_nm": [
+          -0.19,
+          -0.19,
+          -0.19,
+          -0.18,
+          -0.15,
+          -0.12,
+          -0.09,
+          -0.05,
+          -0.01,
+          0.03,
+          0.07,
+          0.11,
+          0.14,
+          0.17,
+          0.19,
+          0.19,
+          0.19,
+          0.18,
+          0.16,
+          0.14,
+          0.1,
+          0.07,
+          0.02,
+          -0.02,
+          -0.06
+        ],
+        "peak_abs_nm": 0.19,
+        "peak_at_rad": -2.3998
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 2.968,
+        "angle_reached_rad": 2.6185,
+        "blocking_onset_rad": 0.0306,
+        "torque_at_blocking_nm": 13.55,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.643,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -2.968,
+        "angle_reached_rad": -2.6186,
+        "blocking_onset_rad": -0.2304,
+        "torque_at_blocking_nm": 7.97,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.424,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_elbow_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.0472,
+          -0.9163,
+          -0.7854,
+          -0.6545,
+          -0.5236,
+          -0.3927,
+          -0.2618,
+          -0.1309,
+          0.0,
+          0.1309,
+          0.2618,
+          0.3927,
+          0.5236,
+          0.6545,
+          0.7854,
+          0.9163,
+          1.0472,
+          1.1781,
+          1.309,
+          1.4399,
+          1.5708,
+          1.7017,
+          1.8326,
+          1.9635,
+          2.0944
+        ],
+        "gravity_torque_nm": [
+          -1.32,
+          -1.48,
+          -1.61,
+          -1.71,
+          -1.79,
+          -1.83,
+          -1.85,
+          -1.83,
+          -1.78,
+          -1.7,
+          -1.59,
+          -1.46,
+          -1.29,
+          -1.11,
+          -0.91,
+          -0.69,
+          -0.46,
+          -0.22,
+          0.02,
+          0.26,
+          0.5,
+          0.72,
+          0.94,
+          1.14,
+          1.32
+        ],
+        "peak_abs_nm": 1.85,
+        "peak_at_rad": -0.2618
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.0944,
+        "home_angle_rad": 1.28,
+        "target_beyond_limit_rad": 1.1644,
+        "angle_reached_rad": 2.0966,
+        "blocking_onset_rad": 1.3919,
+        "torque_at_blocking_nm": 0.38,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 2.347,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.0472,
+        "home_angle_rad": 1.28,
+        "target_beyond_limit_rad": -2.6772,
+        "angle_reached_rad": -1.048,
+        "blocking_onset_rad": 0.9331,
+        "torque_at_blocking_nm": 8.28,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 2.713,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_wrist_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.9722,
+          -1.8078,
+          -1.6435,
+          -1.4791,
+          -1.3148,
+          -1.1504,
+          -0.9861,
+          -0.8217,
+          -0.6574,
+          -0.493,
+          -0.3287,
+          -0.1643,
+          0.0,
+          0.1643,
+          0.3287,
+          0.4931,
+          0.6574,
+          0.8217,
+          0.9861,
+          1.1505,
+          1.3148,
+          1.4791,
+          1.6435,
+          1.8079,
+          1.9722
+        ],
+        "gravity_torque_nm": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "peak_abs_nm": 0.0,
+        "peak_at_rad": -1.4791
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 1.9722,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 2.3222,
+        "angle_reached_rad": 1.9723,
+        "blocking_onset_rad": 0.0623,
+        "torque_at_blocking_nm": 3.95,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.951,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.9722,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -2.3222,
+        "angle_reached_rad": -1.9725,
+        "blocking_onset_rad": -0.121,
+        "torque_at_blocking_nm": 11.5,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.393,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_wrist_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.6144,
+          -1.4799,
+          -1.3453,
+          -1.2108,
+          -1.0763,
+          -0.9417,
+          -0.8072,
+          -0.6727,
+          -0.5381,
+          -0.4036,
+          -0.2691,
+          -0.1345,
+          0.0,
+          0.1345,
+          0.2691,
+          0.4036,
+          0.5381,
+          0.6727,
+          0.8072,
+          0.9417,
+          1.0763,
+          1.2108,
+          1.3453,
+          1.4799,
+          1.6144
+        ],
+        "gravity_torque_nm": [
+          -0.39,
+          -0.39,
+          -0.39,
+          -0.38,
+          -0.36,
+          -0.34,
+          -0.31,
+          -0.27,
+          -0.23,
+          -0.19,
+          -0.14,
+          -0.09,
+          -0.04,
+          0.02,
+          0.07,
+          0.12,
+          0.17,
+          0.22,
+          0.26,
+          0.3,
+          0.33,
+          0.35,
+          0.37,
+          0.39,
+          0.39
+        ],
+        "peak_abs_nm": 0.39,
+        "peak_at_rad": -1.4799
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 1.9644,
+        "angle_reached_rad": 1.608,
+        "blocking_onset_rad": 0.62,
+        "torque_at_blocking_nm": 0.27,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.534,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -1.9644,
+        "angle_reached_rad": -1.6086,
+        "blocking_onset_rad": -0.5879,
+        "torque_at_blocking_nm": 0.31,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.487,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "left_wrist_yaw_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.6144,
+          -1.4799,
+          -1.3453,
+          -1.2108,
+          -1.0763,
+          -0.9417,
+          -0.8072,
+          -0.6727,
+          -0.5381,
+          -0.4036,
+          -0.2691,
+          -0.1345,
+          0.0,
+          0.1345,
+          0.2691,
+          0.4036,
+          0.5381,
+          0.6727,
+          0.8072,
+          0.9417,
+          1.0763,
+          1.2108,
+          1.3453,
+          1.4799,
+          1.6144
+        ],
+        "gravity_torque_nm": [
+          -0.17,
+          -0.17,
+          -0.16,
+          -0.15,
+          -0.13,
+          -0.12,
+          -0.1,
+          -0.08,
+          -0.06,
+          -0.03,
+          -0.01,
+          0.01,
+          0.04,
+          0.06,
+          0.08,
+          0.1,
+          0.12,
+          0.14,
+          0.15,
+          0.16,
+          0.17,
+          0.17,
+          0.18,
+          0.17,
+          0.17
+        ],
+        "peak_abs_nm": 0.18,
+        "peak_at_rad": 1.3453
+      },
+      "self_collision": {
+        "min": [],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 1.9644,
+        "angle_reached_rad": 1.6093,
+        "blocking_onset_rad": 1.6071,
+        "torque_at_blocking_nm": 5.0,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.083,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -1.9644,
+        "angle_reached_rad": -1.6147,
+        "blocking_onset_rad": -1.6144,
+        "torque_at_blocking_nm": 5.0,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.139,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_shoulder_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -3.0892,
+          -2.8492,
+          -2.6092,
+          -2.3693,
+          -2.1293,
+          -1.8893,
+          -1.6493,
+          -1.4093,
+          -1.1693,
+          -0.9293,
+          -0.6894,
+          -0.4494,
+          -0.2094,
+          0.0306,
+          0.2706,
+          0.5105,
+          0.7505,
+          0.9905,
+          1.2305,
+          1.4705,
+          1.7105,
+          1.9505,
+          2.1904,
+          2.4304,
+          2.6704
+        ],
+        "gravity_torque_nm": [
+          0.34,
+          -1.16,
+          -2.61,
+          -3.9,
+          -4.97,
+          -5.75,
+          -6.2,
+          -6.3,
+          -6.04,
+          -5.43,
+          -4.51,
+          -3.33,
+          -1.96,
+          -0.48,
+          1.03,
+          2.48,
+          3.79,
+          4.88,
+          5.69,
+          6.18,
+          6.31,
+          6.08,
+          5.5,
+          4.61,
+          3.45
+        ],
+        "peak_abs_nm": 6.31,
+        "peak_at_rad": 1.7105
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.6704,
+        "home_angle_rad": 0.2,
+        "target_beyond_limit_rad": 2.8204,
+        "angle_reached_rad": 2.6717,
+        "blocking_onset_rad": 1.7508,
+        "torque_at_blocking_nm": 1.64,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 2.355,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -3.0892,
+        "home_angle_rad": 0.2,
+        "target_beyond_limit_rad": -3.6392,
+        "angle_reached_rad": -3.0915,
+        "blocking_onset_rad": -0.9831,
+        "torque_at_blocking_nm": 1.88,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 5.445,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_shoulder_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.2515,
+          -2.0915,
+          -1.9315,
+          -1.7715,
+          -1.6116,
+          -1.4516,
+          -1.2916,
+          -1.1316,
+          -0.9716,
+          -0.8116,
+          -0.6516,
+          -0.4916,
+          -0.3317,
+          -0.1717,
+          -0.0117,
+          0.1483,
+          0.3083,
+          0.4683,
+          0.6283,
+          0.7883,
+          0.9482,
+          1.1082,
+          1.2682,
+          1.4282,
+          1.5882
+        ],
+        "gravity_torque_nm": [
+          -4.49,
+          -5.06,
+          -5.5,
+          -5.79,
+          -5.94,
+          -5.94,
+          -5.79,
+          -5.49,
+          -5.04,
+          -4.47,
+          -3.79,
+          -3.01,
+          -2.15,
+          -1.24,
+          -0.29,
+          0.66,
+          1.6,
+          2.49,
+          3.32,
+          4.07,
+          4.71,
+          5.23,
+          5.62,
+          5.87,
+          5.96
+        ],
+        "peak_abs_nm": 5.96,
+        "peak_at_rad": 1.5882
+      },
+      "self_collision": {
+        "min": [],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 1.5882,
+        "home_angle_rad": -0.2,
+        "target_beyond_limit_rad": 2.1382,
+        "angle_reached_rad": 0.0632,
+        "blocking_onset_rad": -0.0691,
+        "torque_at_blocking_nm": 21.23,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 2.869,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.2515,
+        "home_angle_rad": -0.2,
+        "target_beyond_limit_rad": -2.4015,
+        "angle_reached_rad": -2.2528,
+        "blocking_onset_rad": -2.237,
+        "torque_at_blocking_nm": 15.62,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 1.613,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_shoulder_yaw_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -2.618,
+          -2.3998,
+          -2.1817,
+          -1.9635,
+          -1.7453,
+          -1.5272,
+          -1.309,
+          -1.0908,
+          -0.8727,
+          -0.6545,
+          -0.4363,
+          -0.2182,
+          0.0,
+          0.2182,
+          0.4363,
+          0.6545,
+          0.8727,
+          1.0908,
+          1.309,
+          1.5272,
+          1.7453,
+          1.9635,
+          2.1817,
+          2.3998,
+          2.618
+        ],
+        "gravity_torque_nm": [
+          0.06,
+          0.02,
+          -0.02,
+          -0.07,
+          -0.1,
+          -0.14,
+          -0.16,
+          -0.18,
+          -0.19,
+          -0.19,
+          -0.19,
+          -0.17,
+          -0.14,
+          -0.11,
+          -0.07,
+          -0.03,
+          0.01,
+          0.05,
+          0.09,
+          0.12,
+          0.15,
+          0.18,
+          0.19,
+          0.19,
+          0.19
+        ],
+        "peak_abs_nm": 0.19,
+        "peak_at_rad": 2.3998
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 2.968,
+        "angle_reached_rad": 2.6186,
+        "blocking_onset_rad": 0.063,
+        "torque_at_blocking_nm": 8.05,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.929,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -2.618,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -2.968,
+        "angle_reached_rad": -2.6185,
+        "blocking_onset_rad": -0.0361,
+        "torque_at_blocking_nm": 4.92,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.127,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_elbow_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.0472,
+          -0.9163,
+          -0.7854,
+          -0.6545,
+          -0.5236,
+          -0.3927,
+          -0.2618,
+          -0.1309,
+          0.0,
+          0.1309,
+          0.2618,
+          0.3927,
+          0.5236,
+          0.6545,
+          0.7854,
+          0.9163,
+          1.0472,
+          1.1781,
+          1.309,
+          1.4399,
+          1.5708,
+          1.7017,
+          1.8326,
+          1.9635,
+          2.0944
+        ],
+        "gravity_torque_nm": [
+          -1.32,
+          -1.48,
+          -1.61,
+          -1.71,
+          -1.79,
+          -1.83,
+          -1.85,
+          -1.83,
+          -1.78,
+          -1.7,
+          -1.59,
+          -1.46,
+          -1.29,
+          -1.11,
+          -0.91,
+          -0.69,
+          -0.46,
+          -0.22,
+          0.02,
+          0.26,
+          0.5,
+          0.72,
+          0.94,
+          1.14,
+          1.32
+        ],
+        "peak_abs_nm": 1.85,
+        "peak_at_rad": -0.2618
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 2.0944,
+        "home_angle_rad": 1.28,
+        "target_beyond_limit_rad": 1.1644,
+        "angle_reached_rad": 2.0958,
+        "blocking_onset_rad": 1.6291,
+        "torque_at_blocking_nm": 9.04,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 2.815,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.0472,
+        "home_angle_rad": 1.28,
+        "target_beyond_limit_rad": -2.6772,
+        "angle_reached_rad": -1.0478,
+        "blocking_onset_rad": 0.3958,
+        "torque_at_blocking_nm": 9.24,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 2.528,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_wrist_roll_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.9722,
+          -1.8078,
+          -1.6435,
+          -1.4791,
+          -1.3148,
+          -1.1504,
+          -0.9861,
+          -0.8217,
+          -0.6574,
+          -0.493,
+          -0.3287,
+          -0.1643,
+          0.0,
+          0.1643,
+          0.3287,
+          0.4931,
+          0.6574,
+          0.8217,
+          0.9861,
+          1.1505,
+          1.3148,
+          1.4791,
+          1.6435,
+          1.8079,
+          1.9722
+        ],
+        "gravity_torque_nm": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "peak_abs_nm": 0.0,
+        "peak_at_rad": 1.4791
+      },
+      "self_collision": {
+        "min": [],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 1.9722,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 2.3222,
+        "angle_reached_rad": 1.9723,
+        "blocking_onset_rad": 0.2704,
+        "torque_at_blocking_nm": 18.26,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.767,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.9722,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -2.3222,
+        "angle_reached_rad": -1.9723,
+        "blocking_onset_rad": -0.2672,
+        "torque_at_blocking_nm": 3.89,
+        "peak_torque_nm": 25.0,
+        "peak_speed_rad_s": 3.955,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_wrist_pitch_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.6144,
+          -1.4799,
+          -1.3453,
+          -1.2108,
+          -1.0763,
+          -0.9417,
+          -0.8072,
+          -0.6727,
+          -0.5381,
+          -0.4036,
+          -0.2691,
+          -0.1345,
+          0.0,
+          0.1345,
+          0.2691,
+          0.4036,
+          0.5381,
+          0.6727,
+          0.8072,
+          0.9417,
+          1.0763,
+          1.2108,
+          1.3453,
+          1.4799,
+          1.6144
+        ],
+        "gravity_torque_nm": [
+          -0.39,
+          -0.39,
+          -0.39,
+          -0.38,
+          -0.36,
+          -0.34,
+          -0.31,
+          -0.27,
+          -0.23,
+          -0.19,
+          -0.14,
+          -0.09,
+          -0.04,
+          0.02,
+          0.07,
+          0.12,
+          0.17,
+          0.22,
+          0.26,
+          0.3,
+          0.33,
+          0.35,
+          0.37,
+          0.39,
+          0.39
+        ],
+        "peak_abs_nm": 0.39,
+        "peak_at_rad": -1.4799
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": [
+          "~"
+        ]
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 1.9644,
+        "angle_reached_rad": 1.6082,
+        "blocking_onset_rad": 0.1719,
+        "torque_at_blocking_nm": 1.17,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.447,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -1.9644,
+        "angle_reached_rad": -1.6109,
+        "blocking_onset_rad": -1.6068,
+        "torque_at_blocking_nm": 5.0,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.486,
+        "probe_speed_rad_s": 0.5
+      }
+    },
+    "right_wrist_yaw_joint": {
+      "gravity_torque": {
+        "angles_rad": [
+          -1.6144,
+          -1.4799,
+          -1.3453,
+          -1.2108,
+          -1.0763,
+          -0.9417,
+          -0.8072,
+          -0.6727,
+          -0.5381,
+          -0.4036,
+          -0.2691,
+          -0.1345,
+          0.0,
+          0.1345,
+          0.2691,
+          0.4036,
+          0.5381,
+          0.6727,
+          0.8072,
+          0.9417,
+          1.0763,
+          1.2108,
+          1.3453,
+          1.4799,
+          1.6144
+        ],
+        "gravity_torque_nm": [
+          -0.17,
+          -0.17,
+          -0.18,
+          -0.17,
+          -0.17,
+          -0.16,
+          -0.15,
+          -0.14,
+          -0.12,
+          -0.1,
+          -0.08,
+          -0.06,
+          -0.04,
+          -0.01,
+          0.01,
+          0.03,
+          0.06,
+          0.08,
+          0.1,
+          0.12,
+          0.13,
+          0.15,
+          0.16,
+          0.17,
+          0.17
+        ],
+        "peak_abs_nm": 0.18,
+        "peak_at_rad": -1.3453
+      },
+      "self_collision": {
+        "min": [
+          "~"
+        ],
+        "max": []
+      },
+      "probe_positive": {
+        "direction": "positive",
+        "declared_limit_rad": 1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": 1.9644,
+        "angle_reached_rad": 1.6146,
+        "blocking_onset_rad": 1.6144,
+        "torque_at_blocking_nm": 5.0,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.084,
+        "probe_speed_rad_s": 0.5
+      },
+      "probe_negative": {
+        "direction": "negative",
+        "declared_limit_rad": -1.6144,
+        "home_angle_rad": 0.0,
+        "target_beyond_limit_rad": -1.9644,
+        "angle_reached_rad": -1.61,
+        "blocking_onset_rad": -1.6097,
+        "torque_at_blocking_nm": 5.0,
+        "peak_torque_nm": 5.0,
+        "peak_speed_rad_s": 1.041,
+        "probe_speed_rad_s": 0.5
+      }
+    }
+  },
+  "notes": [
+    "Declared limits come from the MJCF; probing verifies them and is the fallback when a body does not declare its own.",
+    "No velocity limit is declared in this MJCF; peak_speed in the probe is what the PD drive reached, not an actuator limit.",
+    "Actuator force limit is the ctrlrange clamp; forcerange is not limited separately in this MJCF."
+  ]
+}

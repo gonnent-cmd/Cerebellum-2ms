@@ -1,0 +1,622 @@
+{
+  "stage": 2,
+  "body": "g1",
+  "controller": "spinal PD hold only, alpha=0, cpg_scale=0, synergy neutral",
+  "max_seconds": 60.0,
+  "grid": [
+    {
+      "stiffness": 0.5,
+      "damping": 0.5,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 0.5,
+          "damping": 0.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0001,
+          "pitch_rms_rad": 0.0017,
+          "com_margin_min_m": 0.0576
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 0.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0018,
+          "com_margin_min_m": 0.0497
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 0.5,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0001,
+          "pitch_rms_rad": 0.0025,
+          "com_margin_min_m": 0.0593
+        }
+      ]
+    },
+    {
+      "stiffness": 0.5,
+      "damping": 1.0,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 0.5,
+          "damping": 1.0,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0018,
+          "com_margin_min_m": 0.0576
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 1.0,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0017,
+          "com_margin_min_m": 0.0492
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 1.0,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0002,
+          "pitch_rms_rad": 0.0025,
+          "com_margin_min_m": 0.0592
+        }
+      ]
+    },
+    {
+      "stiffness": 0.5,
+      "damping": 1.5,
+      "mean_stood_s": 40.24,
+      "min_stood_s": 0.71,
+      "trials": [
+        {
+          "stiffness": 0.5,
+          "damping": 1.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0019,
+          "com_margin_min_m": 0.0576
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 1.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0017,
+          "com_margin_min_m": 0.0487
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 1.5,
+          "seed": 2,
+          "stood_s": 0.71,
+          "fallen": true,
+          "roll_rms_rad": 0.013,
+          "pitch_rms_rad": 0.275,
+          "com_margin_min_m": 0.0109
+        }
+      ]
+    },
+    {
+      "stiffness": 0.5,
+      "damping": 2.0,
+      "mean_stood_s": 0.74,
+      "min_stood_s": 0.67,
+      "trials": [
+        {
+          "stiffness": 0.5,
+          "damping": 2.0,
+          "seed": 0,
+          "stood_s": 0.67,
+          "fallen": true,
+          "roll_rms_rad": 0.2242,
+          "pitch_rms_rad": 0.2069,
+          "com_margin_min_m": 0.0577
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 2.0,
+          "seed": 1,
+          "stood_s": 0.85,
+          "fallen": true,
+          "roll_rms_rad": 0.218,
+          "pitch_rms_rad": 0.2489,
+          "com_margin_min_m": 0.0271
+        },
+        {
+          "stiffness": 0.5,
+          "damping": 2.0,
+          "seed": 2,
+          "stood_s": 0.7,
+          "fallen": true,
+          "roll_rms_rad": 0.2251,
+          "pitch_rms_rad": 0.2737,
+          "com_margin_min_m": 0.0296
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 0.5,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 1.0,
+          "damping": 0.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0009,
+          "com_margin_min_m": 0.0554
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 0.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0464
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 0.5,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0001,
+          "pitch_rms_rad": 0.002,
+          "com_margin_min_m": 0.0594
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 1.0,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 1.0,
+          "damping": 1.0,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0009,
+          "com_margin_min_m": 0.0555
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 1.0,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0011,
+          "com_margin_min_m": 0.0465
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 1.0,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0001,
+          "pitch_rms_rad": 0.0021,
+          "com_margin_min_m": 0.0588
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 1.5,
+      "mean_stood_s": 40.28,
+      "min_stood_s": 0.84,
+      "trials": [
+        {
+          "stiffness": 1.0,
+          "damping": 1.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.001,
+          "com_margin_min_m": 0.0557
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 1.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0011,
+          "com_margin_min_m": 0.0464
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 1.5,
+          "seed": 2,
+          "stood_s": 0.84,
+          "fallen": true,
+          "roll_rms_rad": 0.0269,
+          "pitch_rms_rad": 0.2737,
+          "com_margin_min_m": -0.0033
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 2.0,
+      "mean_stood_s": 40.22,
+      "min_stood_s": 0.66,
+      "trials": [
+        {
+          "stiffness": 1.0,
+          "damping": 2.0,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.001,
+          "com_margin_min_m": 0.0558
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 2.0,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0011,
+          "com_margin_min_m": 0.0463
+        },
+        {
+          "stiffness": 1.0,
+          "damping": 2.0,
+          "seed": 2,
+          "stood_s": 0.66,
+          "fallen": true,
+          "roll_rms_rad": 0.1303,
+          "pitch_rms_rad": 0.2588,
+          "com_margin_min_m": 0.0464
+        }
+      ]
+    },
+    {
+      "stiffness": 1.5,
+      "damping": 0.5,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 1.5,
+          "damping": 0.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0545
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 0.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0015,
+          "com_margin_min_m": 0.0448
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 0.5,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0002,
+          "pitch_rms_rad": 0.0023,
+          "com_margin_min_m": 0.0583
+        }
+      ]
+    },
+    {
+      "stiffness": 1.5,
+      "damping": 1.0,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 1.5,
+          "damping": 1.0,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0547
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 1.0,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0014,
+          "com_margin_min_m": 0.0451
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 1.0,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0002,
+          "pitch_rms_rad": 0.0023,
+          "com_margin_min_m": 0.0578
+        }
+      ]
+    },
+    {
+      "stiffness": 1.5,
+      "damping": 1.5,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 1.5,
+          "damping": 1.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0547
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 1.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0014,
+          "com_margin_min_m": 0.0452
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 1.5,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0002,
+          "pitch_rms_rad": 0.0023,
+          "com_margin_min_m": 0.0575
+        }
+      ]
+    },
+    {
+      "stiffness": 1.5,
+      "damping": 2.0,
+      "mean_stood_s": 40.22,
+      "min_stood_s": 0.66,
+      "trials": [
+        {
+          "stiffness": 1.5,
+          "damping": 2.0,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0548
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 2.0,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0013,
+          "com_margin_min_m": 0.0453
+        },
+        {
+          "stiffness": 1.5,
+          "damping": 2.0,
+          "seed": 2,
+          "stood_s": 0.66,
+          "fallen": true,
+          "roll_rms_rad": 0.0764,
+          "pitch_rms_rad": 0.2574,
+          "com_margin_min_m": 0.0454
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 0.5,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 2.0,
+          "damping": 0.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0541
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 0.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0015,
+          "com_margin_min_m": 0.0439
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 0.5,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0002,
+          "pitch_rms_rad": 0.0023,
+          "com_margin_min_m": 0.0582
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 1.0,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 2.0,
+          "damping": 1.0,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0542
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 1.0,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0015,
+          "com_margin_min_m": 0.0442
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 1.0,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0002,
+          "pitch_rms_rad": 0.0023,
+          "com_margin_min_m": 0.0578
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 1.5,
+      "mean_stood_s": 60.0,
+      "min_stood_s": 60.0,
+      "trials": [
+        {
+          "stiffness": 2.0,
+          "damping": 1.5,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0543
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 1.5,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0014,
+          "com_margin_min_m": 0.0445
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 1.5,
+          "seed": 2,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0002,
+          "pitch_rms_rad": 0.0023,
+          "com_margin_min_m": 0.0575
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 2.0,
+      "mean_stood_s": 40.25,
+      "min_stood_s": 0.75,
+      "trials": [
+        {
+          "stiffness": 2.0,
+          "damping": 2.0,
+          "seed": 0,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0012,
+          "com_margin_min_m": 0.0544
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 2.0,
+          "seed": 1,
+          "stood_s": 60.0,
+          "fallen": false,
+          "roll_rms_rad": 0.0,
+          "pitch_rms_rad": 0.0014,
+          "com_margin_min_m": 0.0446
+        },
+        {
+          "stiffness": 2.0,
+          "damping": 2.0,
+          "seed": 2,
+          "stood_s": 0.75,
+          "fallen": true,
+          "roll_rms_rad": 0.0268,
+          "pitch_rms_rad": 0.2635,
+          "com_margin_min_m": 0.0325
+        }
+      ]
+    }
+  ],
+  "best": {
+    "stiffness": 0.5,
+    "damping": 0.5,
+    "mean_stood_s": 60.0,
+    "min_stood_s": 60.0
+  }
+}

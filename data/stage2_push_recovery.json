@@ -1,0 +1,920 @@
+{
+  "stage": 2,
+  "body": "biped12.xml (example biped)",
+  "controller": "spinal PD hold only, alpha=0",
+  "push": "horizontal torso force, 0.2 s from t=1.0 s",
+  "results": [
+    {
+      "stiffness": 0.5,
+      "damping": 0.5,
+      "direction": "+x (forward)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+x (forward)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.2324
+        },
+        {
+          "force_n": 100,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.77,
+          "max_tilt_rad": 0.6022
+        },
+        {
+          "force_n": 150,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.54,
+          "max_tilt_rad": 0.6015
+        },
+        {
+          "force_n": 200,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.43,
+          "max_tilt_rad": 0.6015
+        },
+        {
+          "force_n": 250,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.36,
+          "max_tilt_rad": 0.6014
+        },
+        {
+          "force_n": 300,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.32,
+          "max_tilt_rad": 0.601
+        },
+        {
+          "force_n": 400,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.26,
+          "max_tilt_rad": 0.6022
+        }
+      ]
+    },
+    {
+      "stiffness": 0.5,
+      "damping": 0.5,
+      "direction": "-x (backward)",
+      "max_recovered_force_n": 0,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 2.29,
+          "max_tilt_rad": 0.6025
+        },
+        {
+          "force_n": 100,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.71,
+          "max_tilt_rad": 0.6029
+        },
+        {
+          "force_n": 150,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.53,
+          "max_tilt_rad": 0.6028
+        },
+        {
+          "force_n": 200,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.43,
+          "max_tilt_rad": 0.6021
+        },
+        {
+          "force_n": 250,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.37,
+          "max_tilt_rad": 0.6033
+        },
+        {
+          "force_n": 300,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.32,
+          "max_tilt_rad": 0.6009
+        },
+        {
+          "force_n": 400,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.26,
+          "max_tilt_rad": 0.6017
+        }
+      ]
+    },
+    {
+      "stiffness": 0.5,
+      "damping": 0.5,
+      "direction": "+y (left)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+y (left)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0274
+        },
+        {
+          "force_n": 100,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 2.03,
+          "max_tilt_rad": 0.603
+        },
+        {
+          "force_n": 150,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.67,
+          "max_tilt_rad": 0.6003
+        },
+        {
+          "force_n": 200,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.52,
+          "max_tilt_rad": 0.6028
+        },
+        {
+          "force_n": 250,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.43,
+          "max_tilt_rad": 0.6021
+        },
+        {
+          "force_n": 300,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.37,
+          "max_tilt_rad": 0.6052
+        },
+        {
+          "force_n": 400,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.29,
+          "max_tilt_rad": 0.6055
+        }
+      ]
+    },
+    {
+      "stiffness": 0.5,
+      "damping": 0.5,
+      "direction": "-y (right)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-y (right)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0275
+        },
+        {
+          "force_n": 100,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.92,
+          "max_tilt_rad": 0.6003
+        },
+        {
+          "force_n": 150,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.63,
+          "max_tilt_rad": 0.6024
+        },
+        {
+          "force_n": 200,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.5,
+          "max_tilt_rad": 0.6012
+        },
+        {
+          "force_n": 250,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.42,
+          "max_tilt_rad": 0.6018
+        },
+        {
+          "force_n": 300,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.36,
+          "max_tilt_rad": 0.6032
+        },
+        {
+          "force_n": 400,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.28,
+          "max_tilt_rad": 0.6036
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 1.0,
+      "direction": "+x (forward)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+x (forward)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.1382
+        },
+        {
+          "force_n": 100,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.87,
+          "max_tilt_rad": 0.6002
+        },
+        {
+          "force_n": 150,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.58,
+          "max_tilt_rad": 0.6025
+        },
+        {
+          "force_n": 200,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.46,
+          "max_tilt_rad": 0.602
+        },
+        {
+          "force_n": 250,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.39,
+          "max_tilt_rad": 0.602
+        },
+        {
+          "force_n": 300,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.34,
+          "max_tilt_rad": 0.6001
+        },
+        {
+          "force_n": 400,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.27,
+          "max_tilt_rad": 0.6001
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 1.0,
+      "direction": "-x (backward)",
+      "max_recovered_force_n": 0,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 2.5,
+          "max_tilt_rad": 0.6012
+        },
+        {
+          "force_n": 100,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.72,
+          "max_tilt_rad": 0.6022
+        },
+        {
+          "force_n": 150,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.53,
+          "max_tilt_rad": 0.6033
+        },
+        {
+          "force_n": 200,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.43,
+          "max_tilt_rad": 0.601
+        },
+        {
+          "force_n": 250,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.37,
+          "max_tilt_rad": 0.6009
+        },
+        {
+          "force_n": 300,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.33,
+          "max_tilt_rad": 0.6045
+        },
+        {
+          "force_n": 400,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.27,
+          "max_tilt_rad": 0.6051
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 1.0,
+      "direction": "+y (left)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+y (left)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0188
+        },
+        {
+          "force_n": 100,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 2.03,
+          "max_tilt_rad": 0.6011
+        },
+        {
+          "force_n": 150,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.66,
+          "max_tilt_rad": 0.6003
+        },
+        {
+          "force_n": 200,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.52,
+          "max_tilt_rad": 0.6029
+        },
+        {
+          "force_n": 250,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.43,
+          "max_tilt_rad": 0.6026
+        },
+        {
+          "force_n": 300,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.36,
+          "max_tilt_rad": 0.6001
+        },
+        {
+          "force_n": 400,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.28,
+          "max_tilt_rad": 0.6051
+        }
+      ]
+    },
+    {
+      "stiffness": 1.0,
+      "damping": 1.0,
+      "direction": "-y (right)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-y (right)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.015
+        },
+        {
+          "force_n": 100,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 2.04,
+          "max_tilt_rad": 0.6022
+        },
+        {
+          "force_n": 150,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.66,
+          "max_tilt_rad": 0.6006
+        },
+        {
+          "force_n": 200,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.51,
+          "max_tilt_rad": 0.6036
+        },
+        {
+          "force_n": 250,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.42,
+          "max_tilt_rad": 0.6031
+        },
+        {
+          "force_n": 300,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.36,
+          "max_tilt_rad": 0.6041
+        },
+        {
+          "force_n": 400,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.28,
+          "max_tilt_rad": 0.6054
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 0.5,
+      "direction": "+x (forward)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+x (forward)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.1142
+        },
+        {
+          "force_n": 100,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.84,
+          "max_tilt_rad": 0.6016
+        },
+        {
+          "force_n": 150,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.58,
+          "max_tilt_rad": 0.6022
+        },
+        {
+          "force_n": 200,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.45,
+          "max_tilt_rad": 0.6014
+        },
+        {
+          "force_n": 250,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.39,
+          "max_tilt_rad": 0.6029
+        },
+        {
+          "force_n": 300,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.34,
+          "max_tilt_rad": 0.6035
+        },
+        {
+          "force_n": 400,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.28,
+          "max_tilt_rad": 0.6024
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 0.5,
+      "direction": "-x (backward)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-x (backward)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.1211
+        },
+        {
+          "force_n": 100,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.76,
+          "max_tilt_rad": 0.6021
+        },
+        {
+          "force_n": 150,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.55,
+          "max_tilt_rad": 0.6027
+        },
+        {
+          "force_n": 200,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.44,
+          "max_tilt_rad": 0.6
+        },
+        {
+          "force_n": 250,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.38,
+          "max_tilt_rad": 0.6022
+        },
+        {
+          "force_n": 300,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.33,
+          "max_tilt_rad": 0.6001
+        },
+        {
+          "force_n": 400,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.27,
+          "max_tilt_rad": 0.6005
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 0.5,
+      "direction": "+y (left)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+y (left)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0247
+        },
+        {
+          "force_n": 100,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.95,
+          "max_tilt_rad": 0.6016
+        },
+        {
+          "force_n": 150,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.62,
+          "max_tilt_rad": 0.6024
+        },
+        {
+          "force_n": 200,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.49,
+          "max_tilt_rad": 0.602
+        },
+        {
+          "force_n": 250,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.4,
+          "max_tilt_rad": 0.6007
+        },
+        {
+          "force_n": 300,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.34,
+          "max_tilt_rad": 0.6014
+        },
+        {
+          "force_n": 400,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.27,
+          "max_tilt_rad": 0.6065
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 0.5,
+      "direction": "-y (right)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-y (right)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0133
+        },
+        {
+          "force_n": 100,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 2.26,
+          "max_tilt_rad": 0.6011
+        },
+        {
+          "force_n": 150,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.7,
+          "max_tilt_rad": 0.6026
+        },
+        {
+          "force_n": 200,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.54,
+          "max_tilt_rad": 0.6025
+        },
+        {
+          "force_n": 250,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.43,
+          "max_tilt_rad": 0.6013
+        },
+        {
+          "force_n": 300,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.36,
+          "max_tilt_rad": 0.6013
+        },
+        {
+          "force_n": 400,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.28,
+          "max_tilt_rad": 0.6013
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 2.0,
+      "direction": "+x (forward)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+x (forward)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0974
+        },
+        {
+          "force_n": 100,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.87,
+          "max_tilt_rad": 0.6021
+        },
+        {
+          "force_n": 150,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.58,
+          "max_tilt_rad": 0.6
+        },
+        {
+          "force_n": 200,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.46,
+          "max_tilt_rad": 0.6013
+        },
+        {
+          "force_n": 250,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.38,
+          "max_tilt_rad": 0.6044
+        },
+        {
+          "force_n": 300,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.33,
+          "max_tilt_rad": 0.6053
+        },
+        {
+          "force_n": 400,
+          "direction": "+x (forward)",
+          "recovered": false,
+          "fallen_at_s": 1.27,
+          "max_tilt_rad": 0.603
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 2.0,
+      "direction": "-x (backward)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-x (backward)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.1076
+        },
+        {
+          "force_n": 100,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.74,
+          "max_tilt_rad": 0.6029
+        },
+        {
+          "force_n": 150,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.51,
+          "max_tilt_rad": 0.6027
+        },
+        {
+          "force_n": 200,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.42,
+          "max_tilt_rad": 0.6021
+        },
+        {
+          "force_n": 250,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.36,
+          "max_tilt_rad": 0.6027
+        },
+        {
+          "force_n": 300,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.32,
+          "max_tilt_rad": 0.6012
+        },
+        {
+          "force_n": 400,
+          "direction": "-x (backward)",
+          "recovered": false,
+          "fallen_at_s": 1.26,
+          "max_tilt_rad": 0.606
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 2.0,
+      "direction": "+y (left)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "+y (left)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0132
+        },
+        {
+          "force_n": 100,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 2.09,
+          "max_tilt_rad": 0.6011
+        },
+        {
+          "force_n": 150,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.66,
+          "max_tilt_rad": 0.6013
+        },
+        {
+          "force_n": 200,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.51,
+          "max_tilt_rad": 0.6016
+        },
+        {
+          "force_n": 250,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.41,
+          "max_tilt_rad": 0.6012
+        },
+        {
+          "force_n": 300,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.35,
+          "max_tilt_rad": 0.604
+        },
+        {
+          "force_n": 400,
+          "direction": "+y (left)",
+          "recovered": false,
+          "fallen_at_s": 1.28,
+          "max_tilt_rad": 0.6055
+        }
+      ]
+    },
+    {
+      "stiffness": 2.0,
+      "damping": 2.0,
+      "direction": "-y (right)",
+      "max_recovered_force_n": 50,
+      "trials": [
+        {
+          "force_n": 50,
+          "direction": "-y (right)",
+          "recovered": true,
+          "fallen_at_s": null,
+          "max_tilt_rad": 0.0203
+        },
+        {
+          "force_n": 100,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 2.22,
+          "max_tilt_rad": 0.6016
+        },
+        {
+          "force_n": 150,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.69,
+          "max_tilt_rad": 0.6017
+        },
+        {
+          "force_n": 200,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.53,
+          "max_tilt_rad": 0.6038
+        },
+        {
+          "force_n": 250,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.43,
+          "max_tilt_rad": 0.6019
+        },
+        {
+          "force_n": 300,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.36,
+          "max_tilt_rad": 0.6037
+        },
+        {
+          "force_n": 400,
+          "direction": "-y (right)",
+          "recovered": false,
+          "fallen_at_s": 1.28,
+          "max_tilt_rad": 0.605
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# CPU smoke test (this VM): torch CPU wheel + numpy + pyyaml.
+# Full training needs a GPU machine; see README.md "Hardware".
+# Install with: pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+numpy>=1.26
+pyyaml>=6.0
