@@ -1,0 +1,49 @@
+{
+  "grid": "frontier",
+  "n": 72,
+  "alpha": 0.3,
+  "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+  ],
+  "theta_file": "data/residual_es_v4.state.npz",
+  "theta_norm": 1.0879764468379176,
+  "base_falls": 27,
+  "theta_falls": 15,
+  "flips_good": 13,
+  "flips_bad": 1,
+  "base_mean_cost": 0.6891145377941129,
+  "theta_mean_cost": 0.2013495847571423,
+  "base_tilt_median": 0.1084,
+  "theta_tilt_median": 0.088,
+  "ticks_per_s": 825.0756654520409
+}
+{
+  "grid": "oracle60",
+  "n": 80,
+  "alpha": 0.3,
+  "seeds": [
+    208,
+    209,
+    210,
+    211
+  ],
+  "theta_file": "data/residual_es_v4.state.npz",
+  "theta_norm": 1.0879764468379176,
+  "base_falls": 45,
+  "theta_falls": 34,
+  "flips_good": 13,
+  "flips_bad": 2,
+  "base_mean_cost": 1.1508858876464134,
+  "theta_mean_cost": 0.7802152937405082,
+  "base_tilt_median": 0.57315,
+  "theta_tilt_median": 0.1351,
+  "ticks_per_s": 792.0617126418367
+}
+V4_SELECT_EXIT:0
