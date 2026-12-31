@@ -1,0 +1,23 @@
+resuming gen 0 theta_norm 1.6421
+gen 0 start seeds=[0, 1] candidates=33 scenarios=10
+{"gen": 0, "alpha": 0.3, "seeds": [0, 1], "wall_s": 605.2, "ticks_per_s": 847, "base_cost": 0.4438, "base_falls": "3/10", "best_cand_cost": 0.4441, "cand_cost_std": 0.2884, "theta_norm": 1.6673, "kept": [4, 13, 11, 8, 15, 2, 7, 1], "cost_std": 0.33686, "grad_norm": 165.17961, "delta_norm": 0.24517, "delta_raw_norm": 0.24517, "delta_capped": false, "skipped": false}
+gen 1 start seeds=[1, 2] candidates=33 scenarios=10
+{"gen": 1, "alpha": 0.3, "seeds": [1, 2], "wall_s": 612.0, "ticks_per_s": 853, "base_cost": 0.2487, "base_falls": "2/10", "best_cand_cost": 0.2051, "cand_cost_std": 0.2522, "theta_norm": 1.6905, "kept": [15, 9, 14, 3, 2, 1, 5, 10], "cost_std": 0.3076, "grad_norm": 163.9562, "delta_norm": 0.26651, "delta_raw_norm": 0.26651, "delta_capped": false, "skipped": false}
+gen 2 start seeds=[2, 3] candidates=33 scenarios=10
+{"gen": 2, "alpha": 0.3, "seeds": [2, 3], "wall_s": 593.5, "ticks_per_s": 845, "base_cost": 0.4862, "base_falls": "3/10", "best_cand_cost": 0.2074, "cand_cost_std": 0.2865, "theta_norm": 1.6819, "kept": [7, 13, 9, 1, 6, 12, 5, 0], "cost_std": 0.31906, "grad_norm": 166.27173, "delta_norm": 0.26056, "delta_raw_norm": 0.26056, "delta_capped": false, "skipped": false}
+gen 3 start seeds=[3, 4] candidates=33 scenarios=10
+{"gen": 3, "alpha": 0.3, "seeds": [3, 4], "wall_s": 583.0, "ticks_per_s": 837, "base_cost": 0.9644, "base_falls": "5/10", "best_cand_cost": 0.4774, "cand_cost_std": 0.4, "theta_norm": 1.7034, "kept": [11, 5, 2, 9, 12, 6, 7, 13], "cost_std": 0.31132, "grad_norm": 167.02638, "delta_norm": 0.26825, "delta_raw_norm": 0.26825, "delta_capped": false, "skipped": false}
+gen 4 start seeds=[4, 0] candidates=33 scenarios=10
+{"gen": 4, "alpha": 0.3, "seeds": [4, 0], "wall_s": 580.3, "ticks_per_s": 838, "base_cost": 0.693, "base_falls": "4/10", "best_cand_cost": 0.4939, "cand_cost_std": 0.3588, "theta_norm": 1.6969, "kept": [1, 2, 7, 8, 15, 14, 10, 9], "cost_std": 0.27333, "grad_norm": 137.6801, "delta_norm": 0.25185, "delta_raw_norm": 0.25185, "delta_capped": false, "skipped": false}
+gen 5 start seeds=[0, 1] candidates=33 scenarios=10
+{"gen": 5, "alpha": 0.3, "seeds": [0, 1], "wall_s": 601.9, "ticks_per_s": 841, "base_cost": 0.5045, "base_falls": "3/10", "best_cand_cost": 0.4667, "cand_cost_std": 0.2434, "theta_norm": 1.6725, "kept": [8, 13, 6, 7, 0, 15, 10, 3], "cost_std": 0.31463, "grad_norm": 145.70025, "delta_norm": 0.23154, "delta_raw_norm": 0.23154, "delta_capped": false, "skipped": false}
+gen 6 start seeds=[1, 2] candidates=33 scenarios=10
+{"gen": 6, "alpha": 0.3, "seeds": [1, 2], "wall_s": 619.0, "ticks_per_s": 842, "base_cost": 0.2508, "base_falls": "2/10", "best_cand_cost": 0.2052, "cand_cost_std": 0.2222, "theta_norm": 1.6706, "kept": [15, 2, 12, 14, 7, 11, 8, 0], "cost_std": 0.14398, "grad_norm": 59.08604, "delta_norm": 0.20519, "delta_raw_norm": 0.20519, "delta_capped": false, "skipped": false}
+gen 7 start seeds=[2, 3] candidates=33 scenarios=10
+{"gen": 7, "alpha": 0.3, "seeds": [2, 3], "wall_s": 597.1, "ticks_per_s": 837, "base_cost": 0.7112, "base_falls": "4/10", "best_cand_cost": 0.1721, "cand_cost_std": 0.4051, "theta_norm": 1.7178, "kept": [3, 10, 2, 4, 0, 8, 5, 7], "cost_std": 0.44692, "grad_norm": 232.44353, "delta_norm": 0.26005, "delta_raw_norm": 0.26005, "delta_capped": false, "skipped": false}
+gen 8 start seeds=[3, 4] candidates=33 scenarios=10
+{"gen": 8, "alpha": 0.3, "seeds": [3, 4], "wall_s": 597.0, "ticks_per_s": 831, "base_cost": 1.2251, "base_falls": "6/10", "best_cand_cost": 0.4728, "cand_cost_std": 0.4429, "theta_norm": 1.7092, "kept": [14, 3, 5, 7, 4, 6, 9, 1], "cost_std": 0.51707, "grad_norm": 263.50077, "delta_norm": 0.2548, "delta_raw_norm": 0.2548, "delta_capped": false, "skipped": false}
+gen 9 start seeds=[4, 0] candidates=33 scenarios=10
+{"gen": 9, "alpha": 0.3, "seeds": [4, 0], "wall_s": 605.1, "ticks_per_s": 829, "base_cost": 1.3348, "base_falls": "6/10", "best_cand_cost": 0.4953, "cand_cost_std": 0.2801, "theta_norm": 1.7373, "kept": [15, 3, 14, 8, 0, 11, 7, 4], "cost_std": 0.3134, "grad_norm": 160.64024, "delta_norm": 0.25629, "delta_raw_norm": 0.25629, "delta_capped": false, "skipped": false}
+RESIDUAL_ES_TRAIN_DONE
+V3_EXIT:0

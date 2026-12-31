@@ -1,0 +1,14 @@
+rollouts 18x8=144 wall 251.6s aggregate 777 ticks/s batch=32
+zero baseline mean cost 0.9625 falls 4/8
+determinism max|zero-zero_dup| = 0.00e+00
+sigma 0.05: antithetic mean-cost diffs [np.float64(0.2303), np.float64(-1.0088), np.float64(-0.0491), np.float64(0.0183)] candidate mean costs [np.float64(1.2589), np.float64(1.0287), np.float64(0.338), np.float64(1.3468), np.float64(0.9722), np.float64(1.0213), np.float64(1.2894), np.float64(1.2711)]
+sigma 0.1: antithetic mean-cost diffs [np.float64(-0.77), np.float64(-0.2816), np.float64(-0.4141), np.float64(-0.643)] candidate mean costs [np.float64(1.6167), np.float64(2.3867), np.float64(1.3096), np.float64(1.5912), np.float64(1.6201), np.float64(2.0342), np.float64(2.056), np.float64(2.699)]
+  base ('+x', 90.0, 0): fall=True tilt=0.602 ticks=1230 cost=2.1783
+  base ('+x', 90.0, 1): fall=True tilt=0.6016 ticks=1155 cost=2.2142
+  base ('-x', 65.0, 0): fall=False tilt=0.0559 ticks=1750 cost=-0.3625
+  base ('-x', 65.0, 1): fall=False tilt=0.058 ticks=1750 cost=-0.3498
+  base ('+y', 90.0, 0): fall=True tilt=0.6028 ticks=1136 cost=2.248
+  base ('+y', 90.0, 1): fall=False tilt=0.0802 ticks=1750 cost=-0.286
+  base ('-y', 100.0, 0): fall=True tilt=0.6023 ticks=1099 cost=2.3284
+  base ('-y', 100.0, 1): fall=False tilt=0.0806 ticks=1750 cost=-0.2708
+wrote data/residual_es_pilot.json

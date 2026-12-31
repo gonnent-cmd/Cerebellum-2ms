@@ -1,0 +1,67 @@
++ '[' '!' -f data/residual_freshseed30_frontier.json ']'
++ python3 scripts/residual_es.py --eval --grid frontier --seeds 30,31,32 --theta-file data/residual_es_v1.state.npz --alpha 0.3 --theta-file-b data/residual_es_v3_alpha03.state.npz --alpha-b 0.3 --out data/residual_freshseed30_frontier
+{
+  "grid": "frontier",
+  "n": 17,
+  "alpha": 0.3,
+  "seeds": [
+    30,
+    31,
+    32
+  ],
+  "theta_file": "data/residual_es_v1.state.npz",
+  "theta_norm": 1.642100998915128,
+  "base_falls": 12,
+  "theta_falls": 15,
+  "flips_good": 0,
+  "flips_bad": 3,
+  "base_mean_cost": 1.5969966864445304,
+  "theta_mean_cost": 2.120694309713968,
+  "base_tilt_median": 0.6008,
+  "theta_tilt_median": 0.6014,
+  "ticks_per_s": 679.7974912918268,
+  "theta_b_file": "data/residual_es_v3_alpha03.state.npz",
+  "alpha_b": 0.3,
+  "theta_b_norm": 1.7373207207276655,
+  "theta_b_falls": 13,
+  "theta_b_mean_cost": 1.8181993015420712,
+  "theta_b_tilt_median": 0.6021,
+  "theta_b_flips_good_vs_base": 1,
+  "theta_b_flips_bad_vs_base": 2,
+  "theta_b_flips_good_vs_theta": 2,
+  "theta_b_flips_bad_vs_theta": 0
+}
++ python3 scripts/residual_es.py --eval --grid oracle60 --seeds 30,31,32 --theta-file data/residual_es_v1.state.npz --alpha 0.3 --theta-file-b data/residual_es_v3_alpha03.state.npz --alpha-b 0.3 --out data/residual_freshseed30_oracle60
+{
+  "grid": "oracle60",
+  "n": 60,
+  "alpha": 0.3,
+  "seeds": [
+    30,
+    31,
+    32
+  ],
+  "theta_file": "data/residual_es_v1.state.npz",
+  "theta_norm": 1.642100998915128,
+  "base_falls": 35,
+  "theta_falls": 44,
+  "flips_good": 1,
+  "flips_bad": 10,
+  "base_mean_cost": 1.2925211726039452,
+  "theta_mean_cost": 1.7401811827148788,
+  "base_tilt_median": 0.58975,
+  "theta_tilt_median": 0.6012500000000001,
+  "ticks_per_s": 752.312033831638,
+  "theta_b_file": "data/residual_es_v3_alpha03.state.npz",
+  "alpha_b": 0.3,
+  "theta_b_norm": 1.7373207207276655,
+  "theta_b_falls": 43,
+  "theta_b_mean_cost": 1.678126782849115,
+  "theta_b_tilt_median": 0.6009,
+  "theta_b_flips_good_vs_base": 1,
+  "theta_b_flips_bad_vs_base": 9,
+  "theta_b_flips_good_vs_theta": 5,
+  "theta_b_flips_bad_vs_theta": 4
+}
++ echo FRESHSEED30_AUDIT_EXIT:0
+FRESHSEED30_AUDIT_EXIT:0

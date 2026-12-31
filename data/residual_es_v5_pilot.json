@@ -1,0 +1,14 @@
+{
+  "wall_s": 197.8,
+  "ticks_per_s": 776,
+  "zero_mean_cost": 0.706,
+  "init75_mean_cost": 0.6307,
+  "zero_falls": 13,
+  "init75_falls": 12,
+  "guard_falls_zero": 2,
+  "guard_falls_init75": 2,
+  "worst4_zero": 2.5676,
+  "worst4_init75": 2.5297,
+  "determinism_maxdiff": 0.0,
+  "n_scenarios": 34
+}

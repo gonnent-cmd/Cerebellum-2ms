@@ -1,0 +1,7 @@
+gen 0 start seeds=[0, 1] candidates=33 scenarios=10
+{"gen": 0, "seeds": [0, 1], "wall_s": 596.1, "ticks_per_s": 813, "base_cost": 0.9462, "base_falls": "5/10", "best_cand_cost": 0.7171, "cand_cost_std": 0.1785, "theta_norm": 10.4991, "kept": [10, 2, 3, 7, 6, 15, 8, 4], "cost_std": 0.1632, "grad_norm": 85.67395, "delta_norm": 10.49911, "skipped": false}
+gen 1 start seeds=[1, 2] candidates=33 scenarios=10
+{"gen": 1, "seeds": [1, 2], "wall_s": 357.3, "ticks_per_s": 760, "base_cost": 2.5726, "base_falls": "10/10", "best_cand_cost": 2.2666, "cand_cost_std": 0.0801, "theta_norm": 15.436, "kept": [13, 14, 12, 11, 7, 10, 8, 1], "cost_std": 0.08517, "grad_norm": 45.18279, "delta_norm": 10.60962, "skipped": false}
+gen 2 start seeds=[2, 3] candidates=33 scenarios=10
+{"gen": 2, "seeds": [2, 3], "wall_s": 324.8, "ticks_per_s": 737, "base_cost": 2.6439, "base_falls": "10/10", "best_cand_cost": 2.5028, "cand_cost_std": 0.049, "theta_norm": 17.9076, "kept": [5, 10, 1, 14, 13, 8, 9, 11], "cost_std": 0.05305, "grad_norm": 23.39609, "delta_norm": 8.82088, "skipped": false}
+gen 3 start seeds=[3, 4] candidates=33 scenarios=10

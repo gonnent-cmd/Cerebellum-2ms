@@ -1,0 +1,83 @@
++ '[' '!' -f data/residual_freshseed40_frontier.json ']'
++ python3 scripts/residual_es.py --eval --grid frontier --guard-all-seeds --seeds 40,41,42,43,44,45,46,47,48,49 --theta-file data/residual_es_v1.state.npz --alpha 0.3 --theta-file-b data/residual_es_v3_alpha03.state.npz --alpha-b 0.3 --out data/residual_freshseed40_frontier
+{
+  "grid": "frontier",
+  "n": 90,
+  "alpha": 0.3,
+  "seeds": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "theta_file": "data/residual_es_v1.state.npz",
+  "theta_norm": 1.642100998915128,
+  "base_falls": 25,
+  "theta_falls": 22,
+  "flips_good": 6,
+  "flips_bad": 3,
+  "base_mean_cost": 0.3764797397923125,
+  "theta_mean_cost": 0.3163822835359976,
+  "base_tilt_median": 0.08165,
+  "theta_tilt_median": 0.09195,
+  "ticks_per_s": 835.5757989670327,
+  "theta_b_file": "data/residual_es_v3_alpha03.state.npz",
+  "alpha_b": 0.3,
+  "theta_b_norm": 1.7373207207276655,
+  "theta_b_falls": 29,
+  "theta_b_mean_cost": 0.5299546053532767,
+  "theta_b_tilt_median": 0.09885,
+  "theta_b_flips_good_vs_base": 6,
+  "theta_b_flips_bad_vs_base": 10,
+  "theta_b_flips_good_vs_theta": 7,
+  "theta_b_flips_bad_vs_theta": 14
+}
++ python3 scripts/residual_es.py --eval --grid oracle60 --seeds 40,41,42,43,44,45,46,47,48,49 --theta-file data/residual_es_v1.state.npz --alpha 0.3 --theta-file-b data/residual_es_v3_alpha03.state.npz --alpha-b 0.3 --out data/residual_freshseed40_oracle60
++ '[' '!' -f data/residual_freshseed40_frontier.json ']'
++ python3 scripts/residual_es.py --eval --grid oracle60 --seeds 40,41,42,43,44,45,46,47,48,49 --theta-file data/residual_es_v1.state.npz --alpha 0.3 --theta-file-b data/residual_es_v3_alpha03.state.npz --alpha-b 0.3 --out data/residual_freshseed40_oracle60
+{
+  "grid": "oracle60",
+  "n": 200,
+  "alpha": 0.3,
+  "seeds": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "theta_file": "data/residual_es_v1.state.npz",
+  "theta_norm": 1.642100998915128,
+  "base_falls": 90,
+  "theta_falls": 89,
+  "flips_good": 10,
+  "flips_bad": 9,
+  "base_mean_cost": 0.842786737949332,
+  "theta_mean_cost": 0.8455739739047508,
+  "base_tilt_median": 0.13915,
+  "theta_tilt_median": 0.26355,
+  "ticks_per_s": 812.8497617090529,
+  "theta_b_file": "data/residual_es_v3_alpha03.state.npz",
+  "alpha_b": 0.3,
+  "theta_b_norm": 1.7373207207276655,
+  "theta_b_falls": 100,
+  "theta_b_mean_cost": 1.0059858168369533,
+  "theta_b_tilt_median": 0.4728,
+  "theta_b_flips_good_vs_base": 7,
+  "theta_b_flips_bad_vs_base": 17,
+  "theta_b_flips_good_vs_theta": 11,
+  "theta_b_flips_bad_vs_theta": 22
+}
++ echo FRESHSEED40_AUDIT_EXIT:0
+FRESHSEED40_AUDIT_EXIT:0

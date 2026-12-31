@@ -1,0 +1,443 @@
+{
+  "summary": {
+    "grid": "frontier",
+    "n": 17,
+    "theta_norm": 1.642100998915128,
+    "base_falls": 10,
+    "theta_falls": 7,
+    "flips_good": 3,
+    "flips_bad": 0,
+    "base_mean_cost": 1.1675794527518366,
+    "theta_mean_cost": 0.7686390901962566,
+    "base_tilt_median": 0.5752,
+    "theta_tilt_median": 0.1733,
+    "ticks_per_s": 695.7941810404513
+  },
+  "rows": [
+    {
+      "scenario": [
+        "+x",
+        90.0,
+        10
+      ],
+      "base": {
+        "direction": "+x",
+        "force_n": 90.0,
+        "seed": 10,
+        "fallen": true,
+        "max_tilt_rad": 0.6013,
+        "ticks_alive": 1274,
+        "cost": 2.1676
+      },
+      "theta": {
+        "direction": "+x",
+        "force_n": 90.0,
+        "seed": 10,
+        "fallen": true,
+        "max_tilt_rad": 0.6015,
+        "ticks_alive": 1197,
+        "cost": 2.1883
+      }
+    },
+    {
+      "scenario": [
+        "+x",
+        90.0,
+        11
+      ],
+      "base": {
+        "direction": "+x",
+        "force_n": 90.0,
+        "seed": 11,
+        "fallen": true,
+        "max_tilt_rad": 0.6047,
+        "ticks_alive": 1231,
+        "cost": 2.1784
+      },
+      "theta": {
+        "direction": "+x",
+        "force_n": 90.0,
+        "seed": 11,
+        "fallen": true,
+        "max_tilt_rad": 0.6064,
+        "ticks_alive": 1159,
+        "cost": 2.1926
+      }
+    },
+    {
+      "scenario": [
+        "+x",
+        90.0,
+        12
+      ],
+      "base": {
+        "direction": "+x",
+        "force_n": 90.0,
+        "seed": 12,
+        "fallen": true,
+        "max_tilt_rad": 0.6047,
+        "ticks_alive": 1165,
+        "cost": 2.2019
+      },
+      "theta": {
+        "direction": "+x",
+        "force_n": 90.0,
+        "seed": 12,
+        "fallen": true,
+        "max_tilt_rad": 0.6016,
+        "ticks_alive": 1005,
+        "cost": 2.2682
+      }
+    },
+    {
+      "scenario": [
+        "-x",
+        70.0,
+        10
+      ],
+      "base": {
+        "direction": "-x",
+        "force_n": 70.0,
+        "seed": 10,
+        "fallen": true,
+        "max_tilt_rad": 0.5752,
+        "ticks_alive": 1255,
+        "cost": 2.1286
+      },
+      "theta": {
+        "direction": "-x",
+        "force_n": 70.0,
+        "seed": 10,
+        "fallen": true,
+        "max_tilt_rad": 0.5413,
+        "ticks_alive": 1071,
+        "cost": 2.1492
+      }
+    },
+    {
+      "scenario": [
+        "-x",
+        70.0,
+        11
+      ],
+      "base": {
+        "direction": "-x",
+        "force_n": 70.0,
+        "seed": 11,
+        "fallen": true,
+        "max_tilt_rad": 0.5703,
+        "ticks_alive": 1313,
+        "cost": 2.1083
+      },
+      "theta": {
+        "direction": "-x",
+        "force_n": 70.0,
+        "seed": 11,
+        "fallen": true,
+        "max_tilt_rad": 0.5778,
+        "ticks_alive": 1290,
+        "cost": 2.1153
+      }
+    },
+    {
+      "scenario": [
+        "-x",
+        70.0,
+        12
+      ],
+      "base": {
+        "direction": "-x",
+        "force_n": 70.0,
+        "seed": 12,
+        "fallen": false,
+        "max_tilt_rad": 0.0618,
+        "ticks_alive": 1750,
+        "cost": -0.3475
+      },
+      "theta": {
+        "direction": "-x",
+        "force_n": 70.0,
+        "seed": 12,
+        "fallen": false,
+        "max_tilt_rad": 0.0936,
+        "ticks_alive": 1750,
+        "cost": -0.2518
+      }
+    },
+    {
+      "scenario": [
+        "+y",
+        90.0,
+        10
+      ],
+      "base": {
+        "direction": "+y",
+        "force_n": 90.0,
+        "seed": 10,
+        "fallen": true,
+        "max_tilt_rad": 0.6009,
+        "ticks_alive": 1388,
+        "cost": 2.1997
+      },
+      "theta": {
+        "direction": "+y",
+        "force_n": 90.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.134,
+        "ticks_alive": 1750,
+        "cost": -0.2425
+      }
+    },
+    {
+      "scenario": [
+        "+y",
+        90.0,
+        11
+      ],
+      "base": {
+        "direction": "+y",
+        "force_n": 90.0,
+        "seed": 11,
+        "fallen": false,
+        "max_tilt_rad": 0.1181,
+        "ticks_alive": 1750,
+        "cost": -0.2195
+      },
+      "theta": {
+        "direction": "+y",
+        "force_n": 90.0,
+        "seed": 11,
+        "fallen": false,
+        "max_tilt_rad": 0.1568,
+        "ticks_alive": 1750,
+        "cost": -0.2059
+      }
+    },
+    {
+      "scenario": [
+        "+y",
+        90.0,
+        12
+      ],
+      "base": {
+        "direction": "+y",
+        "force_n": 90.0,
+        "seed": 12,
+        "fallen": true,
+        "max_tilt_rad": 0.6026,
+        "ticks_alive": 1354,
+        "cost": 2.3443
+      },
+      "theta": {
+        "direction": "+y",
+        "force_n": 90.0,
+        "seed": 12,
+        "fallen": true,
+        "max_tilt_rad": 0.6022,
+        "ticks_alive": 1302,
+        "cost": 2.271
+      }
+    },
+    {
+      "scenario": [
+        "-y",
+        100.0,
+        10
+      ],
+      "base": {
+        "direction": "-y",
+        "force_n": 100.0,
+        "seed": 10,
+        "fallen": true,
+        "max_tilt_rad": 0.6002,
+        "ticks_alive": 1231,
+        "cost": 2.3543
+      },
+      "theta": {
+        "direction": "-y",
+        "force_n": 100.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.428,
+        "ticks_alive": 1750,
+        "cost": 0.1108
+      }
+    },
+    {
+      "scenario": [
+        "-y",
+        100.0,
+        11
+      ],
+      "base": {
+        "direction": "-y",
+        "force_n": 100.0,
+        "seed": 11,
+        "fallen": true,
+        "max_tilt_rad": 0.6005,
+        "ticks_alive": 1145,
+        "cost": 2.3276
+      },
+      "theta": {
+        "direction": "-y",
+        "force_n": 100.0,
+        "seed": 11,
+        "fallen": false,
+        "max_tilt_rad": 0.0416,
+        "ticks_alive": 1750,
+        "cost": -0.3867
+      }
+    },
+    {
+      "scenario": [
+        "-y",
+        100.0,
+        12
+      ],
+      "base": {
+        "direction": "-y",
+        "force_n": 100.0,
+        "seed": 12,
+        "fallen": true,
+        "max_tilt_rad": 0.6019,
+        "ticks_alive": 1638,
+        "cost": 2.2309
+      },
+      "theta": {
+        "direction": "-y",
+        "force_n": 100.0,
+        "seed": 12,
+        "fallen": true,
+        "max_tilt_rad": 0.6024,
+        "ticks_alive": 1327,
+        "cost": 2.4296
+      }
+    },
+    {
+      "scenario": [
+        "+x",
+        50.0,
+        10
+      ],
+      "base": {
+        "direction": "+x",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.073,
+        "ticks_alive": 1750,
+        "cost": -0.3591
+      },
+      "theta": {
+        "direction": "+x",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.1339,
+        "ticks_alive": 1750,
+        "cost": -0.2203
+      }
+    },
+    {
+      "scenario": [
+        "-x",
+        50.0,
+        10
+      ],
+      "base": {
+        "direction": "-x",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.0406,
+        "ticks_alive": 1750,
+        "cost": -0.3901
+      },
+      "theta": {
+        "direction": "-x",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.0371,
+        "ticks_alive": 1750,
+        "cost": -0.4286
+      }
+    },
+    {
+      "scenario": [
+        "+y",
+        50.0,
+        10
+      ],
+      "base": {
+        "direction": "+y",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.0376,
+        "ticks_alive": 1750,
+        "cost": -0.3847
+      },
+      "theta": {
+        "direction": "+y",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.0555,
+        "ticks_alive": 1750,
+        "cost": -0.3567
+      }
+    },
+    {
+      "scenario": [
+        "-y",
+        50.0,
+        10
+      ],
+      "base": {
+        "direction": "-y",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.072,
+        "ticks_alive": 1750,
+        "cost": -0.3083
+      },
+      "theta": {
+        "direction": "-y",
+        "force_n": 50.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.1733,
+        "ticks_alive": 1750,
+        "cost": -0.1791
+      }
+    },
+    {
+      "scenario": [
+        "stand",
+        0.0,
+        10
+      ],
+      "base": {
+        "direction": "stand",
+        "force_n": 0.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.0376,
+        "ticks_alive": 1750,
+        "cost": -0.3834
+      },
+      "theta": {
+        "direction": "stand",
+        "force_n": 0.0,
+        "seed": 10,
+        "fallen": false,
+        "max_tilt_rad": 0.0371,
+        "ticks_alive": 1750,
+        "cost": -0.3864
+      }
+    }
+  ]
+}
