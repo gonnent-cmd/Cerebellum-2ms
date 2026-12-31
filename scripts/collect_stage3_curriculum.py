@@ -1,0 +1,175 @@
+"""Stage 3 in-place extreme-motion curriculum data (G1).
+
+User's ladder: 1 body part moves while others hold still and balance
+is maintained, then 2, ... until all move with balance. Here a
+"part" is one synergy channel (8 total, 4 per leg: swing, stance,
+abduction, rotation); moving parts oscillate sinusoidally around
+neutral with amplitude = frac x full synergy range, non-moving parts
+hold neutral, CPG off (in place), spinal balance controller on.
+Motion is encoded in the action itself, so the forward model sees
+the cause. Curriculum labels are saved per episode.
+
+Cells: n_parts {1,2,4,8} x amplitude_frac {0.25,0.5,0.75,1.0}.
+Reports fall rate and max tilt per cell: the curriculum frontier is
+where balance starts failing.
+
+Run: .venv-mujoco/bin/python scripts/collect_stage3_curriculum.py \
+        --episodes-per-cell 25 --out data/g1_stage3_curriculum_v1.npz
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from sim.g1_sim import G1Sim  # noqa: E402
+from sim.spinal_balance import SpinalBalance  # noqa: E402
+from scripts.collect_mujoco_data import _next_state_from_obs  # noqa: E402
+
+DT = 0.002
+
+
+def run_episode(sim, balance, rng, n_parts, frac, max_steps):
+    sim.target_vx = 0.0
+    obs = sim.reset()
+    parts = rng.choice(8, size=n_parts, replace=False)
+    freqs = rng.uniform(0.3, 1.0, size=n_parts)      # Hz
+    phases = rng.uniform(0, 2 * np.pi, size=n_parts)
+    # Ramp amplitude in over 1 s so onset is not an impulse.
+    prev_com = sim.data.subtree_com[sim._pelvis_id][:2].copy()
+    ep_obs, ep_act = [obs], []
+    max_tilt, fallen = 0.0, False
+    for t in range(max_steps):
+        act = np.zeros(27, dtype=np.float32)
+        act[0:8] = 0.5
+        act[8:16] = 1.2
+        act[16:24] = 1.0
+        ramp = min(1.0, t * DT / 1.0)
+        for k, p in enumerate(parts):
+            act[p] = 0.5 + ramp * 0.5 * frac * np.sin(
+                2 * np.pi * freqs[k] * t * DT + phases[k])
+        com = sim.data.subtree_com[sim._pelvis_id][:2].copy()
+        com_vel = (com - prev_com) / DT
+        prev_com = com
+        offsets = balance.offsets(com, com_vel)
+        obs_next, _r, done, info = sim.step(
+            act, extra_q_offset=offsets, cpg_scale=0.0)
+        ep_obs.append(obs_next)
+        ep_act.append(act)
+        max_tilt = max(max_tilt, abs(float(obs_next[36])),
+                       abs(float(obs_next[37])))
+        if info["fallen"]:
+            fallen = True
+            break
+        if done:
+            break
+    ep_obs = np.stack(ep_obs)
+    return (ep_obs[:-1], np.stack(ep_act),
+            np.stack([_next_state_from_obs(o) for o in ep_obs[1:]]),
+            fallen, max_tilt)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--episodes-per-cell", type=int, default=25)
+    ap.add_argument("--max-steps", type=int, default=1000)
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--out", default="data/g1_stage3_curriculum_v1.npz")
+    ap.add_argument("--com-v1", action="store_true", help="obs_version=2 CoM dims")
+    args = ap.parse_args()
+
+    # Restart-resilient (2026-12-15): the VM restarts roughly every
+    # 10 min, shorter than a full 16-cell collection, so save an atomic
+    # partial checkpoint after each cell and resume from it. Per-cell
+    # RNG/sim seeds make a resumed run identical to an uninterrupted one.
+    out_path = ROOT / args.out
+    partial_path = out_path.with_suffix(".partial.npz")
+    meta = {"seed": args.seed, "episodes_per_cell": args.episodes_per_cell,
+            "max_steps": args.max_steps, "com_v1": bool(args.com_v1)}
+    balance = SpinalBalance()
+    all_obs, all_act, all_next, ep_lens = [], [], [], []
+    labels = []   # (n_parts, frac, fallen, max_tilt, length)
+    cells = {}
+    done_cells = set()
+    if partial_path.exists():
+        p = np.load(partial_path)
+        if json.loads(str(p["meta"])) == meta:
+            all_obs, all_act, all_next = [p["obs"]], [p["action"]], [p["next_state"]]
+            ep_lens = [int(x) for x in p["episode_lengths"]]
+            labels = [list(x) for x in p["episode_labels"]]
+            cells = json.loads(str(p["cells"]))
+            done_cells = {int(x) for x in p["done_cells"]}
+            print(f"resuming partial: {len(done_cells)}/16 cells, "
+                  f"{len(ep_lens)} episodes", flush=True)
+        else:
+            print("partial meta mismatch, starting fresh", flush=True)
+
+    def save_partial():
+        tmp = partial_path.with_suffix(".tmp.npz")
+        np.savez(tmp,
+                 obs=np.concatenate(all_obs).astype(np.float32),
+                 action=np.concatenate(all_act).astype(np.float32),
+                 next_state=np.concatenate(all_next).astype(np.float32),
+                 episode_lengths=np.array(ep_lens),
+                 episode_labels=np.array(labels, dtype=np.float64),
+                 done_cells=np.array(sorted(done_cells)),
+                 cells=json.dumps(cells), meta=json.dumps(meta))
+        os.replace(tmp, partial_path)
+
+    cell_idx = -1
+    for n_parts in [1, 2, 4, 8]:
+        for frac in [0.25, 0.5, 0.75, 1.0]:
+            cell_idx += 1
+            if cell_idx in done_cells:
+                continue
+            rng = np.random.default_rng(
+                np.random.SeedSequence([args.seed, cell_idx]))
+            sim = G1Sim(seed=args.seed * 100 + cell_idx,
+                        max_steps=args.max_steps,
+                        obs_version=2 if args.com_v1 else 1)
+            falls, tilts = 0, []
+            for _ in range(args.episodes_per_cell):
+                o, a, nxt, fallen, tilt = run_episode(
+                    sim, balance, rng, n_parts, frac, args.max_steps)
+                all_obs.append(o); all_act.append(a); all_next.append(nxt)
+                ep_lens.append(len(a))
+                labels.append([n_parts, frac, int(fallen), tilt, len(a)])
+                falls += int(fallen); tilts.append(tilt)
+            cells[f"n{n_parts}_f{frac}"] = {
+                "fall_rate": falls / args.episodes_per_cell,
+                "max_tilt_mean": round(float(np.mean(tilts)), 4),
+                "max_tilt_max": round(float(np.max(tilts)), 4)}
+            print(f"n={n_parts} frac={frac}: fall {falls}/"
+                  f"{args.episodes_per_cell} tilt_mean "
+                  f"{np.mean(tilts):.3f} tilt_max {np.max(tilts):.3f}",
+                  flush=True)
+            done_cells.add(cell_idx)
+            save_partial()
+
+    obs = np.concatenate(all_obs).astype(np.float32)
+    act = np.concatenate(all_act).astype(np.float32)
+    nxt = np.concatenate(all_next).astype(np.float32)
+    assert np.isfinite(obs).all() and np.isfinite(act).all()
+    tmp_out = out_path.with_suffix(".tmp.npz")
+    np.savez_compressed(
+        tmp_out, obs=obs, action=act, next_state=nxt,
+        episode_lengths=np.array(ep_lens),
+        episode_labels=np.array(labels, dtype=np.float64))
+    os.replace(tmp_out, out_path)
+    partial_path.unlink(missing_ok=True)
+    summary = {"episodes": len(ep_lens), "ticks": int(len(obs)),
+               "cells": cells}
+    (ROOT / args.out.replace(".npz", "_summary.json")).write_text(
+        json.dumps(summary, indent=2))
+    print(f"saved {args.out}: {len(ep_lens)} episodes, {len(obs)} ticks")
+
+
+if __name__ == "__main__":
+    main()
