@@ -1,0 +1,11 @@
+friction=0.5 mass=0.85: fall 22/40 tilt_max 0.605
+friction=0.5 mass=1.0: fall 6/40 tilt_max 0.603
+friction=0.5 mass=1.15: fall 2/40 tilt_max 0.602
+friction=1.0 mass=0.85: fall 11/40 tilt_max 0.606
+friction=1.0 mass=1.0: fall 6/40 tilt_max 0.606
+friction=1.0 mass=1.15: fall 1/40 tilt_max 0.602
+resuming partial: 6/9 cells, 240 episodes
+friction=1.5 mass=0.85: fall 7/40 tilt_max 0.602
+friction=1.5 mass=1.0: fall 1/40 tilt_max 0.603
+friction=1.5 mass=1.15: fall 1/40 tilt_max 0.601
+saved data/g1_phase3_domain_v1.npz: 360 episodes, 341410 ticks

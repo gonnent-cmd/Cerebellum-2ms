@@ -1,0 +1,57 @@
+{
+  "episodes": 360,
+  "ticks": 341410,
+  "cells": {
+    "f0.5_m0.85": {
+      "fall_rate": 0.55,
+      "max_tilt_mean": 0.3717,
+      "max_tilt_max": 0.6055
+    },
+    "f0.5_m1.0": {
+      "fall_rate": 0.15,
+      "max_tilt_mean": 0.1642,
+      "max_tilt_max": 0.6032
+    },
+    "f0.5_m1.15": {
+      "fall_rate": 0.05,
+      "max_tilt_mean": 0.095,
+      "max_tilt_max": 0.6023
+    },
+    "f1.0_m0.85": {
+      "fall_rate": 0.275,
+      "max_tilt_mean": 0.2318,
+      "max_tilt_max": 0.6058
+    },
+    "f1.0_m1.0": {
+      "fall_rate": 0.15,
+      "max_tilt_mean": 0.1667,
+      "max_tilt_max": 0.6057
+    },
+    "f1.0_m1.15": {
+      "fall_rate": 0.025,
+      "max_tilt_mean": 0.1112,
+      "max_tilt_max": 0.6019
+    },
+    "f1.5_m0.85": {
+      "fall_rate": 0.175,
+      "max_tilt_mean": 0.1854,
+      "max_tilt_max": 0.6019
+    },
+    "f1.5_m1.0": {
+      "fall_rate": 0.025,
+      "max_tilt_mean": 0.1092,
+      "max_tilt_max": 0.6026
+    },
+    "f1.5_m1.15": {
+      "fall_rate": 0.025,
+      "max_tilt_mean": 0.1007,
+      "max_tilt_max": 0.6011
+    }
+  },
+  "meta": {
+    "seed": 20261223,
+    "episodes_per_cell": 40,
+    "max_steps": 1000,
+    "com_v1": true
+  }
+}

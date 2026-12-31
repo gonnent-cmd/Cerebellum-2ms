@@ -1,0 +1,283 @@
+spinal_only +x 25N seed0: ok tilt 0.056
+spinal_only +x 25N seed1: ok tilt 0.066
+spinal_only +x 25N seed2: ok tilt 0.040
+spinal_only +x 50N seed0: ok tilt 0.077
+spinal_only +x 50N seed1: ok tilt 0.088
+spinal_only +x 50N seed2: ok tilt 0.060
+spinal_only +x 75N seed0: ok tilt 0.120
+spinal_only +x 75N seed1: ok tilt 0.144
+spinal_only +x 75N seed2: ok tilt 0.095
+spinal_only +x 100N seed0: FALL tilt 0.605
+spinal_only +x 100N seed1: FALL tilt 0.602
+spinal_only +x 100N seed2: FALL tilt 0.604
+spinal_only +x 150N seed0: FALL tilt 0.600
+spinal_only +x 150N seed1: FALL tilt 0.605
+spinal_only +x 150N seed2: FALL tilt 0.604
+spinal_only -x 25N seed0: ok tilt 0.041
+spinal_only -x 25N seed1: ok tilt 0.051
+spinal_only -x 25N seed2: ok tilt 0.024
+spinal_only -x 50N seed0: ok tilt 0.044
+spinal_only -x 50N seed1: ok tilt 0.053
+spinal_only -x 50N seed2: ok tilt 0.030
+spinal_only -x 75N seed0: FALL tilt 0.569
+spinal_only -x 75N seed1: FALL tilt 0.573
+spinal_only -x 75N seed2: FALL tilt 0.574
+spinal_only -x 100N seed0: FALL tilt 0.570
+spinal_only -x 100N seed1: FALL tilt 0.573
+spinal_only -x 100N seed2: FALL tilt 0.577
+spinal_only -x 150N seed0: FALL tilt 0.574
+spinal_only -x 150N seed1: FALL tilt 0.577
+spinal_only -x 150N seed2: FALL tilt 0.578
+spinal_only +y 25N seed0: ok tilt 0.041
+spinal_only +y 25N seed1: ok tilt 0.051
+spinal_only +y 25N seed2: ok tilt 0.024
+spinal_only +y 50N seed0: ok tilt 0.041
+spinal_only +y 50N seed1: ok tilt 0.051
+spinal_only +y 50N seed2: ok tilt 0.024
+spinal_only +y 75N seed0: ok tilt 0.052
+spinal_only +y 75N seed1: ok tilt 0.068
+spinal_only +y 75N seed2: ok tilt 0.025
+spinal_only +y 100N seed0: FALL tilt 0.603
+spinal_only +y 100N seed1: FALL tilt 0.605
+spinal_only +y 100N seed2: FALL tilt 0.604
+spinal_only +y 150N seed0: FALL tilt 0.604
+spinal_only +y 150N seed1: FALL tilt 0.600
+spinal_only +y 150N seed2: FALL tilt 0.602
+spinal_only -y 25N seed0: ok tilt 0.041
+spinal_only -y 25N seed1: ok tilt 0.051
+spinal_only -y 25N seed2: ok tilt 0.026
+spinal_only -y 50N seed0: ok tilt 0.041
+spinal_only -y 50N seed1: ok tilt 0.051
+spinal_only -y 50N seed2: ok tilt 0.033
+spinal_only -y 75N seed0: FALL tilt 0.600
+spinal_only -y 75N seed1: ok tilt 0.101
+spinal_only -y 75N seed2: ok tilt 0.098
+spinal_only -y 100N seed0: FALL tilt 0.602
+spinal_only -y 100N seed1: ok tilt 0.081
+spinal_only -y 100N seed2: FALL tilt 0.519
+spinal_only -y 150N seed0: ok tilt 0.247
+spinal_only -y 150N seed1: ok tilt 0.112
+spinal_only -y 150N seed2: FALL tilt 0.602
+synergy_replace +x 25N seed0: ok tilt 0.056
+synergy_replace +x 25N seed1: ok tilt 0.068
+synergy_replace +x 25N seed2: ok tilt 0.037
+synergy_replace +x 50N seed0: ok tilt 0.070
+synergy_replace +x 50N seed1: ok tilt 0.084
+synergy_replace +x 50N seed2: ok tilt 0.049
+synergy_replace +x 75N seed0: ok tilt 0.106
+synergy_replace +x 75N seed1: ok tilt 0.122
+synergy_replace +x 75N seed2: ok tilt 0.081
+synergy_replace +x 100N seed0: FALL tilt 0.601
+synergy_replace +x 100N seed1: FALL tilt 0.601
+synergy_replace +x 100N seed2: FALL tilt 0.600
+synergy_replace +x 150N seed0: FALL tilt 0.601
+synergy_replace +x 150N seed1: FALL tilt 0.600
+synergy_replace +x 150N seed2: FALL tilt 0.601
+synergy_replace -x 25N seed0: ok tilt 0.047
+synergy_replace -x 25N seed1: ok tilt 0.059
+synergy_replace -x 25N seed2: ok tilt 0.029
+synergy_replace -x 50N seed0: ok tilt 0.050
+synergy_replace -x 50N seed1: ok tilt 0.061
+synergy_replace -x 50N seed2: ok tilt 0.037
+synergy_replace -x 75N seed0: FALL tilt 0.600
+synergy_replace -x 75N seed1: FALL tilt 0.603
+synergy_replace -x 75N seed2: FALL tilt 0.604
+synergy_replace -x 100N seed0: FALL tilt 0.601
+synergy_replace -x 100N seed1: FALL tilt 0.601
+synergy_replace -x 100N seed2: FALL tilt 0.604
+synergy_replace -x 150N seed0: FALL tilt 0.601
+synergy_replace -x 150N seed1: FALL tilt 0.602
+synergy_replace -x 150N seed2: FALL tilt 0.604
+synergy_replace +y 25N seed0: ok tilt 0.046
+synergy_replace +y 25N seed1: ok tilt 0.058
+synergy_replace +y 25N seed2: ok tilt 0.028
+synergy_replace +y 50N seed0: ok tilt 0.046
+synergy_replace +y 50N seed1: ok tilt 0.058
+synergy_replace +y 50N seed2: ok tilt 0.028
+synergy_replace +y 75N seed0: ok tilt 0.074
+synergy_replace +y 75N seed1: FALL tilt 0.600
+synergy_replace +y 75N seed2: ok tilt 0.028
+synergy_replace +y 100N seed0: FALL tilt 0.600
+synergy_replace +y 100N seed1: FALL tilt 0.601
+synergy_replace +y 100N seed2: FALL tilt 0.602
+synergy_replace +y 150N seed0: FALL tilt 0.602
+synergy_replace +y 150N seed1: FALL tilt 0.603
+synergy_replace +y 150N seed2: FALL tilt 0.601
+synergy_replace -y 25N seed0: ok tilt 0.046
+synergy_replace -y 25N seed1: ok tilt 0.058
+synergy_replace -y 25N seed2: ok tilt 0.030
+synergy_replace -y 50N seed0: ok tilt 0.047
+synergy_replace -y 50N seed1: ok tilt 0.059
+synergy_replace -y 50N seed2: ok tilt 0.036
+synergy_replace -y 75N seed0: ok tilt 0.064
+synergy_replace -y 75N seed1: FALL tilt 0.603
+synergy_replace -y 75N seed2: FALL tilt 0.603
+synergy_replace -y 100N seed0: FALL tilt 0.601
+synergy_replace -y 100N seed1: FALL tilt 0.601
+synergy_replace -y 100N seed2: ok tilt 0.102
+synergy_replace -y 150N seed0: FALL tilt 0.602
+synergy_replace -y 150N seed1: FALL tilt 0.602
+synergy_replace -y 150N seed2: FALL tilt 0.603
+synergy_additive +x 25N seed0: ok tilt 0.058
+synergy_additive +x 25N seed1: ok tilt 0.071
+synergy_additive +x 25N seed2: ok tilt 0.029
+synergy_additive +x 50N seed0: ok tilt 0.071
+synergy_additive +x 50N seed1: ok tilt 0.087
+synergy_additive +x 50N seed2: ok tilt 0.029
+synergy_additive +x 75N seed0: ok tilt 0.108
+synergy_additive +x 75N seed1: FALL tilt 0.597
+synergy_additive +x 75N seed2: ok tilt 0.052
+synergy_additive +x 100N seed0: FALL tilt 0.597
+synergy_additive +x 100N seed1: FALL tilt 0.604
+synergy_additive +x 100N seed2: FALL tilt 0.597
+synergy_additive +x 150N seed0: FALL tilt 0.604
+synergy_additive +x 150N seed1: FALL tilt 0.595
+synergy_additive +x 150N seed2: FALL tilt 0.602
+synergy_additive -x 25N seed0: ok tilt 0.051
+synergy_additive -x 25N seed1: ok tilt 0.064
+synergy_additive -x 25N seed2: ok tilt 0.029
+synergy_additive -x 50N seed0: ok tilt 0.055
+synergy_additive -x 50N seed1: ok tilt 0.065
+synergy_additive -x 50N seed2: ok tilt 0.033
+synergy_additive -x 75N seed0: FALL tilt 0.488
+synergy_additive -x 75N seed1: ok tilt 0.108
+synergy_additive -x 75N seed2: FALL tilt 0.493
+synergy_additive -x 100N seed0: FALL tilt 0.492
+synergy_additive -x 100N seed1: FALL tilt 0.494
+synergy_additive -x 100N seed2: FALL tilt 0.493
+synergy_additive -x 150N seed0: FALL tilt 0.495
+synergy_additive -x 150N seed1: FALL tilt 0.495
+synergy_additive -x 150N seed2: FALL tilt 0.497
+synergy_additive +y 25N seed0: ok tilt 0.050
+synergy_additive +y 25N seed1: ok tilt 0.063
+synergy_additive +y 25N seed2: ok tilt 0.029
+synergy_additive +y 50N seed0: ok tilt 0.050
+synergy_additive +y 50N seed1: ok tilt 0.062
+synergy_additive +y 50N seed2: ok tilt 0.029
+synergy_additive +y 75N seed0: FALL tilt 0.603
+synergy_additive +y 75N seed1: FALL tilt 0.602
+synergy_additive +y 75N seed2: FALL tilt 0.604
+synergy_additive +y 100N seed0: FALL tilt 0.600
+synergy_additive +y 100N seed1: FALL tilt 0.601
+synergy_additive +y 100N seed2: FALL tilt 0.602
+synergy_additive +y 150N seed0: FALL tilt 0.604
+synergy_additive +y 150N seed1: FALL tilt 0.603
+synergy_additive +y 150N seed2: FALL tilt 0.603
+synergy_additive -y 25N seed0: ok tilt 0.050
+synergy_additive -y 25N seed1: ok tilt 0.063
+synergy_additive -y 25N seed2: ok tilt 0.029
+synergy_additive -y 50N seed0: ok tilt 0.052
+synergy_additive -y 50N seed1: ok tilt 0.064
+synergy_additive -y 50N seed2: ok tilt 0.029
+synergy_additive -y 75N seed0: ok tilt 0.081
+synergy_additive -y 75N seed1: FALL tilt 0.604
+synergy_additive -y 75N seed2: FALL tilt 0.605
+synergy_additive -y 100N seed0: FALL tilt 0.601
+synergy_additive -y 100N seed1: FALL tilt 0.604
+synergy_additive -y 100N seed2: FALL tilt 0.533
+synergy_additive -y 150N seed0: FALL tilt 0.602
+synergy_additive -y 150N seed1: FALL tilt 0.601
+synergy_additive -y 150N seed2: FALL tilt 0.601
+blend50 +x 25N seed0: ok tilt 0.056
+blend50 +x 25N seed1: ok tilt 0.067
+blend50 +x 25N seed2: ok tilt 0.038
+blend50 +x 50N seed0: ok tilt 0.072
+blend50 +x 50N seed1: ok tilt 0.085
+blend50 +x 50N seed2: ok tilt 0.053
+blend50 +x 75N seed0: ok tilt 0.106
+blend50 +x 75N seed1: ok tilt 0.126
+blend50 +x 75N seed2: ok tilt 0.083
+blend50 +x 100N seed0: FALL tilt 0.604
+blend50 +x 100N seed1: FALL tilt 0.603
+blend50 +x 100N seed2: FALL tilt 0.603
+blend50 +x 150N seed0: FALL tilt 0.604
+blend50 +x 150N seed1: FALL tilt 0.603
+blend50 +x 150N seed2: FALL tilt 0.604
+blend50 -x 25N seed0: ok tilt 0.043
+blend50 -x 25N seed1: ok tilt 0.054
+blend50 -x 25N seed2: ok tilt 0.026
+blend50 -x 50N seed0: ok tilt 0.046
+blend50 -x 50N seed1: ok tilt 0.057
+blend50 -x 50N seed2: ok tilt 0.030
+blend50 -x 75N seed0: FALL tilt 0.604
+blend50 -x 75N seed1: FALL tilt 0.600
+blend50 -x 75N seed2: FALL tilt 0.601
+blend50 -x 100N seed0: FALL tilt 0.602
+blend50 -x 100N seed1: FALL tilt 0.600
+blend50 -x 100N seed2: FALL tilt 0.600
+blend50 -x 150N seed0: FALL tilt 0.606
+blend50 -x 150N seed1: FALL tilt 0.601
+blend50 -x 150N seed2: FALL tilt 0.603
+blend50 +y 25N seed0: ok tilt 0.043
+blend50 +y 25N seed1: ok tilt 0.054
+blend50 +y 25N seed2: ok tilt 0.026
+blend50 +y 50N seed0: ok tilt 0.043
+blend50 +y 50N seed1: ok tilt 0.054
+blend50 +y 50N seed2: ok tilt 0.209
+blend50 +y 75N seed0: ok tilt 0.066
+blend50 +y 75N seed1: ok tilt 0.091
+blend50 +y 75N seed2: ok tilt 0.026
+blend50 +y 100N seed0: FALL tilt 0.602
+blend50 +y 100N seed1: FALL tilt 0.604
+blend50 +y 100N seed2: FALL tilt 0.602
+blend50 +y 150N seed0: FALL tilt 0.604
+blend50 +y 150N seed1: FALL tilt 0.603
+blend50 +y 150N seed2: FALL tilt 0.604
+blend50 -y 25N seed0: ok tilt 0.043
+blend50 -y 25N seed1: ok tilt 0.054
+blend50 -y 25N seed2: ok tilt 0.028
+blend50 -y 50N seed0: ok tilt 0.044
+blend50 -y 50N seed1: ok tilt 0.054
+blend50 -y 50N seed2: ok tilt 0.034
+blend50 -y 75N seed0: ok tilt 0.076
+blend50 -y 75N seed1: FALL tilt 0.601
+blend50 -y 75N seed2: FALL tilt 0.603
+blend50 -y 100N seed0: FALL tilt 0.603
+blend50 -y 100N seed1: FALL tilt 0.601
+blend50 -y 100N seed2: ok tilt 0.120
+blend50 -y 150N seed0: FALL tilt 0.602
+blend50 -y 150N seed1: FALL tilt 0.604
+blend50 -y 150N seed2: FALL tilt 0.601
+{
+  "spinal_only": {
+    "trials": 60,
+    "falls": 25,
+    "falls_in_envelope": 4,
+    "n_in_envelope": 39,
+    "falls_out_envelope": 21,
+    "n_out_envelope": 21,
+    "max_tilt_median": 0.0998,
+    "max_tilt_median_survivors": 0.051
+  },
+  "synergy_replace": {
+    "trials": 60,
+    "falls": 29,
+    "falls_in_envelope": 8,
+    "n_in_envelope": 39,
+    "falls_out_envelope": 21,
+    "n_out_envelope": 21,
+    "max_tilt_median": 0.1138,
+    "max_tilt_median_survivors": 0.0557
+  },
+  "synergy_additive": {
+    "trials": 60,
+    "falls": 32,
+    "falls_in_envelope": 12,
+    "n_in_envelope": 39,
+    "falls_out_envelope": 20,
+    "n_out_envelope": 21,
+    "max_tilt_median": 0.4925,
+    "max_tilt_median_survivors": 0.0539
+  },
+  "blend50": {
+    "trials": 60,
+    "falls": 28,
+    "falls_in_envelope": 7,
+    "n_in_envelope": 39,
+    "falls_out_envelope": 21,
+    "n_out_envelope": 21,
+    "max_tilt_median": 0.123,
+    "max_tilt_median_survivors": 0.0542
+  }
+}
+ORACLE_FUSION_DONE

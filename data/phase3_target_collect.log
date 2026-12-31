@@ -1,0 +1,7 @@
+target_vx=-0.30: fall 38/60 tilt_max 0.607 achieved_vx -0.111
+target_vx=-0.15: fall 8/60 tilt_max 0.606 achieved_vx -0.028
+target_vx=+0.00: fall 6/60 tilt_max 0.605 achieved_vx -0.002
+target_vx=+0.15: fall 10/60 tilt_max 0.605 achieved_vx +0.008
+target_vx=+0.30: fall 25/60 tilt_max 0.605 achieved_vx +0.014
+target_vx=+0.50: fall 20/60 tilt_max 0.607 achieved_vx +0.056
+saved data/g1_phase3_target_v1.npz: 360 episodes, 344807 ticks

@@ -1,0 +1,36 @@
+{
+  "episodes": 3680,
+  "ticks": 3322665,
+  "sources": [
+    {
+      "source": "g1_stage3_merged_v2",
+      "episodes": 1600,
+      "ticks": 1346412
+    },
+    {
+      "source": "g1_phase3_push_v1",
+      "episodes": 600,
+      "ticks": 578165
+    },
+    {
+      "source": "g1_phase3_initstate_v1",
+      "episodes": 360,
+      "ticks": 318827
+    },
+    {
+      "source": "g1_phase3_domain_v1",
+      "episodes": 360,
+      "ticks": 341410
+    },
+    {
+      "source": "g1_phase3_curriculum_v1",
+      "episodes": 400,
+      "ticks": 393044
+    },
+    {
+      "source": "g1_phase3_target_v1",
+      "episodes": 360,
+      "ticks": 344807
+    }
+  ]
+}

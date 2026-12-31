@@ -1,0 +1,26 @@
+{
+  "episodes": 1600,
+  "ticks": 1344274,
+  "sources": [
+    {
+      "source": "g1_babbling_v1_com_v1",
+      "episodes": 400,
+      "ticks": 307340
+    },
+    {
+      "source": "g1_stage3_curriculum_v1_com_v1",
+      "episodes": 400,
+      "ticks": 365498
+    },
+    {
+      "source": "g1_babbling_v2_com_v1",
+      "episodes": 400,
+      "ticks": 303102
+    },
+    {
+      "source": "g1_stage3_curriculum_v2_com_v1",
+      "episodes": 400,
+      "ticks": 368334
+    }
+  ]
+}

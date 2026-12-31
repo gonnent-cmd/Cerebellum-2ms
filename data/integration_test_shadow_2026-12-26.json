@@ -1,0 +1,132 @@
+{
+  "test": "integration part 1: shadow baseline, batch-1 runtime shape",
+  "date": "2026-12-26",
+  "checkpoint": "checkpoints/g1_mid_stage3_v3_best.pt",
+  "seeds_note": "consumed selection seeds 340/341, diagnostic only; final seeds 400-419 untouched",
+  "trials": [
+    {
+      "name": "stand_10s",
+      "seed": 340,
+      "trial_s": 10.0,
+      "push": null,
+      "fallen": true,
+      "ticks_alive": 917,
+      "max_tilt_rad": 0.6007,
+      "pred_err_median": 0.441,
+      "pred_err_p95": 0.6854,
+      "pred_err_over_0p5_frac": 0.31,
+      "model_step_ms_median": 5.732,
+      "model_step_ms_p95": 33.502
+    },
+    {
+      "name": "stand_10s",
+      "seed": 342,
+      "trial_s": 10.0,
+      "push": null,
+      "fallen": false,
+      "ticks_alive": 5000,
+      "max_tilt_rad": 0.055,
+      "pred_err_median": 0.071,
+      "pred_err_p95": 0.0971,
+      "pred_err_over_0p5_frac": 0.0002,
+      "model_step_ms_median": 5.891,
+      "model_step_ms_p95": 33.639
+    },
+    {
+      "name": "stand_10s",
+      "seed": 345,
+      "trial_s": 10.0,
+      "push": null,
+      "fallen": false,
+      "ticks_alive": 5000,
+      "max_tilt_rad": 0.0342,
+      "pred_err_median": 0.0701,
+      "pred_err_p95": 0.0905,
+      "pred_err_over_0p5_frac": 0.0,
+      "model_step_ms_median": 5.755,
+      "model_step_ms_p95": 33.204
+    },
+    {
+      "name": "guard_+x_50N_7s",
+      "seed": 341,
+      "trial_s": 7.0,
+      "push": [
+        "+x",
+        50.0
+      ],
+      "fallen": true,
+      "ticks_alive": 1042,
+      "max_tilt_rad": 0.601,
+      "pred_err_median": 0.4054,
+      "pred_err_p95": 0.8556,
+      "pred_err_over_0p5_frac": 0.308,
+      "model_step_ms_median": 6.212,
+      "model_step_ms_p95": 34.612
+    },
+    {
+      "name": "guard_-x_50N_7s",
+      "seed": 341,
+      "trial_s": 7.0,
+      "push": [
+        "-x",
+        50.0
+      ],
+      "fallen": false,
+      "ticks_alive": 3500,
+      "max_tilt_rad": 0.1328,
+      "pred_err_median": 0.1186,
+      "pred_err_p95": 0.3957,
+      "pred_err_over_0p5_frac": 0.0234,
+      "model_step_ms_median": 6.079,
+      "model_step_ms_p95": 34.764
+    },
+    {
+      "name": "guard_+y_50N_7s",
+      "seed": 341,
+      "trial_s": 7.0,
+      "push": [
+        "+y",
+        50.0
+      ],
+      "fallen": true,
+      "ticks_alive": 1643,
+      "max_tilt_rad": 0.6049,
+      "pred_err_median": 0.3649,
+      "pred_err_p95": 0.8905,
+      "pred_err_over_0p5_frac": 0.1963,
+      "model_step_ms_median": 5.774,
+      "model_step_ms_p95": 33.185
+    },
+    {
+      "name": "guard_-y_50N_7s",
+      "seed": 341,
+      "trial_s": 7.0,
+      "push": [
+        "-y",
+        50.0
+      ],
+      "fallen": true,
+      "ticks_alive": 1340,
+      "max_tilt_rad": 0.6031,
+      "pred_err_median": 0.3584,
+      "pred_err_p95": 0.7193,
+      "pred_err_over_0p5_frac": 0.21,
+      "model_step_ms_median": 5.781,
+      "model_step_ms_p95": 33.792
+    }
+  ],
+  "fault_injection": {
+    "alpha_after_50_timeout_ticks": 0.0107,
+    "expected": 0.0107,
+    "action_is_baseline_during_timeout": true,
+    "nan_obs_decays_and_baseline": true,
+    "oor_obs_decays_and_baseline": true,
+    "nan_baseline_sanitised_finite": true,
+    "no_recovery_before_25_good_ticks": true,
+    "recovers_toward_cap": true,
+    "never_above_cap": true,
+    "all_pass": true
+  },
+  "wall_s": 241.7,
+  "latency_note": "this VM, fp32, batch 1; 2 ms budget is for the quantised model on an onboard accelerator"
+}

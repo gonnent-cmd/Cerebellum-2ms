@@ -1,0 +1,12 @@
+n=2 frac=0.35: fall 5/40 tilt_max 0.606
+n=2 frac=0.6: fall 8/40 tilt_max 0.605
+n=3 frac=0.25: fall 6/40 tilt_max 0.605
+n=3 frac=0.45: fall 4/40 tilt_max 0.605
+resuming partial: 4/10 cells, 160 episodes
+n=4 frac=0.2: fall 2/40 tilt_max 0.603
+n=4 frac=0.4: fall 2/40 tilt_max 0.602
+n=6 frac=0.15: fall 0/40 tilt_max 0.379
+n=6 frac=0.35: fall 3/40 tilt_max 0.607
+n=8 frac=0.15: fall 2/40 tilt_max 0.593
+n=8 frac=0.35: fall 8/40 tilt_max 0.606
+saved data/g1_phase3_curriculum_v1.npz: 400 episodes, 393044 ticks

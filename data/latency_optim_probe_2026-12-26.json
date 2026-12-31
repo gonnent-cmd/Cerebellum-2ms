@@ -1,0 +1,190 @@
+{
+  "probe": "batch-1 full-tick latency optimisation, 5.7M v3 ckpt",
+  "date": "2026-12-26",
+  "ticks_per_run": 1500,
+  "warmup_discarded": 200,
+  "rounds": 3,
+  "note": "VM diagnostic only; 2 ms budget is quantised model on onboard accelerator. Full tick = trunk+inverse+forward (morning integration test timed trunk+inverse only).",
+  "variants": {
+    "A_threads2_no_grad": {
+      "pooled": {
+        "median_ms": 2.457,
+        "p95_ms": 4.516,
+        "p99_ms": 30.621,
+        "mean_ms": 3.556
+      },
+      "per_round": [
+        {
+          "median_ms": 2.426,
+          "p95_ms": 3.853,
+          "p99_ms": 30.587,
+          "mean_ms": 3.497
+        },
+        {
+          "median_ms": 2.468,
+          "p95_ms": 3.328,
+          "p99_ms": 30.415,
+          "mean_ms": 3.492
+        },
+        {
+          "median_ms": 2.469,
+          "p95_ms": 6.152,
+          "p99_ms": 30.843,
+          "mean_ms": 3.68
+        }
+      ],
+      "equivalence_vs_A": {
+        "inv_max_abs_diff": 0.0,
+        "fwd_max_abs_diff": 0.0
+      }
+    },
+    "B_threads1_no_grad": {
+      "pooled": {
+        "median_ms": 2.345,
+        "p95_ms": 3.348,
+        "p99_ms": 4.656,
+        "mean_ms": 2.499
+      },
+      "per_round": [
+        {
+          "median_ms": 2.311,
+          "p95_ms": 2.612,
+          "p99_ms": 2.77,
+          "mean_ms": 2.339
+        },
+        {
+          "median_ms": 2.348,
+          "p95_ms": 3.299,
+          "p99_ms": 4.256,
+          "mean_ms": 2.471
+        },
+        {
+          "median_ms": 2.4,
+          "p95_ms": 3.971,
+          "p99_ms": 6.639,
+          "mean_ms": 2.688
+        }
+      ],
+      "equivalence_vs_A": {
+        "inv_max_abs_diff": 0.0,
+        "inv_rmse_diff": 0.0,
+        "fwd_max_abs_diff": 0.0,
+        "fwd_rmse_diff": 0.0,
+        "fwd_p95_abs_diff": 0.0,
+        "fwd_max_abs_diff_first100_ticks": 0.0,
+        "fwd_max_abs_diff_last100_ticks": 0.0
+      }
+    },
+    "C_threads1_inference_mode": {
+      "pooled": {
+        "median_ms": 2.186,
+        "p95_ms": 2.741,
+        "p99_ms": 3.552,
+        "mean_ms": 2.26
+      },
+      "per_round": [
+        {
+          "median_ms": 2.144,
+          "p95_ms": 2.714,
+          "p99_ms": 3.135,
+          "mean_ms": 2.216
+        },
+        {
+          "median_ms": 2.194,
+          "p95_ms": 2.689,
+          "p99_ms": 3.384,
+          "mean_ms": 2.257
+        },
+        {
+          "median_ms": 2.219,
+          "p95_ms": 2.958,
+          "p99_ms": 4.114,
+          "mean_ms": 2.308
+        }
+      ],
+      "equivalence_vs_A": {
+        "inv_max_abs_diff": 0.0,
+        "inv_rmse_diff": 0.0,
+        "fwd_max_abs_diff": 0.0,
+        "fwd_rmse_diff": 0.0,
+        "fwd_p95_abs_diff": 0.0,
+        "fwd_max_abs_diff_first100_ticks": 0.0,
+        "fwd_max_abs_diff_last100_ticks": 0.0
+      }
+    },
+    "D_threads1_inference_int8_linear": {
+      "pooled": {
+        "median_ms": 1.851,
+        "p95_ms": 2.393,
+        "p99_ms": 3.466,
+        "mean_ms": 1.945
+      },
+      "per_round": [
+        {
+          "median_ms": 1.814,
+          "p95_ms": 2.534,
+          "p99_ms": 3.902,
+          "mean_ms": 1.945
+        },
+        {
+          "median_ms": 1.888,
+          "p95_ms": 2.301,
+          "p99_ms": 2.812,
+          "mean_ms": 1.949
+        },
+        {
+          "median_ms": 1.846,
+          "p95_ms": 2.45,
+          "p99_ms": 3.262,
+          "mean_ms": 1.94
+        }
+      ],
+      "equivalence_vs_A": {
+        "inv_max_abs_diff": 0.0056334733963012695,
+        "inv_rmse_diff": 0.000819838372990489,
+        "fwd_max_abs_diff": 2.9739532470703125,
+        "fwd_rmse_diff": 0.12957267463207245,
+        "fwd_p95_abs_diff": 0.24690955877304077,
+        "fwd_max_abs_diff_first100_ticks": 1.4647152423858643,
+        "fwd_max_abs_diff_last100_ticks": 2.9739532470703125
+      }
+    },
+    "E_threads1_inference_int8_fwd_fp32": {
+      "pooled": {
+        "median_ms": 1.824,
+        "p95_ms": 2.38,
+        "p99_ms": 3.104,
+        "mean_ms": 1.905
+      },
+      "per_round": [
+        {
+          "median_ms": 1.846,
+          "p95_ms": 2.496,
+          "p99_ms": 3.451,
+          "mean_ms": 1.951
+        },
+        {
+          "median_ms": 1.827,
+          "p95_ms": 2.174,
+          "p99_ms": 2.618,
+          "mean_ms": 1.878
+        },
+        {
+          "median_ms": 1.792,
+          "p95_ms": 2.444,
+          "p99_ms": 3.226,
+          "mean_ms": 1.885
+        }
+      ],
+      "equivalence_vs_A": {
+        "inv_max_abs_diff": 0.0056334733963012695,
+        "inv_rmse_diff": 0.000819838372990489,
+        "fwd_max_abs_diff": 2.9760091304779053,
+        "fwd_rmse_diff": 0.1263691633939743,
+        "fwd_p95_abs_diff": 0.24160493910312653,
+        "fwd_max_abs_diff_first100_ticks": 1.4446325302124023,
+        "fwd_max_abs_diff_last100_ticks": 2.9760091304779053
+      }
+    }
+  }
+}

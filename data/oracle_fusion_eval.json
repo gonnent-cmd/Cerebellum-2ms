@@ -1,0 +1,66 @@
+{
+  "summary": {
+    "spinal_only": {
+      "trials": 60,
+      "falls": 25,
+      "falls_in_envelope": 4,
+      "n_in_envelope": 39,
+      "falls_out_envelope": 21,
+      "n_out_envelope": 21,
+      "max_tilt_median": 0.0998,
+      "max_tilt_median_survivors": 0.051
+    },
+    "synergy_replace": {
+      "trials": 60,
+      "falls": 29,
+      "falls_in_envelope": 8,
+      "n_in_envelope": 39,
+      "falls_out_envelope": 21,
+      "n_out_envelope": 21,
+      "max_tilt_median": 0.1138,
+      "max_tilt_median_survivors": 0.0557
+    },
+    "synergy_additive": {
+      "trials": 60,
+      "falls": 32,
+      "falls_in_envelope": 12,
+      "n_in_envelope": 39,
+      "falls_out_envelope": 20,
+      "n_out_envelope": 21,
+      "max_tilt_median": 0.4925,
+      "max_tilt_median_survivors": 0.0539
+    },
+    "blend50": {
+      "trials": 60,
+      "falls": 28,
+      "falls_in_envelope": 7,
+      "n_in_envelope": 39,
+      "falls_out_envelope": 21,
+      "n_out_envelope": 21,
+      "max_tilt_median": 0.123,
+      "max_tilt_median_survivors": 0.0542
+    }
+  },
+  "grid": {
+    "forces": [
+      25.0,
+      50.0,
+      75.0,
+      100.0,
+      150.0
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "directions": [
+      "+x",
+      "-x",
+      "+y",
+      "-y"
+    ],
+    "push_s": 0.2,
+    "trial_s": 6.0
+  }
+}

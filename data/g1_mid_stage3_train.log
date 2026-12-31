@@ -1,0 +1,1704 @@
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] epoch 0 step 20/499 running_loss=0.779534 (mid-epoch checkpoint saved)
+[train] epoch 0 step 40/499 running_loss=0.676283 (mid-epoch checkpoint saved)
+[train] epoch 0 step 60/499 running_loss=0.579118 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 60/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 60/499
+[train] epoch 0 step 80/499 running_loss=0.310956 (mid-epoch checkpoint saved)
+[train] epoch 0 step 100/499 running_loss=0.316761 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 100/499
+[train] epoch 0 step 120/499 running_loss=0.313021 (mid-epoch checkpoint saved)
+[train] epoch 0 step 140/499 running_loss=0.304267 (mid-epoch checkpoint saved)
+[train] epoch 0 step 160/499 running_loss=0.300997 (mid-epoch checkpoint saved)
+[train] epoch 0 step 180/499 running_loss=0.292305 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 180/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 180/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 180/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 180/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 180/499
+[train] epoch 0 step 200/499 running_loss=0.267497 (mid-epoch checkpoint saved)
+[train] epoch 0 step 220/499 running_loss=0.265149 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 220/499
+[train] epoch 0 step 240/499 running_loss=0.258715 (mid-epoch checkpoint saved)
+[train] epoch 0 step 260/499 running_loss=0.256656 (mid-epoch checkpoint saved)
+[train] epoch 0 step 280/499 running_loss=0.249808 (mid-epoch checkpoint saved)
+[train] epoch 0 step 300/499 running_loss=0.250674 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 300/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 300/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 300/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 300/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 300/499
+[train] epoch 0 step 320/499 running_loss=0.237005 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 320/499
+[train] epoch 0 step 325/499 running_loss=0.230226 (mid-epoch checkpoint saved)
+[train] epoch 0 step 330/499 running_loss=0.222647 (mid-epoch checkpoint saved)
+[train] epoch 0 step 335/499 running_loss=0.220290 (mid-epoch checkpoint saved)
+[train] epoch 0 step 340/499 running_loss=0.218157 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 340/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 340/499
+[train] epoch 0 step 345/499 running_loss=0.235906 (mid-epoch checkpoint saved)
+[train] epoch 0 step 350/499 running_loss=0.231605 (mid-epoch checkpoint saved)
+[train] epoch 0 step 355/499 running_loss=0.219360 (mid-epoch checkpoint saved)
+[train] epoch 0 step 360/499 running_loss=0.225735 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 360/499
+[train] epoch 0 step 365/499 running_loss=0.229475 (mid-epoch checkpoint saved)
+[train] epoch 0 step 370/499 running_loss=0.224038 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 370/499
+[train] epoch 0 step 375/499 running_loss=0.239492 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 375/499
+[train] epoch 0 step 380/499 running_loss=0.212379 (mid-epoch checkpoint saved)
+[train] epoch 0 step 385/499 running_loss=0.213940 (mid-epoch checkpoint saved)
+[train] epoch 0 step 390/499 running_loss=0.212731 (mid-epoch checkpoint saved)
+[train] epoch 0 step 395/499 running_loss=0.213157 (mid-epoch checkpoint saved)
+[train] epoch 0 step 400/499 running_loss=0.210981 (mid-epoch checkpoint saved)
+[train] epoch 0 step 405/499 running_loss=0.214892 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 405/499
+[train] epoch 0 step 410/499 running_loss=0.203998 (mid-epoch checkpoint saved)
+[train] epoch 0 step 415/499 running_loss=0.200620 (mid-epoch checkpoint saved)
+[train] epoch 0 step 420/499 running_loss=0.207164 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 420/499
+[train] epoch 0 step 425/499 running_loss=0.245355 (mid-epoch checkpoint saved)
+[train] epoch 0 step 430/499 running_loss=0.228563 (mid-epoch checkpoint saved)
+[train] epoch 0 step 435/499 running_loss=0.227528 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 435/499
+[train] epoch 0 step 440/499 running_loss=0.201832 (mid-epoch checkpoint saved)
+[train] epoch 0 step 445/499 running_loss=0.207300 (mid-epoch checkpoint saved)
+[train] epoch 0 step 450/499 running_loss=0.211862 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 450/499
+[train] epoch 0 step 455/499 running_loss=0.215405 (mid-epoch checkpoint saved)
+[train] epoch 0 step 460/499 running_loss=0.225501 (mid-epoch checkpoint saved)
+[train] epoch 0 step 465/499 running_loss=0.221368 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 465/499
+[train] epoch 0 step 470/499 running_loss=0.214086 (mid-epoch checkpoint saved)
+[train] epoch 0 step 475/499 running_loss=0.212080 (mid-epoch checkpoint saved)
+[train] epoch 0 step 480/499 running_loss=0.213721 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 480/499
+[train] epoch 0 step 485/499 running_loss=0.223185 (mid-epoch checkpoint saved)
+[train] epoch 0 step 490/499 running_loss=0.212525 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 490/499
+[train] epoch 0 step 495/499 running_loss=0.226588 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 495/499
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 0 step 495/499
+[train] epoch 0 loss=0.217758 val_forward_rmse=0.4637 val_inverse_rmse=3.0079 (124.1s)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 0/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 5/499 running_loss=0.217000 (mid-epoch checkpoint saved)
+[train] epoch 1 step 10/499 running_loss=0.212079 (mid-epoch checkpoint saved)
+[train] epoch 1 step 15/499 running_loss=0.211037 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 15/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 20/499 running_loss=0.200275 (mid-epoch checkpoint saved)
+[train] epoch 1 step 25/499 running_loss=0.196563 (mid-epoch checkpoint saved)
+[train] epoch 1 step 30/499 running_loss=0.205694 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 30/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 35/499 running_loss=0.207411 (mid-epoch checkpoint saved)
+[train] epoch 1 step 40/499 running_loss=0.213346 (mid-epoch checkpoint saved)
+[train] epoch 1 step 45/499 running_loss=0.214229 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 45/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 50/499 running_loss=0.220668 (mid-epoch checkpoint saved)
+[train] epoch 1 step 55/499 running_loss=0.211073 (mid-epoch checkpoint saved)
+[train] epoch 1 step 60/499 running_loss=0.207345 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 60/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 65/499 running_loss=0.199288 (mid-epoch checkpoint saved)
+[train] epoch 1 step 70/499 running_loss=0.205964 (mid-epoch checkpoint saved)
+[train] epoch 1 step 75/499 running_loss=0.196358 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 75/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 80/499 running_loss=0.218869 (mid-epoch checkpoint saved)
+[train] epoch 1 step 85/499 running_loss=0.210373 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 85/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 90/499 running_loss=0.211481 (mid-epoch checkpoint saved)
+[train] epoch 1 step 95/499 running_loss=0.210620 (mid-epoch checkpoint saved)
+[train] epoch 1 step 100/499 running_loss=0.212781 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 100/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 105/499 running_loss=0.238905 (mid-epoch checkpoint saved)
+[train] epoch 1 step 110/499 running_loss=0.221192 (mid-epoch checkpoint saved)
+[train] epoch 1 step 115/499 running_loss=0.211837 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 115/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 120/499 running_loss=0.195816 (mid-epoch checkpoint saved)
+[train] epoch 1 step 125/499 running_loss=0.202384 (mid-epoch checkpoint saved)
+[train] epoch 1 step 130/499 running_loss=0.196574 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 130/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 135/499 running_loss=0.206544 (mid-epoch checkpoint saved)
+[train] epoch 1 step 140/499 running_loss=0.206845 (mid-epoch checkpoint saved)
+[train] epoch 1 step 145/499 running_loss=0.210362 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 145/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 150/499 running_loss=0.195605 (mid-epoch checkpoint saved)
+[train] epoch 1 step 155/499 running_loss=0.202571 (mid-epoch checkpoint saved)
+[train] epoch 1 step 160/499 running_loss=0.194989 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 160/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 165/499 running_loss=0.207800 (mid-epoch checkpoint saved)
+[train] epoch 1 step 170/499 running_loss=0.205391 (mid-epoch checkpoint saved)
+[train] epoch 1 step 175/499 running_loss=0.202266 (mid-epoch checkpoint saved)
+[train] epoch 1 step 180/499 running_loss=0.205766 (mid-epoch checkpoint saved)
+[train] epoch 1 step 185/499 running_loss=0.206524 (mid-epoch checkpoint saved)
+[train] epoch 1 step 190/499 running_loss=0.206930 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 190/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 195/499 running_loss=0.199552 (mid-epoch checkpoint saved)
+[train] epoch 1 step 200/499 running_loss=0.210175 (mid-epoch checkpoint saved)
+[train] epoch 1 step 205/499 running_loss=0.210643 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 205/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 210/499 running_loss=0.207479 (mid-epoch checkpoint saved)
+[train] epoch 1 step 215/499 running_loss=0.198295 (mid-epoch checkpoint saved)
+[train] epoch 1 step 220/499 running_loss=0.202478 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 220/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 225/499 running_loss=0.194518 (mid-epoch checkpoint saved)
+[train] epoch 1 step 230/499 running_loss=0.198741 (mid-epoch checkpoint saved)
+[train] epoch 1 step 235/499 running_loss=0.198801 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 235/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 240/499 running_loss=0.165748 (mid-epoch checkpoint saved)
+[train] epoch 1 step 245/499 running_loss=0.190125 (mid-epoch checkpoint saved)
+[train] epoch 1 step 250/499 running_loss=0.192847 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 250/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 255/499 running_loss=0.198531 (mid-epoch checkpoint saved)
+[train] epoch 1 step 260/499 running_loss=0.195679 (mid-epoch checkpoint saved)
+[train] epoch 1 step 265/499 running_loss=0.189836 (mid-epoch checkpoint saved)
+[train] epoch 1 step 270/499 running_loss=0.187633 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 270/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 275/499 running_loss=0.193788 (mid-epoch checkpoint saved)
+[train] epoch 1 step 280/499 running_loss=0.193115 (mid-epoch checkpoint saved)
+[train] epoch 1 step 285/499 running_loss=0.203811 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 285/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 290/499 running_loss=0.197601 (mid-epoch checkpoint saved)
+[train] epoch 1 step 295/499 running_loss=0.196722 (mid-epoch checkpoint saved)
+[train] epoch 1 step 300/499 running_loss=0.199747 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 300/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 305/499 running_loss=0.192752 (mid-epoch checkpoint saved)
+[train] epoch 1 step 310/499 running_loss=0.199242 (mid-epoch checkpoint saved)
+[train] epoch 1 step 315/499 running_loss=0.199479 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 315/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 320/499 running_loss=0.206781 (mid-epoch checkpoint saved)
+[train] epoch 1 step 325/499 running_loss=0.218532 (mid-epoch checkpoint saved)
+[train] epoch 1 step 330/499 running_loss=0.213374 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 330/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 335/499 running_loss=0.212861 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 335/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 340/499 running_loss=0.186906 (mid-epoch checkpoint saved)
+[train] epoch 1 step 345/499 running_loss=0.193058 (mid-epoch checkpoint saved)
+[train] epoch 1 step 350/499 running_loss=0.202029 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 350/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 355/499 running_loss=0.198554 (mid-epoch checkpoint saved)
+[train] epoch 1 step 360/499 running_loss=0.205548 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 360/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 365/499 running_loss=0.198403 (mid-epoch checkpoint saved)
+[train] epoch 1 step 370/499 running_loss=0.204484 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 370/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 375/499 running_loss=0.190348 (mid-epoch checkpoint saved)
+[train] epoch 1 step 380/499 running_loss=0.190042 (mid-epoch checkpoint saved)
+[train] epoch 1 step 385/499 running_loss=0.191521 (mid-epoch checkpoint saved)
+[train] epoch 1 step 390/499 running_loss=0.190883 (mid-epoch checkpoint saved)
+[train] epoch 1 step 395/499 running_loss=0.192929 (mid-epoch checkpoint saved)
+[train] epoch 1 step 400/499 running_loss=0.193837 (mid-epoch checkpoint saved)
+[train] epoch 1 step 405/499 running_loss=0.197910 (mid-epoch checkpoint saved)
+[train] epoch 1 step 410/499 running_loss=0.198072 (mid-epoch checkpoint saved)
+[train] epoch 1 step 415/499 running_loss=0.199763 (mid-epoch checkpoint saved)
+[train] epoch 1 step 420/499 running_loss=0.197853 (mid-epoch checkpoint saved)
+[train] epoch 1 step 425/499 running_loss=0.196915 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 425/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 430/499 running_loss=0.196783 (mid-epoch checkpoint saved)
+[train] epoch 1 step 435/499 running_loss=0.194535 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 435/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 440/499 running_loss=0.225765 (mid-epoch checkpoint saved)
+[train] epoch 1 step 445/499 running_loss=0.203318 (mid-epoch checkpoint saved)
+[train] epoch 1 step 450/499 running_loss=0.208001 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 450/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 455/499 running_loss=0.210346 (mid-epoch checkpoint saved)
+[train] epoch 1 step 460/499 running_loss=0.200701 (mid-epoch checkpoint saved)
+[train] epoch 1 step 465/499 running_loss=0.197169 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 465/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 470/499 running_loss=0.189567 (mid-epoch checkpoint saved)
+[train] epoch 1 step 475/499 running_loss=0.195133 (mid-epoch checkpoint saved)
+[train] epoch 1 step 480/499 running_loss=0.197747 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 480/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 485/499 running_loss=0.205499 (mid-epoch checkpoint saved)
+[train] epoch 1 step 490/499 running_loss=0.202101 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 490/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 step 495/499 running_loss=0.217318 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 495/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 495/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 495/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 1 step 495/499
+[train] existing best val_forward_rmse=0.4637 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 1 loss=0.195459 val_forward_rmse=0.4568 val_inverse_rmse=2.8538 (124.9s)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 0/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 5/499 running_loss=0.175993 (mid-epoch checkpoint saved)
+[train] epoch 2 step 10/499 running_loss=0.179377 (mid-epoch checkpoint saved)
+[train] epoch 2 step 15/499 running_loss=0.184851 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 15/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 20/499 running_loss=0.215029 (mid-epoch checkpoint saved)
+[train] epoch 2 step 25/499 running_loss=0.207995 (mid-epoch checkpoint saved)
+[train] epoch 2 step 30/499 running_loss=0.207841 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 30/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 35/499 running_loss=0.198369 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 35/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 40/499 running_loss=0.193441 (mid-epoch checkpoint saved)
+[train] epoch 2 step 45/499 running_loss=0.198755 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 45/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 50/499 running_loss=0.194874 (mid-epoch checkpoint saved)
+[train] epoch 2 step 55/499 running_loss=0.205740 (mid-epoch checkpoint saved)
+[train] epoch 2 step 60/499 running_loss=0.206349 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 60/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 65/499 running_loss=0.202229 (mid-epoch checkpoint saved)
+[train] epoch 2 step 70/499 running_loss=0.193912 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 70/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 75/499 running_loss=0.206914 (mid-epoch checkpoint saved)
+[train] epoch 2 step 80/499 running_loss=0.194671 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 80/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 85/499 running_loss=0.195699 (mid-epoch checkpoint saved)
+[train] epoch 2 step 90/499 running_loss=0.203160 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 90/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 95/499 running_loss=0.216972 (mid-epoch checkpoint saved)
+[train] epoch 2 step 100/499 running_loss=0.199920 (mid-epoch checkpoint saved)
+[train] epoch 2 step 105/499 running_loss=0.200305 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 105/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 110/499 running_loss=0.203394 (mid-epoch checkpoint saved)
+[train] epoch 2 step 115/499 running_loss=0.208093 (mid-epoch checkpoint saved)
+[train] epoch 2 step 120/499 running_loss=0.204673 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 120/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 125/499 running_loss=0.188564 (mid-epoch checkpoint saved)
+[train] epoch 2 step 130/499 running_loss=0.185533 (mid-epoch checkpoint saved)
+[train] epoch 2 step 135/499 running_loss=0.186578 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 135/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 140/499 running_loss=0.200150 (mid-epoch checkpoint saved)
+[train] epoch 2 step 145/499 running_loss=0.199829 (mid-epoch checkpoint saved)
+[train] epoch 2 step 150/499 running_loss=0.197481 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 150/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 155/499 running_loss=0.212996 (mid-epoch checkpoint saved)
+[train] epoch 2 step 160/499 running_loss=0.209799 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 160/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 165/499 running_loss=0.199032 (mid-epoch checkpoint saved)
+[train] epoch 2 step 170/499 running_loss=0.205095 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 170/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 175/499 running_loss=0.197536 (mid-epoch checkpoint saved)
+[train] epoch 2 step 180/499 running_loss=0.198972 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 180/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 185/499 running_loss=0.207667 (mid-epoch checkpoint saved)
+[train] epoch 2 step 190/499 running_loss=0.197300 (mid-epoch checkpoint saved)
+[train] epoch 2 step 195/499 running_loss=0.197830 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 195/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 200/499 running_loss=0.197372 (mid-epoch checkpoint saved)
+[train] epoch 2 step 205/499 running_loss=0.187478 (mid-epoch checkpoint saved)
+[train] epoch 2 step 210/499 running_loss=0.191501 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 210/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 215/499 running_loss=0.197718 (mid-epoch checkpoint saved)
+[train] epoch 2 step 220/499 running_loss=0.207123 (mid-epoch checkpoint saved)
+[train] epoch 2 step 225/499 running_loss=0.208742 (mid-epoch checkpoint saved)
+[train] epoch 2 step 230/499 running_loss=0.209036 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 230/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 235/499 running_loss=0.186497 (mid-epoch checkpoint saved)
+[train] epoch 2 step 240/499 running_loss=0.194521 (mid-epoch checkpoint saved)
+[train] epoch 2 step 245/499 running_loss=0.190082 (mid-epoch checkpoint saved)
+[train] epoch 2 step 250/499 running_loss=0.190069 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 250/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 255/499 running_loss=0.190680 (mid-epoch checkpoint saved)
+[train] epoch 2 step 260/499 running_loss=0.213716 (mid-epoch checkpoint saved)
+[train] epoch 2 step 265/499 running_loss=0.220232 (mid-epoch checkpoint saved)
+[train] epoch 2 step 270/499 running_loss=0.216834 (mid-epoch checkpoint saved)
+[train] epoch 2 step 275/499 running_loss=0.212806 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 275/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 280/499 running_loss=0.196301 (mid-epoch checkpoint saved)
+[train] epoch 2 step 285/499 running_loss=0.200982 (mid-epoch checkpoint saved)
+[train] epoch 2 step 290/499 running_loss=0.204692 (mid-epoch checkpoint saved)
+[train] epoch 2 step 295/499 running_loss=0.204000 (mid-epoch checkpoint saved)
+[train] epoch 2 step 300/499 running_loss=0.200722 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 300/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 305/499 running_loss=0.208361 (mid-epoch checkpoint saved)
+[train] epoch 2 step 310/499 running_loss=0.200682 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 310/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 315/499 running_loss=0.194397 (mid-epoch checkpoint saved)
+[train] epoch 2 step 320/499 running_loss=0.203192 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 320/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 325/499 running_loss=0.199440 (mid-epoch checkpoint saved)
+[train] epoch 2 step 330/499 running_loss=0.195956 (mid-epoch checkpoint saved)
+[train] epoch 2 step 335/499 running_loss=0.203089 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 2 step 335/499
+[train] existing best val_forward_rmse=0.4568 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 2 step 340/499 running_loss=0.188096 (mid-epoch checkpoint saved)
+[train] epoch 2 step 345/499 running_loss=0.194262 (mid-epoch checkpoint saved)
+[train] epoch 2 step 350/499 running_loss=0.191695 (mid-epoch checkpoint saved)
+[train] epoch 2 step 355/499 running_loss=0.189112 (mid-epoch checkpoint saved)
+[train] epoch 2 step 360/499 running_loss=0.192124 (mid-epoch checkpoint saved)
+[train] epoch 2 step 365/499 running_loss=0.192781 (mid-epoch checkpoint saved)
+[train] epoch 2 step 370/499 running_loss=0.195433 (mid-epoch checkpoint saved)
+[train] epoch 2 step 375/499 running_loss=0.194787 (mid-epoch checkpoint saved)
+[train] epoch 2 step 380/499 running_loss=0.194401 (mid-epoch checkpoint saved)
+[train] epoch 2 step 385/499 running_loss=0.194895 (mid-epoch checkpoint saved)
+[train] epoch 2 step 390/499 running_loss=0.195014 (mid-epoch checkpoint saved)
+[train] epoch 2 step 395/499 running_loss=0.194233 (mid-epoch checkpoint saved)
+[train] epoch 2 step 400/499 running_loss=0.193833 (mid-epoch checkpoint saved)
+[train] epoch 2 step 405/499 running_loss=0.194232 (mid-epoch checkpoint saved)
+[train] epoch 2 step 410/499 running_loss=0.194839 (mid-epoch checkpoint saved)
+[train] epoch 2 step 415/499 running_loss=0.195058 (mid-epoch checkpoint saved)
+[train] epoch 2 step 420/499 running_loss=0.193836 (mid-epoch checkpoint saved)
+[train] epoch 2 step 425/499 running_loss=0.194068 (mid-epoch checkpoint saved)
+[train] epoch 2 step 430/499 running_loss=0.194279 (mid-epoch checkpoint saved)
+[train] epoch 2 step 435/499 running_loss=0.194313 (mid-epoch checkpoint saved)
+[train] epoch 2 step 440/499 running_loss=0.194851 (mid-epoch checkpoint saved)
+[train] epoch 2 step 445/499 running_loss=0.195509 (mid-epoch checkpoint saved)
+[train] epoch 2 step 450/499 running_loss=0.195436 (mid-epoch checkpoint saved)
+[train] epoch 2 step 455/499 running_loss=0.195822 (mid-epoch checkpoint saved)
+[train] epoch 2 step 460/499 running_loss=0.196661 (mid-epoch checkpoint saved)
+[train] epoch 2 step 465/499 running_loss=0.197432 (mid-epoch checkpoint saved)
+[train] epoch 2 step 470/499 running_loss=0.197288 (mid-epoch checkpoint saved)
+[train] epoch 2 step 475/499 running_loss=0.197672 (mid-epoch checkpoint saved)
+[train] epoch 2 step 480/499 running_loss=0.197447 (mid-epoch checkpoint saved)
+[train] epoch 2 step 485/499 running_loss=0.198650 (mid-epoch checkpoint saved)
+[train] epoch 2 step 490/499 running_loss=0.198544 (mid-epoch checkpoint saved)
+[train] epoch 2 step 495/499 running_loss=0.198417 (mid-epoch checkpoint saved)
+[train] epoch 2 loss=0.198535 val_forward_rmse=0.4536 val_inverse_rmse=2.5642 (844.1s)
+[train] epoch 3 step 5/499 running_loss=0.206641 (mid-epoch checkpoint saved)
+[train] epoch 3 step 10/499 running_loss=0.201422 (mid-epoch checkpoint saved)
+[train] epoch 3 step 15/499 running_loss=0.196839 (mid-epoch checkpoint saved)
+[train] epoch 3 step 20/499 running_loss=0.200194 (mid-epoch checkpoint saved)
+[train] epoch 3 step 25/499 running_loss=0.199677 (mid-epoch checkpoint saved)
+[train] epoch 3 step 30/499 running_loss=0.200064 (mid-epoch checkpoint saved)
+[train] epoch 3 step 35/499 running_loss=0.202236 (mid-epoch checkpoint saved)
+[train] epoch 3 step 40/499 running_loss=0.201024 (mid-epoch checkpoint saved)
+[train] epoch 3 step 45/499 running_loss=0.201428 (mid-epoch checkpoint saved)
+[train] epoch 3 step 50/499 running_loss=0.202198 (mid-epoch checkpoint saved)
+[train] epoch 3 step 55/499 running_loss=0.201283 (mid-epoch checkpoint saved)
+[train] epoch 3 step 60/499 running_loss=0.200242 (mid-epoch checkpoint saved)
+[train] epoch 3 step 65/499 running_loss=0.200507 (mid-epoch checkpoint saved)
+[train] epoch 3 step 70/499 running_loss=0.199749 (mid-epoch checkpoint saved)
+[train] epoch 3 step 75/499 running_loss=0.199961 (mid-epoch checkpoint saved)
+[train] epoch 3 step 80/499 running_loss=0.201528 (mid-epoch checkpoint saved)
+[train] epoch 3 step 85/499 running_loss=0.201609 (mid-epoch checkpoint saved)
+[train] epoch 3 step 90/499 running_loss=0.203326 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 90/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 95/499 running_loss=0.190008 (mid-epoch checkpoint saved)
+[train] epoch 3 step 100/499 running_loss=0.207762 (mid-epoch checkpoint saved)
+[train] epoch 3 step 105/499 running_loss=0.207796 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 105/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 110/499 running_loss=0.205472 (mid-epoch checkpoint saved)
+[train] epoch 3 step 115/499 running_loss=0.199665 (mid-epoch checkpoint saved)
+[train] epoch 3 step 120/499 running_loss=0.199278 (mid-epoch checkpoint saved)
+[train] epoch 3 step 125/499 running_loss=0.196636 (mid-epoch checkpoint saved)
+[train] epoch 3 step 130/499 running_loss=0.200439 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 130/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 135/499 running_loss=0.198699 (mid-epoch checkpoint saved)
+[train] epoch 3 step 140/499 running_loss=0.201120 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 140/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 145/499 running_loss=0.191705 (mid-epoch checkpoint saved)
+[train] epoch 3 step 150/499 running_loss=0.205444 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 150/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 155/499 running_loss=0.245529 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 155/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 160/499 running_loss=0.194604 (mid-epoch checkpoint saved)
+[train] epoch 3 step 165/499 running_loss=0.204835 (mid-epoch checkpoint saved)
+[train] epoch 3 step 170/499 running_loss=0.203519 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 170/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 175/499 running_loss=0.220041 (mid-epoch checkpoint saved)
+[train] epoch 3 step 180/499 running_loss=0.210135 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 180/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 185/499 running_loss=0.203064 (mid-epoch checkpoint saved)
+[train] epoch 3 step 190/499 running_loss=0.203340 (mid-epoch checkpoint saved)
+[train] epoch 3 step 195/499 running_loss=0.196057 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 195/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 200/499 running_loss=0.187227 (mid-epoch checkpoint saved)
+[train] epoch 3 step 205/499 running_loss=0.204913 (mid-epoch checkpoint saved)
+[train] epoch 3 step 210/499 running_loss=0.198598 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 210/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 215/499 running_loss=0.187756 (mid-epoch checkpoint saved)
+[train] epoch 3 step 220/499 running_loss=0.196899 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 220/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 225/499 running_loss=0.202032 (mid-epoch checkpoint saved)
+[train] epoch 3 step 230/499 running_loss=0.201113 (mid-epoch checkpoint saved)
+[train] epoch 3 step 235/499 running_loss=0.198398 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 235/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 240/499 running_loss=0.185177 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 240/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 245/499 running_loss=0.213037 (mid-epoch checkpoint saved)
+[train] epoch 3 step 250/499 running_loss=0.203770 (mid-epoch checkpoint saved)
+[train] epoch 3 step 255/499 running_loss=0.202299 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 255/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 260/499 running_loss=0.205804 (mid-epoch checkpoint saved)
+[train] epoch 3 step 265/499 running_loss=0.212078 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 265/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 270/499 running_loss=0.195042 (mid-epoch checkpoint saved)
+[train] epoch 3 step 275/499 running_loss=0.209212 (mid-epoch checkpoint saved)
+[train] epoch 3 step 280/499 running_loss=0.214975 (mid-epoch checkpoint saved)
+[train] epoch 3 step 285/499 running_loss=0.208491 (mid-epoch checkpoint saved)
+[train] epoch 3 step 290/499 running_loss=0.206531 (mid-epoch checkpoint saved)
+[train] epoch 3 step 295/499 running_loss=0.205907 (mid-epoch checkpoint saved)
+[train] epoch 3 step 300/499 running_loss=0.205271 (mid-epoch checkpoint saved)
+[train] epoch 3 step 305/499 running_loss=0.203544 (mid-epoch checkpoint saved)
+[train] epoch 3 step 310/499 running_loss=0.201707 (mid-epoch checkpoint saved)
+[train] epoch 3 step 315/499 running_loss=0.201956 (mid-epoch checkpoint saved)
+[train] epoch 3 step 320/499 running_loss=0.202715 (mid-epoch checkpoint saved)
+[train] epoch 3 step 325/499 running_loss=0.202099 (mid-epoch checkpoint saved)
+[train] epoch 3 step 330/499 running_loss=0.203314 (mid-epoch checkpoint saved)
+[train] epoch 3 step 335/499 running_loss=0.205620 (mid-epoch checkpoint saved)
+[train] epoch 3 step 340/499 running_loss=0.204367 (mid-epoch checkpoint saved)
+[train] epoch 3 step 345/499 running_loss=0.204137 (mid-epoch checkpoint saved)
+[train] epoch 3 step 350/499 running_loss=0.203739 (mid-epoch checkpoint saved)
+[train] epoch 3 step 355/499 running_loss=0.203396 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 355/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 360/499 running_loss=0.206731 (mid-epoch checkpoint saved)
+[train] epoch 3 step 365/499 running_loss=0.203613 (mid-epoch checkpoint saved)
+[train] epoch 3 step 370/499 running_loss=0.202439 (mid-epoch checkpoint saved)
+[train] epoch 3 step 375/499 running_loss=0.201025 (mid-epoch checkpoint saved)
+[train] epoch 3 step 380/499 running_loss=0.197412 (mid-epoch checkpoint saved)
+[train] epoch 3 step 385/499 running_loss=0.198732 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 385/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 390/499 running_loss=0.198319 (mid-epoch checkpoint saved)
+[train] epoch 3 step 395/499 running_loss=0.200187 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 395/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 400/499 running_loss=0.219910 (mid-epoch checkpoint saved)
+[train] epoch 3 step 405/499 running_loss=0.207469 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 405/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 410/499 running_loss=0.188246 (mid-epoch checkpoint saved)
+[train] epoch 3 step 415/499 running_loss=0.202614 (mid-epoch checkpoint saved)
+[train] epoch 3 step 420/499 running_loss=0.201766 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 420/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 425/499 running_loss=0.196308 (mid-epoch checkpoint saved)
+[train] epoch 3 step 430/499 running_loss=0.204385 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 430/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 435/499 running_loss=0.195928 (mid-epoch checkpoint saved)
+[train] epoch 3 step 440/499 running_loss=0.195977 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 440/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 445/499 running_loss=0.212113 (mid-epoch checkpoint saved)
+[train] epoch 3 step 450/499 running_loss=0.214449 (mid-epoch checkpoint saved)
+[train] epoch 3 step 455/499 running_loss=0.217577 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 455/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 460/499 running_loss=0.200543 (mid-epoch checkpoint saved)
+[train] epoch 3 step 465/499 running_loss=0.198109 (mid-epoch checkpoint saved)
+[train] epoch 3 step 470/499 running_loss=0.202162 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 470/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 475/499 running_loss=0.202625 (mid-epoch checkpoint saved)
+[train] epoch 3 step 480/499 running_loss=0.190527 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 480/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 step 485/499 running_loss=0.186986 (mid-epoch checkpoint saved)
+[train] epoch 3 step 490/499 running_loss=0.196922 (mid-epoch checkpoint saved)
+[train] epoch 3 step 495/499 running_loss=0.200706 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 495/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 495/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 495/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 495/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 3 step 495/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 3 loss=0.198179 val_forward_rmse=0.4542 val_inverse_rmse=2.3601 (122.2s)
+[train] epoch 4 step 5/499 running_loss=0.208536 (mid-epoch checkpoint saved)
+[train] epoch 4 step 10/499 running_loss=0.201366 (mid-epoch checkpoint saved)
+[train] epoch 4 step 15/499 running_loss=0.198408 (mid-epoch checkpoint saved)
+[train] epoch 4 step 20/499 running_loss=0.197396 (mid-epoch checkpoint saved)
+[train] epoch 4 step 25/499 running_loss=0.199870 (mid-epoch checkpoint saved)
+[train] epoch 4 step 30/499 running_loss=0.199441 (mid-epoch checkpoint saved)
+[train] epoch 4 step 35/499 running_loss=0.200020 (mid-epoch checkpoint saved)
+[train] epoch 4 step 40/499 running_loss=0.200696 (mid-epoch checkpoint saved)
+[train] epoch 4 step 45/499 running_loss=0.200366 (mid-epoch checkpoint saved)
+[train] epoch 4 step 50/499 running_loss=0.199724 (mid-epoch checkpoint saved)
+[train] epoch 4 step 55/499 running_loss=0.200461 (mid-epoch checkpoint saved)
+[train] epoch 4 step 60/499 running_loss=0.200479 (mid-epoch checkpoint saved)
+[train] epoch 4 step 65/499 running_loss=0.199736 (mid-epoch checkpoint saved)
+[train] epoch 4 step 70/499 running_loss=0.199440 (mid-epoch checkpoint saved)
+[train] epoch 4 step 75/499 running_loss=0.199486 (mid-epoch checkpoint saved)
+[train] epoch 4 step 80/499 running_loss=0.200207 (mid-epoch checkpoint saved)
+[train] epoch 4 step 85/499 running_loss=0.200859 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 85/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 90/499 running_loss=0.207982 (mid-epoch checkpoint saved)
+[train] epoch 4 step 95/499 running_loss=0.203290 (mid-epoch checkpoint saved)
+[train] epoch 4 step 100/499 running_loss=0.210137 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 100/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 105/499 running_loss=0.205838 (mid-epoch checkpoint saved)
+[train] epoch 4 step 110/499 running_loss=0.191403 (mid-epoch checkpoint saved)
+[train] epoch 4 step 115/499 running_loss=0.187898 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 115/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 120/499 running_loss=0.195306 (mid-epoch checkpoint saved)
+[train] epoch 4 step 125/499 running_loss=0.187622 (mid-epoch checkpoint saved)
+[train] epoch 4 step 130/499 running_loss=0.197708 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 130/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 135/499 running_loss=0.192113 (mid-epoch checkpoint saved)
+[train] epoch 4 step 140/499 running_loss=0.204191 (mid-epoch checkpoint saved)
+[train] epoch 4 step 145/499 running_loss=0.205588 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 145/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 150/499 running_loss=0.197933 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 150/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 155/499 running_loss=0.198694 (mid-epoch checkpoint saved)
+[train] epoch 4 step 160/499 running_loss=0.199083 (mid-epoch checkpoint saved)
+[train] epoch 4 step 165/499 running_loss=0.198710 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 165/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 170/499 running_loss=0.222062 (mid-epoch checkpoint saved)
+[train] epoch 4 step 175/499 running_loss=0.200743 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 175/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 180/499 running_loss=0.199747 (mid-epoch checkpoint saved)
+[train] epoch 4 step 185/499 running_loss=0.183025 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 185/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 190/499 running_loss=0.182287 (mid-epoch checkpoint saved)
+[train] epoch 4 step 195/499 running_loss=0.193610 (mid-epoch checkpoint saved)
+[train] epoch 4 step 200/499 running_loss=0.190653 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 200/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 205/499 running_loss=0.197351 (mid-epoch checkpoint saved)
+[train] epoch 4 step 210/499 running_loss=0.197153 (mid-epoch checkpoint saved)
+[train] epoch 4 step 215/499 running_loss=0.198327 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 215/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 220/499 running_loss=0.192808 (mid-epoch checkpoint saved)
+[train] epoch 4 step 225/499 running_loss=0.195682 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 225/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 230/499 running_loss=0.192083 (mid-epoch checkpoint saved)
+[train] epoch 4 step 235/499 running_loss=0.206712 (mid-epoch checkpoint saved)
+[train] epoch 4 step 240/499 running_loss=0.208608 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 240/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 245/499 running_loss=0.195915 (mid-epoch checkpoint saved)
+[train] epoch 4 step 250/499 running_loss=0.203333 (mid-epoch checkpoint saved)
+[train] epoch 4 step 255/499 running_loss=0.200672 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 255/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 260/499 running_loss=0.220213 (mid-epoch checkpoint saved)
+[train] epoch 4 step 265/499 running_loss=0.211033 (mid-epoch checkpoint saved)
+[train] epoch 4 step 270/499 running_loss=0.206895 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 270/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 275/499 running_loss=0.193676 (mid-epoch checkpoint saved)
+[train] epoch 4 step 280/499 running_loss=0.203070 (mid-epoch checkpoint saved)
+[train] epoch 4 step 285/499 running_loss=0.200683 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 285/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 290/499 running_loss=0.179291 (mid-epoch checkpoint saved)
+[train] epoch 4 step 295/499 running_loss=0.191541 (mid-epoch checkpoint saved)
+[train] epoch 4 step 300/499 running_loss=0.201384 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 300/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 305/499 running_loss=0.208467 (mid-epoch checkpoint saved)
+[train] epoch 4 step 310/499 running_loss=0.208841 (mid-epoch checkpoint saved)
+[train] epoch 4 step 315/499 running_loss=0.205076 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 315/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 320/499 running_loss=0.195253 (mid-epoch checkpoint saved)
+[train] epoch 4 step 325/499 running_loss=0.195575 (mid-epoch checkpoint saved)
+[train] epoch 4 step 330/499 running_loss=0.195598 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 330/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 335/499 running_loss=0.205380 (mid-epoch checkpoint saved)
+[train] epoch 4 step 340/499 running_loss=0.196940 (mid-epoch checkpoint saved)
+[train] epoch 4 step 345/499 running_loss=0.196484 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 345/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 350/499 running_loss=0.209742 (mid-epoch checkpoint saved)
+[train] epoch 4 step 355/499 running_loss=0.198487 (mid-epoch checkpoint saved)
+[train] epoch 4 step 360/499 running_loss=0.206065 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 360/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 365/499 running_loss=0.205441 (mid-epoch checkpoint saved)
+[train] epoch 4 step 370/499 running_loss=0.211887 (mid-epoch checkpoint saved)
+[train] epoch 4 step 375/499 running_loss=0.204577 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 375/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 380/499 running_loss=0.208255 (mid-epoch checkpoint saved)
+[train] epoch 4 step 385/499 running_loss=0.205163 (mid-epoch checkpoint saved)
+[train] epoch 4 step 390/499 running_loss=0.198153 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 390/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 395/499 running_loss=0.205356 (mid-epoch checkpoint saved)
+[train] epoch 4 step 400/499 running_loss=0.209880 (mid-epoch checkpoint saved)
+[train] epoch 4 step 405/499 running_loss=0.205704 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 405/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 410/499 running_loss=0.205038 (mid-epoch checkpoint saved)
+[train] epoch 4 step 415/499 running_loss=0.201775 (mid-epoch checkpoint saved)
+[train] epoch 4 step 420/499 running_loss=0.198072 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 420/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 425/499 running_loss=0.202015 (mid-epoch checkpoint saved)
+[train] epoch 4 step 430/499 running_loss=0.209187 (mid-epoch checkpoint saved)
+[train] epoch 4 step 435/499 running_loss=0.198974 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 435/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 440/499 running_loss=0.193288 (mid-epoch checkpoint saved)
+[train] epoch 4 step 445/499 running_loss=0.184896 (mid-epoch checkpoint saved)
+[train] epoch 4 step 450/499 running_loss=0.196234 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 450/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 455/499 running_loss=0.189285 (mid-epoch checkpoint saved)
+[train] epoch 4 step 460/499 running_loss=0.201126 (mid-epoch checkpoint saved)
+[train] epoch 4 step 465/499 running_loss=0.202487 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 465/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 470/499 running_loss=0.217775 (mid-epoch checkpoint saved)
+[train] epoch 4 step 475/499 running_loss=0.207564 (mid-epoch checkpoint saved)
+[train] epoch 4 step 480/499 running_loss=0.204078 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 480/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 4 step 485/499 running_loss=0.197019 (mid-epoch checkpoint saved)
+[train] epoch 4 step 490/499 running_loss=0.192116 (mid-epoch checkpoint saved)
+[train] epoch 4 step 495/499 running_loss=0.189154 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 4 step 495/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 0/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 5/499 running_loss=0.180180 (mid-epoch checkpoint saved)
+[train] epoch 5 step 10/499 running_loss=0.188249 (mid-epoch checkpoint saved)
+[train] epoch 5 step 15/499 running_loss=0.188589 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 15/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 20/499 running_loss=0.206085 (mid-epoch checkpoint saved)
+[train] epoch 5 step 25/499 running_loss=0.198357 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 25/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 30/499 running_loss=0.182672 (mid-epoch checkpoint saved)
+[train] epoch 5 step 35/499 running_loss=0.194027 (mid-epoch checkpoint saved)
+[train] epoch 5 step 40/499 running_loss=0.197028 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 40/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 45/499 running_loss=0.181127 (mid-epoch checkpoint saved)
+[train] epoch 5 step 50/499 running_loss=0.194320 (mid-epoch checkpoint saved)
+[train] epoch 5 step 55/499 running_loss=0.186408 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 55/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 60/499 running_loss=0.199090 (mid-epoch checkpoint saved)
+[train] epoch 5 step 65/499 running_loss=0.183803 (mid-epoch checkpoint saved)
+[train] epoch 5 step 70/499 running_loss=0.186555 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 70/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 75/499 running_loss=0.183122 (mid-epoch checkpoint saved)
+[train] epoch 5 step 80/499 running_loss=0.184552 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 80/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 85/499 running_loss=0.197001 (mid-epoch checkpoint saved)
+[train] epoch 5 step 90/499 running_loss=0.190305 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 90/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 95/499 running_loss=0.187215 (mid-epoch checkpoint saved)
+[train] epoch 5 step 100/499 running_loss=0.192374 (mid-epoch checkpoint saved)
+[train] epoch 5 step 105/499 running_loss=0.194589 (mid-epoch checkpoint saved)
+[train] epoch 5 step 110/499 running_loss=0.191399 (mid-epoch checkpoint saved)
+[train] epoch 5 step 115/499 running_loss=0.191625 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 115/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 120/499 running_loss=0.182857 (mid-epoch checkpoint saved)
+[train] epoch 5 step 125/499 running_loss=0.185815 (mid-epoch checkpoint saved)
+[train] epoch 5 step 130/499 running_loss=0.193791 (mid-epoch checkpoint saved)
+[train] epoch 5 step 135/499 running_loss=0.188660 (mid-epoch checkpoint saved)
+[train] epoch 5 step 140/499 running_loss=0.190957 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 140/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 145/499 running_loss=0.177495 (mid-epoch checkpoint saved)
+[train] epoch 5 step 150/499 running_loss=0.181026 (mid-epoch checkpoint saved)
+[train] epoch 5 step 155/499 running_loss=0.175476 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 155/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 160/499 running_loss=0.175341 (mid-epoch checkpoint saved)
+[train] epoch 5 step 165/499 running_loss=0.183273 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 165/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 170/499 running_loss=0.187448 (mid-epoch checkpoint saved)
+[train] epoch 5 step 175/499 running_loss=0.186630 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 175/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 180/499 running_loss=0.203168 (mid-epoch checkpoint saved)
+[train] epoch 5 step 185/499 running_loss=0.196202 (mid-epoch checkpoint saved)
+[train] epoch 5 step 190/499 running_loss=0.191456 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 190/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 195/499 running_loss=0.190614 (mid-epoch checkpoint saved)
+[train] epoch 5 step 200/499 running_loss=0.185005 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 200/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 205/499 running_loss=0.182796 (mid-epoch checkpoint saved)
+[train] epoch 5 step 210/499 running_loss=0.176715 (mid-epoch checkpoint saved)
+[train] epoch 5 step 215/499 running_loss=0.176013 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 215/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 220/499 running_loss=0.174055 (mid-epoch checkpoint saved)
+[train] epoch 5 step 225/499 running_loss=0.172590 (mid-epoch checkpoint saved)
+[train] epoch 5 step 230/499 running_loss=0.174680 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 230/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 235/499 running_loss=0.176465 (mid-epoch checkpoint saved)
+[train] epoch 5 step 240/499 running_loss=0.173299 (mid-epoch checkpoint saved)
+[train] epoch 5 step 245/499 running_loss=0.174753 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 245/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 250/499 running_loss=0.168918 (mid-epoch checkpoint saved)
+[train] epoch 5 step 255/499 running_loss=0.160995 (mid-epoch checkpoint saved)
+[train] epoch 5 step 260/499 running_loss=0.159703 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 260/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 265/499 running_loss=0.171668 (mid-epoch checkpoint saved)
+[train] epoch 5 step 270/499 running_loss=0.168468 (mid-epoch checkpoint saved)
+[train] epoch 5 step 275/499 running_loss=0.170005 (mid-epoch checkpoint saved)
+[train] epoch 5 step 280/499 running_loss=0.170621 (mid-epoch checkpoint saved)
+[train] epoch 5 step 285/499 running_loss=0.164893 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 285/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 290/499 running_loss=0.164001 (mid-epoch checkpoint saved)
+[train] epoch 5 step 295/499 running_loss=0.166002 (mid-epoch checkpoint saved)
+[train] epoch 5 step 300/499 running_loss=0.165751 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 300/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 305/499 running_loss=0.165800 (mid-epoch checkpoint saved)
+[train] epoch 5 step 310/499 running_loss=0.171611 (mid-epoch checkpoint saved)
+[train] epoch 5 step 315/499 running_loss=0.167675 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 315/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 320/499 running_loss=0.176310 (mid-epoch checkpoint saved)
+[train] epoch 5 step 325/499 running_loss=0.170547 (mid-epoch checkpoint saved)
+[train] epoch 5 step 330/499 running_loss=0.167114 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 330/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 335/499 running_loss=0.176703 (mid-epoch checkpoint saved)
+[train] epoch 5 step 340/499 running_loss=0.163953 (mid-epoch checkpoint saved)
+[train] epoch 5 step 345/499 running_loss=0.155310 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 345/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 350/499 running_loss=0.163973 (mid-epoch checkpoint saved)
+[train] epoch 5 step 355/499 running_loss=0.165690 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 355/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 360/499 running_loss=0.152008 (mid-epoch checkpoint saved)
+[train] epoch 5 step 365/499 running_loss=0.162282 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 365/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 370/499 running_loss=0.159217 (mid-epoch checkpoint saved)
+[train] epoch 5 step 375/499 running_loss=0.160749 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 375/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 380/499 running_loss=0.170775 (mid-epoch checkpoint saved)
+[train] epoch 5 step 385/499 running_loss=0.168785 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 385/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 390/499 running_loss=0.161438 (mid-epoch checkpoint saved)
+[train] epoch 5 step 395/499 running_loss=0.154011 (mid-epoch checkpoint saved)
+[train] epoch 5 step 400/499 running_loss=0.161184 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 400/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 405/499 running_loss=0.147736 (mid-epoch checkpoint saved)
+[train] epoch 5 step 410/499 running_loss=0.152933 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 410/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 415/499 running_loss=0.159941 (mid-epoch checkpoint saved)
+[train] epoch 5 step 420/499 running_loss=0.156472 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 420/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 425/499 running_loss=0.142912 (mid-epoch checkpoint saved)
+[train] epoch 5 step 430/499 running_loss=0.154655 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 430/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 435/499 running_loss=0.150075 (mid-epoch checkpoint saved)
+[train] epoch 5 step 440/499 running_loss=0.157222 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 440/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 445/499 running_loss=0.152864 (mid-epoch checkpoint saved)
+[train] epoch 5 step 450/499 running_loss=0.160676 (mid-epoch checkpoint saved)
+[train] epoch 5 step 455/499 running_loss=0.161310 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 455/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 460/499 running_loss=0.152157 (mid-epoch checkpoint saved)
+[train] epoch 5 step 465/499 running_loss=0.146551 (mid-epoch checkpoint saved)
+[train] epoch 5 step 470/499 running_loss=0.146882 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 470/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 475/499 running_loss=0.137766 (mid-epoch checkpoint saved)
+[train] epoch 5 step 480/499 running_loss=0.143428 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 480/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 485/499 running_loss=0.146186 (mid-epoch checkpoint saved)
+[train] epoch 5 step 490/499 running_loss=0.149760 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 5 step 490/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] epoch 5 step 495/499 running_loss=0.147867 (mid-epoch checkpoint saved)
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 6 step 0/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] saved checkpoint to checkpoints/g1_mid_stage3.pt; best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 6 step 0/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] saved checkpoint to checkpoints/g1_mid_stage3.pt; best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 6 step 0/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] saved checkpoint to checkpoints/g1_mid_stage3.pt; best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 6 step 0/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] saved checkpoint to checkpoints/g1_mid_stage3.pt; best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] config=configs/g1_mid_stage3.yaml device=cpu data=data/g1_stage3_merged_v1.npz
+[train] model params: {'total': 5708610, 'trainable': 5708610}
+[train] data/g1_stage3_merged_v1.npz: train 539140 ticks / 640 episodes, held out 135836 ticks / 160 episodes
+[train] windows: train 15966 val 4027 (seq_len 64, stride 32)
+[train] resumed checkpoints/g1_mid_stage3.pt at epoch 6 step 0/499
+[train] existing best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt
+[train] saved checkpoint to checkpoints/g1_mid_stage3.pt; best val_forward_rmse=0.4536 at checkpoints/g1_mid_stage3_best.pt

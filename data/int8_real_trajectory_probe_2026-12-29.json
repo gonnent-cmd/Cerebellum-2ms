@@ -1,0 +1,316 @@
+{
+  "test": "int8 quantisation noise on real trajectories, diagnostic only",
+  "date": "2026-12-29",
+  "note": "consumed seeds only (340 stand; 342/601/607/608 target-switch); shadow alpha=0, spinal baseline issued; no training, runtime unchanged; final 400-419 / v6 reserve 500-511 untouched. Random-input comparison from 2026-12-26: fwd RMSE diff 0.130 (int8 all) / 0.126 (fwd fp32), inv max diff 0.0056.",
+  "validation": [
+    {
+      "seed": 340,
+      "check": "stand aggregates vs integration part 1",
+      "match": true,
+      "fallen": true
+    },
+    {
+      "seed": 342,
+      "check": "stand aggregates vs integration part 1",
+      "match": true,
+      "fallen": false
+    },
+    {
+      "seed": 342,
+      "check": "segment stats vs alpha probe",
+      "match": true,
+      "fallen": false
+    },
+    {
+      "seed": 601,
+      "check": "healthy bad frac/max run vs consec3",
+      "match": true,
+      "fallen": true
+    },
+    {
+      "seed": 607,
+      "check": "healthy bad frac/max run vs consec3",
+      "match": true,
+      "fallen": false
+    },
+    {
+      "seed": 608,
+      "check": "healthy bad frac/max run vs consec3",
+      "match": true,
+      "fallen": false
+    }
+  ],
+  "trials": [
+    {
+      "seed": 340,
+      "mode": "stand",
+      "fallen": true,
+      "ticks": 917,
+      "variants": {
+        "fp32": {
+          "err_median": 0.441,
+          "err_p95": 0.6854,
+          "err_over_0p5_frac": 0.31,
+          "latency_ms_median": 2.597,
+          "latency_ms_p95": 4.07
+        },
+        "int8_all": {
+          "err_median": 0.4424,
+          "err_p95": 0.6799,
+          "err_over_0p5_frac": 0.321,
+          "latency_ms_median": 2.006,
+          "latency_ms_p95": 2.678,
+          "err_abs_diff_vs_fp32_median": 0.0045,
+          "err_abs_diff_vs_fp32_p95": 0.0217,
+          "err_abs_diff_vs_fp32_max": 0.0994,
+          "fwd_rmse_diff_vs_fp32": 0.0473,
+          "fwd_rmse_diff_first500": 0.0448,
+          "fwd_rmse_diff_last500": 0.0484,
+          "inv_max_abs_diff_vs_fp32": 0.0034,
+          "bad_tick_flip_frac_vs_fp32": 0.0218
+        },
+        "int8_fwd_fp32": {
+          "err_median": 0.4415,
+          "err_p95": 0.6864,
+          "err_over_0p5_frac": 0.3166,
+          "latency_ms_median": 1.951,
+          "latency_ms_p95": 3.032,
+          "err_abs_diff_vs_fp32_median": 0.0,
+          "err_abs_diff_vs_fp32_p95": 0.0195,
+          "err_abs_diff_vs_fp32_max": 0.0988,
+          "fwd_rmse_diff_vs_fp32": 0.0378,
+          "fwd_rmse_diff_first500": 0.0353,
+          "fwd_rmse_diff_last500": 0.0386,
+          "inv_max_abs_diff_vs_fp32": 0.0034,
+          "bad_tick_flip_frac_vs_fp32": 0.0131
+        }
+      }
+    },
+    {
+      "seed": 342,
+      "mode": "stand",
+      "fallen": false,
+      "ticks": 5000,
+      "variants": {
+        "fp32": {
+          "err_median": 0.071,
+          "err_p95": 0.0971,
+          "err_over_0p5_frac": 0.0002,
+          "latency_ms_median": 2.272,
+          "latency_ms_p95": 2.814
+        },
+        "int8_all": {
+          "err_median": 0.0734,
+          "err_p95": 0.0985,
+          "err_over_0p5_frac": 0.0002,
+          "latency_ms_median": 1.938,
+          "latency_ms_p95": 2.631,
+          "err_abs_diff_vs_fp32_median": 0.0021,
+          "err_abs_diff_vs_fp32_p95": 0.0112,
+          "err_abs_diff_vs_fp32_max": 0.0345,
+          "fwd_rmse_diff_vs_fp32": 0.0295,
+          "fwd_rmse_diff_first500": 0.032,
+          "fwd_rmse_diff_last500": 0.0285,
+          "inv_max_abs_diff_vs_fp32": 0.0026,
+          "bad_tick_flip_frac_vs_fp32": 0.0
+        },
+        "int8_fwd_fp32": {
+          "err_median": 0.0721,
+          "err_p95": 0.0964,
+          "err_over_0p5_frac": 0.0002,
+          "latency_ms_median": 1.943,
+          "latency_ms_p95": 2.495,
+          "err_abs_diff_vs_fp32_median": 0.0,
+          "err_abs_diff_vs_fp32_p95": 0.0102,
+          "err_abs_diff_vs_fp32_max": 0.0326,
+          "fwd_rmse_diff_vs_fp32": 0.0162,
+          "fwd_rmse_diff_first500": 0.0174,
+          "fwd_rmse_diff_last500": 0.0154,
+          "inv_max_abs_diff_vs_fp32": 0.0026,
+          "bad_tick_flip_frac_vs_fp32": 0.0
+        }
+      }
+    },
+    {
+      "seed": 342,
+      "mode": "switch",
+      "fallen": false,
+      "ticks": 5000,
+      "variants": {
+        "fp32": {
+          "err_median": 0.1394,
+          "err_p95": 0.3234,
+          "err_over_0p5_frac": 0.0102,
+          "latency_ms_median": 2.507,
+          "latency_ms_p95": 3.24
+        },
+        "int8_all": {
+          "err_median": 0.1486,
+          "err_p95": 0.3241,
+          "err_over_0p5_frac": 0.01,
+          "latency_ms_median": 2.026,
+          "latency_ms_p95": 2.909,
+          "err_abs_diff_vs_fp32_median": 0.0058,
+          "err_abs_diff_vs_fp32_p95": 0.0215,
+          "err_abs_diff_vs_fp32_max": 0.1918,
+          "fwd_rmse_diff_vs_fp32": 0.0431,
+          "fwd_rmse_diff_first500": 0.0374,
+          "fwd_rmse_diff_last500": 0.0315,
+          "inv_max_abs_diff_vs_fp32": 0.0037,
+          "bad_tick_flip_frac_vs_fp32": 0.0006
+        },
+        "int8_fwd_fp32": {
+          "err_median": 0.1397,
+          "err_p95": 0.3214,
+          "err_over_0p5_frac": 0.01,
+          "latency_ms_median": 2.089,
+          "latency_ms_p95": 2.931,
+          "err_abs_diff_vs_fp32_median": 0.0005,
+          "err_abs_diff_vs_fp32_p95": 0.0195,
+          "err_abs_diff_vs_fp32_max": 0.1966,
+          "fwd_rmse_diff_vs_fp32": 0.0352,
+          "fwd_rmse_diff_first500": 0.0282,
+          "fwd_rmse_diff_last500": 0.0186,
+          "inv_max_abs_diff_vs_fp32": 0.0037,
+          "bad_tick_flip_frac_vs_fp32": 0.0006
+        }
+      }
+    },
+    {
+      "seed": 601,
+      "mode": "switch",
+      "fallen": true,
+      "ticks": 4709,
+      "variants": {
+        "fp32": {
+          "err_median": 0.1397,
+          "err_p95": 0.5115,
+          "err_over_0p5_frac": 0.0533,
+          "latency_ms_median": 2.316,
+          "latency_ms_p95": 2.97
+        },
+        "int8_all": {
+          "err_median": 0.1431,
+          "err_p95": 0.515,
+          "err_over_0p5_frac": 0.054,
+          "latency_ms_median": 1.949,
+          "latency_ms_p95": 2.619,
+          "err_abs_diff_vs_fp32_median": 0.0051,
+          "err_abs_diff_vs_fp32_p95": 0.0185,
+          "err_abs_diff_vs_fp32_max": 0.1127,
+          "fwd_rmse_diff_vs_fp32": 0.0446,
+          "fwd_rmse_diff_first500": 0.0323,
+          "fwd_rmse_diff_last500": 0.0696,
+          "inv_max_abs_diff_vs_fp32": 0.0061,
+          "bad_tick_flip_frac_vs_fp32": 0.0019
+        },
+        "int8_fwd_fp32": {
+          "err_median": 0.139,
+          "err_p95": 0.511,
+          "err_over_0p5_frac": 0.0542,
+          "latency_ms_median": 1.922,
+          "latency_ms_p95": 2.534,
+          "err_abs_diff_vs_fp32_median": 0.0003,
+          "err_abs_diff_vs_fp32_p95": 0.0163,
+          "err_abs_diff_vs_fp32_max": 0.1089,
+          "fwd_rmse_diff_vs_fp32": 0.036,
+          "fwd_rmse_diff_first500": 0.0221,
+          "fwd_rmse_diff_last500": 0.0587,
+          "inv_max_abs_diff_vs_fp32": 0.0061,
+          "bad_tick_flip_frac_vs_fp32": 0.0013
+        }
+      }
+    },
+    {
+      "seed": 607,
+      "mode": "switch",
+      "fallen": false,
+      "ticks": 5000,
+      "variants": {
+        "fp32": {
+          "err_median": 0.1496,
+          "err_p95": 0.4762,
+          "err_over_0p5_frac": 0.0414,
+          "latency_ms_median": 2.29,
+          "latency_ms_p95": 2.926
+        },
+        "int8_all": {
+          "err_median": 0.1531,
+          "err_p95": 0.4778,
+          "err_over_0p5_frac": 0.042,
+          "latency_ms_median": 2.012,
+          "latency_ms_p95": 3.0,
+          "err_abs_diff_vs_fp32_median": 0.0034,
+          "err_abs_diff_vs_fp32_p95": 0.0165,
+          "err_abs_diff_vs_fp32_max": 0.1068,
+          "fwd_rmse_diff_vs_fp32": 0.0429,
+          "fwd_rmse_diff_first500": 0.0347,
+          "fwd_rmse_diff_last500": 0.0363,
+          "inv_max_abs_diff_vs_fp32": 0.0035,
+          "bad_tick_flip_frac_vs_fp32": 0.0022
+        },
+        "int8_fwd_fp32": {
+          "err_median": 0.1506,
+          "err_p95": 0.4759,
+          "err_over_0p5_frac": 0.042,
+          "latency_ms_median": 1.979,
+          "latency_ms_p95": 2.674,
+          "err_abs_diff_vs_fp32_median": 0.0,
+          "err_abs_diff_vs_fp32_p95": 0.0159,
+          "err_abs_diff_vs_fp32_max": 0.1105,
+          "fwd_rmse_diff_vs_fp32": 0.0344,
+          "fwd_rmse_diff_first500": 0.0222,
+          "fwd_rmse_diff_last500": 0.0286,
+          "inv_max_abs_diff_vs_fp32": 0.0035,
+          "bad_tick_flip_frac_vs_fp32": 0.0018
+        }
+      }
+    },
+    {
+      "seed": 608,
+      "mode": "switch",
+      "fallen": false,
+      "ticks": 5000,
+      "variants": {
+        "fp32": {
+          "err_median": 0.155,
+          "err_p95": 0.4278,
+          "err_over_0p5_frac": 0.0202,
+          "latency_ms_median": 2.309,
+          "latency_ms_p95": 2.981
+        },
+        "int8_all": {
+          "err_median": 0.1574,
+          "err_p95": 0.4259,
+          "err_over_0p5_frac": 0.0204,
+          "latency_ms_median": 2.01,
+          "latency_ms_p95": 2.831,
+          "err_abs_diff_vs_fp32_median": 0.0051,
+          "err_abs_diff_vs_fp32_p95": 0.0199,
+          "err_abs_diff_vs_fp32_max": 0.1041,
+          "fwd_rmse_diff_vs_fp32": 0.0452,
+          "fwd_rmse_diff_first500": 0.0376,
+          "fwd_rmse_diff_last500": 0.0422,
+          "inv_max_abs_diff_vs_fp32": 0.0042,
+          "bad_tick_flip_frac_vs_fp32": 0.0014
+        },
+        "int8_fwd_fp32": {
+          "err_median": 0.1544,
+          "err_p95": 0.4257,
+          "err_over_0p5_frac": 0.0206,
+          "latency_ms_median": 1.975,
+          "latency_ms_p95": 2.833,
+          "err_abs_diff_vs_fp32_median": 0.0022,
+          "err_abs_diff_vs_fp32_p95": 0.0181,
+          "err_abs_diff_vs_fp32_max": 0.1111,
+          "fwd_rmse_diff_vs_fp32": 0.0377,
+          "fwd_rmse_diff_first500": 0.0318,
+          "fwd_rmse_diff_last500": 0.0337,
+          "inv_max_abs_diff_vs_fp32": 0.0042,
+          "bad_tick_flip_frac_vs_fp32": 0.0012
+        }
+      }
+    }
+  ],
+  "wall_s": 194.6
+}

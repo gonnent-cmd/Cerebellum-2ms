@@ -1,0 +1,56 @@
+{
+  "episodes": 18,
+  "ticks": 13050,
+  "cells": {
+    "p0.05_v0.0": {
+      "fall_rate": 0.0,
+      "max_tilt_mean": 0.2124,
+      "max_tilt_max": 0.3333
+    },
+    "p0.05_v0.25": {
+      "fall_rate": 0.5,
+      "max_tilt_mean": 0.4263,
+      "max_tilt_max": 0.5598
+    },
+    "p0.05_v0.5": {
+      "fall_rate": 0.5,
+      "max_tilt_mean": 0.4324,
+      "max_tilt_max": 0.603
+    },
+    "p0.1_v0.0": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.5543,
+      "max_tilt_max": 0.6007
+    },
+    "p0.1_v0.25": {
+      "fall_rate": 0.5,
+      "max_tilt_mean": 0.3704,
+      "max_tilt_max": 0.6008
+    },
+    "p0.1_v0.5": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.5724,
+      "max_tilt_max": 0.6027
+    },
+    "p0.15_v0.0": {
+      "fall_rate": 0.5,
+      "max_tilt_mean": 0.3859,
+      "max_tilt_max": 0.5665
+    },
+    "p0.15_v0.25": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.602,
+      "max_tilt_max": 0.6025
+    },
+    "p0.15_v0.5": {
+      "fall_rate": 1.0,
+      "max_tilt_mean": 0.6022,
+      "max_tilt_max": 0.6026
+    }
+  },
+  "meta": {
+    "seed": 20261220,
+    "episodes_per_cell": 2,
+    "max_steps": 1000
+  }
+}
